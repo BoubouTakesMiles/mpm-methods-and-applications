@@ -1,0 +1,29 @@
+{
+  "kind": "rolling",
+  "particle_count": 9950,
+  "saved_frames": 51,
+  "last_saved_time_s": 1.25,
+  "video_fps": 40,
+  "video_frames": 51,
+  "video": "BOUBOU-rolling-white-surface.mp4",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "render_uses_saved_states_only": true,
+  "walls_visible": false,
+  "background": "white",
+  "method": "All saved particles, current-volume weighted trilinear density splat; Gaussian sigma 0.6 particle spacings; isovalue 0.32; 12 windowed-sinc smoothing iterations, passband 0.15. Graphical surface estimate. Floor clips display density only. No temporal interpolation.",
+  "voxel_spacing_m": 0.002702702702702703,
+  "source_case": "boubou-intro\\playful-20261207\\animations\\rolling-rigid-1p25s",
+  "source_hashes": {
+    "animation.bin": "5bc86814598b6646aa3c97d7e651d61b14ff902ce4fb577e724ff1348b42a012",
+    "animation.frames.csv": "8cf14757eb801acc0219f5af80f6ad044a01b73ad138062cebe762afb0c120c6"
+  },
+  "versions": {
+    "vtk": "9.5.2",
+    "numpy": "1.26.4"
+  },
+  "render_wall_seconds": 8.447878360748291,
+  "state_source": "prescribed rigid animation, not MPM simulation"
+}

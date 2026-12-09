@@ -1,0 +1,20 @@
+{
+  "id": "wall-oblique",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\wall-oblique.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\wall-oblique"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\wall-oblique.bin": "d8816ed5be8a268a9bfc8d989822f7b5747bdafaad54df36da66e16d88e2c4f6",
+    "runs\\wall-oblique.connection.jsonl": "24fdcecd7f305d6ff4c9783036a35aa24830ce1aa34cd088e7a87e08b9977f6f",
+    "runs\\wall-oblique.frames.csv": "c833be94f5e9e9eed572851b17f486bc747f9bef911073f6fa6998accbb69877",
+    "runs\\wall-oblique.log": "239d259fd68e27e4b14dba41b75710723bcd3cf842a33d40510c5bd55d9c7cb4",
+    "runs\\wall-oblique.projection.jsonl": "52d6cae1192474839e7796c3e1182cdf8c4ab90243676a66850531f554532516",
+    "runs\\wall-oblique.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+    "runs\\wall-oblique.spray.jsonl": "94167b1b20f63a296491b265e3e720b1e79f2fbda2f5fe69352262d53f32c4c9",
+    "runs\\wall-oblique.status.txt": "a4d9ee75e82b9b9ecb73aa23d8d4a5004365748d3ba97fc76d3d593e5e7cdeea",
+    "runs\\wall-oblique.steps.csv": "22a55416595d0a52f48f0233e28a9a9c2da42eefe7af2f8189115c5651206320"
+  }
+}

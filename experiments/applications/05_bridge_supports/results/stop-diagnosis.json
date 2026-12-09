@@ -1,0 +1,67 @@
+{
+  "saved_state_bounds_m": {
+    "min": [
+      0.0782702541503323,
+      0.2890625,
+      0.17118756278023678
+    ],
+    "max": [
+      0.9217297458405922,
+      0.6647047992698167,
+      0.7267005723329686
+    ]
+  },
+  "valid_coordinate_interval_m": [
+    0.0625,
+    0.921875
+  ],
+  "status": {
+    "completed_steps": "2634",
+    "requested_steps": "4000",
+    "saved_frames": "67",
+    "particles": "7560",
+    "error": "GPU state/stencil validation failed: 1"
+  },
+  "code_1_meaning": "Native prepare and particle-update kernels reject nonfinite positions, coordinates outside grid padding, or invalid grid stencils. This is not the CUDA allocation-error code.",
+  "near_padding_particles": [
+    {
+      "id": 6985,
+      "tag": 1,
+      "position": [
+        0.9217297458405922,
+        0.323077133677622,
+        0.3205826505225701
+      ],
+      "velocity": [
+        0.7707160750848185,
+        -0.028573116803745677,
+        -0.1758546772508671
+      ],
+      "constant_velocity_next_position": [
+        0.9221151038781346,
+        0.3230628471192201,
+        0.3204947231839447
+      ]
+    },
+    {
+      "id": 6986,
+      "tag": 1,
+      "position": [
+        0.9203851168101482,
+        0.3253078500940047,
+        0.3354922568483234
+      ],
+      "velocity": [
+        0.7504077209929866,
+        -0.03152034931187782,
+        -0.17721647058115791
+      ],
+      "constant_velocity_next_position": [
+        0.9207603206706447,
+        0.32529208991934877,
+        0.33540364861303285
+      ]
+    }
+  ],
+  "inference_limit": "Constant-velocity next positions are a diagnostic extrapolation, not a simulated step. The rejected state and exact offending particle were not exported."
+}

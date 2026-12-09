@@ -1,0 +1,58 @@
+{
+  "id": "03_glacier_undercutting/fine-water-control",
+  "name": "fine-water-control",
+  "unit": "03_glacier_undercutting",
+  "path": "experiments/applications/03_glacier_undercutting/cases/fine-water-control",
+  "role": "supporting",
+  "report_locator": "Part III, Application: glacier undercutting; Appendix A reproducibility",
+  "inclusion_reason": "Selected 1.2 s warm demonstration; retained matched control cited in the appendix.",
+  "build": "glacier",
+  "command": [
+    "{root}/software/builds/glacier/original.exe",
+    "{root}/experiments/applications/03_glacier_undercutting/cases/fine-water-control/inputs/input.txt",
+    "{output}/simulation",
+    "2400",
+    "0.0005",
+    "10",
+    "coupled",
+    "free-slip"
+  ],
+  "environment": {
+    "CAPSTONE_COURSE_XI": "5",
+    "CAPSTONE_TOTAL_BULK": "1",
+    "EXP2_PARTICLE_HEAT": "1",
+    "EXP2_WATER_BULK": "555555.5555555556",
+    "EXP2_DISABLE_SPRAY": "1",
+    "EXP2_DISABLE_EXPANSION_RESET": "1",
+    "EXP2_LIQUID_APIC": "1",
+    "CAPSTONE_BRITTLE_STRAIN": "0.0075"
+  },
+  "output_prefix": "simulation",
+  "inputs": [
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/inputs/input.txt"
+  ],
+  "raw": [
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/input.txt",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/run.json",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.affine.bin",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.bin",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.brittle.jsonl",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.face_control_volume.bin",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.face_mass.bin",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.face_velocity.bin",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.fragment-0.projection.jsonl",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.fragment-432.projection.jsonl",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.fragment_memory.jsonl",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.json",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.mixed.jsonl",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.particle_heat.jsonl",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.performance.jsonl",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.pressure.bin",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.run.lock",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/simulation.spray.jsonl",
+    "experiments/applications/03_glacier_undercutting/cases/fine-water-control/raw/stdout.txt"
+  ],
+  "fields": 26,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/applications/03_glacier_undercutting/cases/fine-water-control/record.json"
+}

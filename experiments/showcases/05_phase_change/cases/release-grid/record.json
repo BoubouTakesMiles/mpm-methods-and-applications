@@ -1,0 +1,21 @@
+{
+  "id": "release-grid",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\release-grid.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\release-grid"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\release-grid.bin": "6b3bacf03feec1f1301732adb1ba3943245f507623902ae69d4146dcd73a28ca",
+    "runs\\release-grid.frames.csv": "b68b327792cc486ec322c155caa68ffef295d560658266aa095b156df062fa69",
+    "runs\\release-grid.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs\\release-grid.mixed.jsonl": "a12c7fca374bb57509db9a70c6845c3e5c0fd8f0e07b15941e6b147585e37cd0",
+    "runs\\release-grid.projection.jsonl": "5b5b6195b5c7e879a514ecbb29074ff1396faaab37f95d983f798092e6a2758f",
+    "runs\\release-grid.regions.jsonl": "d5d651d01e5cb63c234bc7b29bf99e291d1522694108f53fb0743c4f9cbdb126",
+    "runs\\release-grid.spray.jsonl": "3129026b13b9845ffacf8e76dc6285fd09d657bc1d64d113095455d975a89a44",
+    "runs\\release-grid.status.txt": "ea4768c1f5f5e24c9192ae6c1aa43a7d335e31d0b5bddbc968b90d3eb32c67bf",
+    "runs\\release-grid.steps.csv": "28346a2f1e62996d0cba7ac9d882ecf1528ff4e065fe6a140801f2cb6831970d",
+    "runs\\release-grid.thermal.jsonl": "05bcab15afb15df8042de57d17d04640b01f2a8e8893e2a36f04e143a0bcb338"
+  }
+}

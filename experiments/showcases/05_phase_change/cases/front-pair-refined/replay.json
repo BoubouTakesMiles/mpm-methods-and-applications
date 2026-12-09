@@ -1,0 +1,31 @@
+{
+  "id": "05_phase_change/front-pair-refined",
+  "name": "front-pair-refined",
+  "unit": "05_phase_change",
+  "path": "experiments/showcases/05_phase_change/cases/front-pair-refined",
+  "role": "supporting",
+  "report_locator": "Part II, Heat transport and phase change; Appendix A melting comparison images",
+  "inclusion_reason": "Stationary fronts, mechanical release and thermal-cycle/refinement checks explicitly cited.",
+  "build": "melting_check",
+  "command": [
+    "{root}/software/builds/melting_check/original.exe",
+    "{root}/experiments/showcases/05_phase_change/cases/front-pair-refined/inputs/front-pair-refined.txt",
+    "{output}/front-pair-refined"
+  ],
+  "environment": {},
+  "output_prefix": "front-pair-refined",
+  "inputs": [
+    "experiments/showcases/05_phase_change/cases/front-pair-refined/inputs/front-pair-refined.txt"
+  ],
+  "raw": [
+    "experiments/showcases/05_phase_change/cases/front-pair-refined/raw/front-pair-refined.bin",
+    "experiments/showcases/05_phase_change/cases/front-pair-refined/raw/front-pair-refined.frames.csv",
+    "experiments/showcases/05_phase_change/cases/front-pair-refined/raw/front-pair-refined.log",
+    "experiments/showcases/05_phase_change/cases/front-pair-refined/raw/front-pair-refined.particle_heat.jsonl",
+    "experiments/showcases/05_phase_change/cases/front-pair-refined/raw/front-pair-refined.status.txt",
+    "experiments/showcases/05_phase_change/cases/front-pair-refined/raw/front-pair-refined.steps.csv"
+  ],
+  "fields": 38,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/05_phase_change/cases/front-pair-refined/record.json"
+}

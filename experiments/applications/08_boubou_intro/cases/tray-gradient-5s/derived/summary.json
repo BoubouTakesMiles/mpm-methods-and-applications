@@ -1,0 +1,88 @@
+{
+  "case": "tray-gradient-5s",
+  "particle_count": 9950,
+  "saved_frames": 53,
+  "fields": 38,
+  "simulated_time_s": 1.3,
+  "software": {
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "numpy": "2.3.0",
+    "matplotlib": "3.10.3"
+  },
+  "requested_time_s": 5.0,
+  "completed_requested_duration": false,
+  "wall_seconds": 986.4820689999979,
+  "all_saved_values_finite": true,
+  "particle_masses_unchanged": true,
+  "total_mass_kg": 1.5714765166920028,
+  "temperature_min_K": 290.0,
+  "temperature_max_K": 398.05216076075703,
+  "maximum_saved_speed_m_s": 1.3573997084428682,
+  "position_bounds_m": [
+    [
+      0.0827027027027027,
+      0.1902027027027027,
+      0.2527027027027027
+    ],
+    [
+      0.9172972972972974,
+      0.30371621621621625,
+      0.7472972972972973
+    ]
+  ],
+  "letters_left_to_right": [
+    "B1",
+    "O2",
+    "U3",
+    "B4",
+    "O5",
+    "U6"
+  ],
+  "final_letter_melt_fractions": {
+    "B1": 0.16120586445914628,
+    "O2": 0.4110946943878575,
+    "U3": 0.6365534947156752,
+    "B4": 0.7284608869267144,
+    "O5": 0.976922968766134,
+    "U6": 0.9997467096558141
+  },
+  "first_saved_threshold_crossing_s": {
+    "B1": {
+      "0.1": 1.0,
+      "0.5": null,
+      "0.9": null
+    },
+    "O2": {
+      "0.1": 0.47500000000000003,
+      "0.5": null,
+      "0.9": null
+    },
+    "U3": {
+      "0.1": 0.325,
+      "0.5": 1.075,
+      "0.9": null
+    },
+    "B4": {
+      "0.1": 0.275,
+      "0.5": 1.0,
+      "0.9": null
+    },
+    "O5": {
+      "0.1": 0.2,
+      "0.5": 0.725,
+      "0.9": 1.2
+    },
+    "U6": {
+      "0.1": 0.15,
+      "0.5": 0.5,
+      "0.9": 1.0
+    }
+  },
+  "limitations": [
+    "Presentation demonstration, not a calibrated material prediction.",
+    "One shared mechanical field, matching the mould driver.",
+    "Particle spheres are display glyphs, not individual physical grains.",
+    "Threshold crossing times have the saved-frame time resolution; no interpolation.",
+    "Saved particle temperatures overshoot the hottest floor temperature; retain this numerical limitation."
+  ]
+}

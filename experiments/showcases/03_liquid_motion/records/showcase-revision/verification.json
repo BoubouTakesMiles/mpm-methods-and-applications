@@ -1,0 +1,121 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\showcase-revision\\verification.json",
+  "source_sha256": "068a769918606dd93cd21d5fdc719d911200df8fe205d848a3b3d5eddbb48764",
+  "selection": [
+    "viscosity-0",
+    "viscosity-5",
+    "viscosity-50",
+    "viscosity-200"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "simulations_completed": 12,
+    "simulation_failures": 0,
+    "simulation_retries": 0,
+    "source_unchanged": {
+      "averaged_bulk.cuh": true,
+      "brittle_check.cu": true,
+      "checkpoint.cuh": true,
+      "connect.cuh": true,
+      "contact_fallback.hpp": true,
+      "contact_precise.cuh": true,
+      "contact_primal.hpp": true,
+      "coupled_variational.cuh": true,
+      "course_check.cu": true,
+      "hybrid_check.cu": true,
+      "integrated_kernels.cuh": true,
+      "integrated_mixed.cuh": true,
+      "mpm.cu": true,
+      "mpm_core.cuh": true,
+      "objects.cuh": true,
+      "particle_bulk.cuh": true,
+      "phase_contact.cuh": true,
+      "pressure_boundary.cuh": true,
+      "progress.hpp": true,
+      "reference_svd.cuh": true,
+      "region_transfer.cuh": true,
+      "simultaneous_contact.cuh": true,
+      "solid_wall.cuh": true,
+      "spray.cuh": true
+    },
+    "all_states_finite": true,
+    "mass_phase_enthalpy_constant_in_new_mechanical_runs": true,
+    "comparisons_use_common_camera_and_colour_range": true,
+    "media_cases": 25,
+    "gifs": 50,
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.3.0",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.3",
+    "Pillow": "11.2.1",
+    "vtk": "9.5.2 (ParaView Python)",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 566.26",
+    "records": [
+      {
+        "id": "viscosity-0",
+        "frames": 101,
+        "particles": 1024,
+        "raw_hashes": {
+          "viscosity-0.bin": "17f5a5c8324bd5080e5ae6de96bbd3762f9b1d8b32da95da5d8aaa4c17eba4d5",
+          "viscosity-0.connection.jsonl": "e7f43a0244d9da63b9bd7ad34b07fd60741eb398ba32b99c5d5fadc4d2420296",
+          "viscosity-0.frames.csv": "0c354f3ca4e9e685d3c690466f5b80d4b819c8752205e82c56651c4919a88da5",
+          "viscosity-0.log": "4826ac1f2e3061aa1da53a3c8baea09ff915e88933c7b675edbb254c3b9c92ce",
+          "viscosity-0.projection.jsonl": "7c3f2ed0ce296d18be98a677db76c3c6d8488dc5b68dcd4ca82fa0844fd3c05a",
+          "viscosity-0.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "viscosity-0.spray.jsonl": "90578efa4b732c253d9caff14b820e95b454e3c745a9e0e023206fecf6073fc6",
+          "viscosity-0.status.txt": "0f6df5de3d62b407fb86096d568f65b01e010244cc6abf19e2178cd265740344",
+          "viscosity-0.steps.csv": "bd3b5b72f2f28c9b5f12a42dc55b563f561a26efbb5116aa1eaff55da3c3f014"
+        }
+      },
+      {
+        "id": "viscosity-5",
+        "frames": 101,
+        "particles": 1024,
+        "raw_hashes": {
+          "viscosity-5.bin": "ca47449760fac0abe04484efd41c0854c24d91c40b989ac3653d7243e60be50f",
+          "viscosity-5.connection.jsonl": "1d7d39a39fad516726ac88f50636ab236b87b08f534e9cc79ed79edd0d32c845",
+          "viscosity-5.frames.csv": "0c354f3ca4e9e685d3c690466f5b80d4b819c8752205e82c56651c4919a88da5",
+          "viscosity-5.log": "4826ac1f2e3061aa1da53a3c8baea09ff915e88933c7b675edbb254c3b9c92ce",
+          "viscosity-5.projection.jsonl": "03e300d820dac5c2cc8c7fb6ae0ace725b2c79f879234e0b656605247488e7f5",
+          "viscosity-5.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "viscosity-5.spray.jsonl": "90578efa4b732c253d9caff14b820e95b454e3c745a9e0e023206fecf6073fc6",
+          "viscosity-5.status.txt": "0f6df5de3d62b407fb86096d568f65b01e010244cc6abf19e2178cd265740344",
+          "viscosity-5.steps.csv": "e9e37f13d97dbb0f8c5f06631678ee52ace3cac843b53a10953fb858b4efb924"
+        }
+      },
+      {
+        "id": "viscosity-50",
+        "frames": 101,
+        "particles": 1024,
+        "raw_hashes": {
+          "viscosity-50.bin": "afe2a8cfcdb9c7131ad2d6324cc4d1f0a0d18508c8ac7ea7cc3297c2aed6b107",
+          "viscosity-50.connection.jsonl": "3357274862f1a780b2bf2939af7d575e1eaab15f841dbc84d78df318e0dc8a7c",
+          "viscosity-50.frames.csv": "0c354f3ca4e9e685d3c690466f5b80d4b819c8752205e82c56651c4919a88da5",
+          "viscosity-50.log": "4826ac1f2e3061aa1da53a3c8baea09ff915e88933c7b675edbb254c3b9c92ce",
+          "viscosity-50.projection.jsonl": "facb629395f532e0e825002441601095d3f03068142ebad282aab35dbf46ab86",
+          "viscosity-50.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "viscosity-50.spray.jsonl": "90578efa4b732c253d9caff14b820e95b454e3c745a9e0e023206fecf6073fc6",
+          "viscosity-50.status.txt": "0f6df5de3d62b407fb86096d568f65b01e010244cc6abf19e2178cd265740344",
+          "viscosity-50.steps.csv": "8bf2fb36e45fbf7050041c3a56415c150639dbfa78a130bde320af59b897e3a7"
+        }
+      },
+      {
+        "id": "viscosity-200",
+        "frames": 101,
+        "particles": 1024,
+        "raw_hashes": {
+          "viscosity-200.bin": "32e6b0094ea2b26f40d37fee0fcd50fdf0f39cf7ed06acfaea5810f24199d1ec",
+          "viscosity-200.connection.jsonl": "a2d6e450668651d02b1ec35b7ddfb5faff4a816b93dbf0cf2fe14ef2c70b3b0d",
+          "viscosity-200.frames.csv": "0c354f3ca4e9e685d3c690466f5b80d4b819c8752205e82c56651c4919a88da5",
+          "viscosity-200.log": "4826ac1f2e3061aa1da53a3c8baea09ff915e88933c7b675edbb254c3b9c92ce",
+          "viscosity-200.projection.jsonl": "53e41d7693a26820a592444160d66053bb7da3d2d44b6c42e753b4a959d33e60",
+          "viscosity-200.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "viscosity-200.spray.jsonl": "90578efa4b732c253d9caff14b820e95b454e3c745a9e0e023206fecf6073fc6",
+          "viscosity-200.status.txt": "0f6df5de3d62b407fb86096d568f65b01e010244cc6abf19e2178cd265740344",
+          "viscosity-200.steps.csv": "305039697184d4cf19f6a6fcb393508a88dcbf2d15bbf0f1245089dde7937f53"
+        }
+      }
+    ]
+  }
+}

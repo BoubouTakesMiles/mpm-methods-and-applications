@@ -1,0 +1,82 @@
+{
+  "case": "gradient-5s-dt0025",
+  "particle_count": 9950,
+  "saved_frames": 12,
+  "fields": 38,
+  "simulated_time_s": 0.275,
+  "requested_time_s": 5.0,
+  "completed_requested_duration": false,
+  "wall_seconds": 98.728263099998,
+  "all_saved_values_finite": true,
+  "particle_masses_unchanged": true,
+  "total_mass_kg": 1.5714765166920028,
+  "temperature_min_K": 290.0,
+  "temperature_max_K": 349.9267384054857,
+  "maximum_saved_speed_m_s": 0.9938761677407977,
+  "position_bounds_m": [
+    [
+      0.13553495538362229,
+      0.1902027027027027,
+      0.38827899480079403
+    ],
+    [
+      0.9896243771261007,
+      0.30371621621621625,
+      0.6117210051992101
+    ]
+  ],
+  "letters_left_to_right": [
+    "B1",
+    "O2",
+    "U3",
+    "B4",
+    "O5",
+    "U6"
+  ],
+  "final_letter_melt_fractions": {
+    "B1": 0.004769010937636974,
+    "O2": 0.032320857307765676,
+    "U3": 0.07660103146783528,
+    "B4": 0.11277007398269315,
+    "O5": 0.18243349363783692,
+    "U6": 0.2555704420172307
+  },
+  "first_saved_threshold_crossing_s": {
+    "B1": {
+      "0.1": null,
+      "0.5": null,
+      "0.9": null
+    },
+    "O2": {
+      "0.1": null,
+      "0.5": null,
+      "0.9": null
+    },
+    "U3": {
+      "0.1": null,
+      "0.5": null,
+      "0.9": null
+    },
+    "B4": {
+      "0.1": 0.275,
+      "0.5": null,
+      "0.9": null
+    },
+    "O5": {
+      "0.1": 0.2,
+      "0.5": null,
+      "0.9": null
+    },
+    "U6": {
+      "0.1": 0.15,
+      "0.5": null,
+      "0.9": null
+    }
+  },
+  "limitations": [
+    "Presentation demonstration, not a calibrated material prediction.",
+    "One shared mechanical field, matching the mould driver.",
+    "Particle spheres are display glyphs, not individual physical grains.",
+    "Threshold crossing times have the saved-frame time resolution; no interpolation."
+  ]
+}

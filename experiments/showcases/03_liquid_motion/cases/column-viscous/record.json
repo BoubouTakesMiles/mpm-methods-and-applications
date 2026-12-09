@@ -1,0 +1,20 @@
+{
+  "id": "column-viscous",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\column-viscous.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\column-viscous"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\column-viscous.bin": "acfc0abf93e6bced251e3906a40b39696cb89c11460fc8db9bc2e89201077b24",
+    "runs\\column-viscous.connection.jsonl": "693037d0c18f493136b7508d40f7c4065f6b69f06842d405887752aa2401bfb5",
+    "runs\\column-viscous.frames.csv": "e76fdb4205edcf279c7567066dfe95cc98b8179ea595cc25316c07d63280fb8e",
+    "runs\\column-viscous.log": "03034285f182f0abc9c64b2fb66a6086fb3e689af9ce313dcf3a03f1c06f5aa5",
+    "runs\\column-viscous.projection.jsonl": "04a2e7734caedbe08ae406c804fafddee612bcf948c67d8d9b164d64563ef99e",
+    "runs\\column-viscous.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+    "runs\\column-viscous.spray.jsonl": "dc6eb6c17a5aeaa3eb87243377bf09c0186f9f16b8cf30827ecbe30969cb356e",
+    "runs\\column-viscous.status.txt": "c8e4e1c1f6d2ab09d6d427bef1e66864f5d9c6b2a63afca2fd7aa933cd3eff07",
+    "runs\\column-viscous.steps.csv": "09616f82a314348794698370d6fff54813d8d1d5735a7cec2db95aa92a70092c"
+  }
+}

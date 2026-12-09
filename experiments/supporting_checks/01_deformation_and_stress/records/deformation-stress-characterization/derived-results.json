@@ -1,0 +1,2321 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\derived\\results.json",
+  "source_sha256": "bdac42f1446f20b70c1e34b907abfcd5ae5f6e0852cf8ddc1937d7c4a063f8a1",
+  "selection": [
+    "translation-dt0.01",
+    "translation-dt0.005",
+    "translation-dt0.0025",
+    "rotation-dt0.01",
+    "rotation-dt0.005",
+    "rotation-dt0.0025",
+    "stretch-dt0.01",
+    "stretch-dt0.005",
+    "stretch-dt0.0025",
+    "shear-dt0.01",
+    "shear-dt0.005",
+    "shear-dt0.0025",
+    "stress"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "scope": "Unchanged main baseline kernels; isolated prescribed-grid kinematics and local solid constitutive response. Not a full mechanics solve.",
+    "motion": [
+      {
+        "id": "translation-dt0.01",
+        "field": "translation",
+        "dt": 0.01,
+        "steps": 20,
+        "L": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "base": [
+          0.2,
+          -0.1,
+          0.05
+        ],
+        "snapshots": [
+          {
+            "step": 0,
+            "time": 0.0,
+            "F_mean": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 0.0,
+            "F_discrete_relative_max": 0.0,
+            "position_exact_max": 0.0,
+            "position_discrete_max": 0.0,
+            "F_spatial_max": 0.0,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 0.0,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 10,
+            "time": 0.1,
+            "F_mean": [
+              [
+                1.0,
+                1.1709751582712373e-18,
+                3.743880718391473e-18
+              ],
+              [
+                -6.350734013303555e-18,
+                1.0,
+                -1.8719403591957362e-18
+              ],
+              [
+                3.1753670066517784e-18,
+                2.9274378956780932e-19,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 2.7955926772008085e-17,
+            "F_discrete_relative_max": 2.7955926772008085e-17,
+            "position_exact_max": 5.551115123125783e-16,
+            "position_discrete_max": 5.551115123125783e-16,
+            "F_spatial_max": 4.5388856960568314e-17,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 3.0299050348063696e-10,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 20,
+            "time": 0.2,
+            "F_mean": [
+              [
+                1.0,
+                -8.189655993298342e-18,
+                -3.2248655825844672e-18
+              ],
+              [
+                -4.515983292855777e-18,
+                1.0,
+                1.6124327912922346e-18
+              ],
+              [
+                2.489232063472033e-18,
+                -1.5986567726671176e-18,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 3.7189572276239675e-17,
+            "F_discrete_relative_max": 3.7189572276239675e-17,
+            "position_exact_max": 1.1102230246251565e-15,
+            "position_discrete_max": 1.1102230246251565e-15,
+            "F_spatial_max": 5.949467482789707e-17,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 4.662395002913957e-10,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          }
+        ]
+      },
+      {
+        "id": "translation-dt0.005",
+        "field": "translation",
+        "dt": 0.005,
+        "steps": 40,
+        "L": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "base": [
+          0.2,
+          -0.1,
+          0.05
+        ],
+        "snapshots": [
+          {
+            "step": 0,
+            "time": 0.0,
+            "F_mean": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 0.0,
+            "F_discrete_relative_max": 0.0,
+            "position_exact_max": 0.0,
+            "position_discrete_max": 0.0,
+            "F_spatial_max": 0.0,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 0.0,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 20,
+            "time": 0.1,
+            "F_mean": [
+              [
+                1.0,
+                4.689548294667412e-18,
+                2.366204173838153e-18
+              ],
+              [
+                -1.6573535808966825e-18,
+                1.0,
+                -1.0495022271266152e-18
+              ],
+              [
+                8.674012839122346e-19,
+                1.1723870736668527e-18,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 1.5767197612555867e-17,
+            "F_discrete_relative_max": 1.5767197612555867e-17,
+            "position_exact_max": 1.2412670766236366e-15,
+            "position_discrete_max": 1.2412670766236366e-15,
+            "F_spatial_max": 2.7644210465923996e-17,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 3.525099890420013e-10,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 40,
+            "time": 0.2,
+            "F_mean": [
+              [
+                1.0,
+                7.389294751926604e-18,
+                -8.961228172961804e-18
+              ],
+              [
+                4.966921893910517e-19,
+                1.0,
+                4.746982981512648e-18
+              ],
+              [
+                -2.303550535833033e-19,
+                1.847323687981649e-18,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 2.9479060847217196e-17,
+            "F_discrete_relative_max": 2.9479060847217196e-17,
+            "position_exact_max": 2.482534153247273e-15,
+            "position_discrete_max": 2.482534153247273e-15,
+            "F_spatial_max": 4.05430340775037e-17,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 4.453733608960573e-10,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          }
+        ]
+      },
+      {
+        "id": "translation-dt0.0025",
+        "field": "translation",
+        "dt": 0.0025,
+        "steps": 80,
+        "L": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "base": [
+          0.2,
+          -0.1,
+          0.05
+        ],
+        "snapshots": [
+          {
+            "step": 0,
+            "time": 0.0,
+            "F_mean": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 0.0,
+            "F_discrete_relative_max": 0.0,
+            "position_exact_max": 0.0,
+            "position_discrete_max": 0.0,
+            "F_spatial_max": 0.0,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 0.0,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 40,
+            "time": 0.1,
+            "F_mean": [
+              [
+                1.0,
+                5.683315907284249e-18,
+                4.852508534993096e-19
+              ],
+              [
+                -2.5002383757496597e-18,
+                1.0,
+                -3.102616573917999e-19
+              ],
+              [
+                1.2501191878748295e-18,
+                1.4618903136068802e-18,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 1.450753339971061e-17,
+            "F_discrete_relative_max": 1.450753339971061e-17,
+            "position_exact_max": 2.9893669801409084e-15,
+            "position_discrete_max": 2.9893669801409084e-15,
+            "F_spatial_max": 2.3167950587597977e-17,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 3.5052063380314046e-10,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 80,
+            "time": 0.2,
+            "F_mean": [
+              [
+                1.0,
+                3.128520048916005e-18,
+                -2.806880913287824e-18
+              ],
+              [
+                -3.1055905383987747e-18,
+                1.0,
+                1.3148905108257353e-18
+              ],
+              [
+                1.494952813464741e-18,
+                1.1180668186449535e-18,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 1.4796034491501493e-17,
+            "F_discrete_relative_max": 1.4796034491501493e-17,
+            "position_exact_max": 5.978733960281817e-15,
+            "position_discrete_max": 5.978733960281817e-15,
+            "F_spatial_max": 2.8438155169796596e-17,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 3.8282275299300237e-10,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          }
+        ]
+      },
+      {
+        "id": "rotation-dt0.01",
+        "field": "rotation",
+        "dt": 0.01,
+        "steps": 20,
+        "L": [
+          [
+            0,
+            -2,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "snapshots": [
+          {
+            "step": 0,
+            "time": 0.0,
+            "F_mean": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 0.0,
+            "F_discrete_relative_max": 0.0,
+            "position_exact_max": 0.0,
+            "position_discrete_max": 0.0,
+            "F_spatial_max": 0.0,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 0.0,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 10,
+            "time": 0.1,
+            "F_mean": [
+              [
+                0.9820335865611574,
+                -0.19904080624640466,
+                -7.926145049655485e-20
+              ],
+              [
+                0.19904080624640466,
+                0.9820335865611574,
+                5.964304068096883e-20
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0040072076853783,
+            "J_min": 1.0040072076853785,
+            "J_max": 1.0040072076853785,
+            "F_exact_relative_max": 0.001634445332042795,
+            "F_discrete_relative_max": 1.9796657670919509e-16,
+            "position_exact_max": 0.00015481716016439668,
+            "position_discrete_max": 2.482534153247273e-16,
+            "F_spatial_max": 7.56959235352381e-15,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 5.992610724883506e-10,
+            "tau_norm_max": 1359.1973727202092,
+            "pressure_mean": -2226.2264918769692,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 20,
+            "time": 0.2,
+            "F_mean": [
+              [
+                0.9247727225829331,
+                -0.3909295136603601,
+                -9.659226159996153e-21
+              ],
+              [
+                0.3909295136603601,
+                0.9247727225829331,
+                2.062304818257472e-19
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0080304730841907,
+            "J_min": 1.0080304730841911,
+            "J_max": 1.0080304730841911,
+            "F_exact_relative_max": 0.0032721621706177347,
+            "F_discrete_relative_max": 2.92973001655345e-16,
+            "position_exact_max": 0.0003099442024281226,
+            "position_discrete_max": 3.510833468576701e-16,
+            "F_spatial_max": 1.0930625074685596e-14,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 6.026427585878182e-10,
+            "tau_norm_max": 2715.6868542712177,
+            "pressure_mean": -4461.373935661743,
+            "pressure_oracle_abs_max": 0.0
+          }
+        ]
+      },
+      {
+        "id": "rotation-dt0.005",
+        "field": "rotation",
+        "dt": 0.005,
+        "steps": 40,
+        "L": [
+          [
+            0,
+            -2,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "snapshots": [
+          {
+            "step": 0,
+            "time": 0.0,
+            "F_mean": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 0.0,
+            "F_discrete_relative_max": 0.0,
+            "position_exact_max": 0.0,
+            "position_discrete_max": 0.0,
+            "F_spatial_max": 0.0,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 0.0,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 20,
+            "time": 0.1,
+            "F_mean": [
+              [
+                0.9810484112525863,
+                -0.1988615496249661,
+                -9.626545659638443e-20
+              ],
+              [
+                0.1988615496249661,
+                0.9810484112525863,
+                1.4550216782599298e-20
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0020019011404848,
+            "J_min": 1.0020019011404848,
+            "J_max": 1.0020019011404848,
+            "F_exact_relative_max": 0.0008168822543553291,
+            "F_discrete_relative_max": 3.328592049779435e-16,
+            "position_exact_max": 7.737633576889767e-05,
+            "position_discrete_max": 3.510833468576701e-16,
+            "F_spatial_max": 1.283310626280404e-14,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 6.302200353620836e-10,
+            "tau_norm_max": 680.0398906126536,
+            "pressure_mean": -1112.167300269344,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 40,
+            "time": 0.2,
+            "F_mean": [
+              [
+                0.9229100693020056,
+                -0.3901856146376041,
+                -6.398310083722563e-20
+              ],
+              [
+                0.3901856146376041,
+                0.9229100693020056,
+                -1.6246302059217018e-19
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0040078098891456,
+            "J_min": 1.0040078098891454,
+            "J_max": 1.0040078098891458,
+            "F_exact_relative_max": 0.0016345817586509352,
+            "F_discrete_relative_max": 8.782899637902514e-16,
+            "position_exact_max": 0.00015483008270130688,
+            "position_discrete_max": 4.577566798522237e-16,
+            "F_spatial_max": 1.2786376566790968e-14,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 6.289076219050851e-10,
+            "tau_norm_max": 1359.4010217354949,
+            "pressure_mean": -2226.561049525396,
+            "pressure_oracle_abs_max": 1.2369127944111824e-10
+          }
+        ]
+      },
+      {
+        "id": "rotation-dt0.0025",
+        "field": "rotation",
+        "dt": 0.0025,
+        "steps": 80,
+        "L": [
+          [
+            0,
+            -2,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "snapshots": [
+          {
+            "step": 0,
+            "time": 0.0,
+            "F_mean": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 0.0,
+            "F_discrete_relative_max": 0.0,
+            "position_exact_max": 0.0,
+            "position_discrete_max": 0.0,
+            "F_spatial_max": 0.0,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 0.0,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 40,
+            "time": 0.1,
+            "F_mean": [
+              [
+                0.9805570588053455,
+                -0.1987670548190046,
+                1.9963917496827867e-20
+              ],
+              [
+                0.1987670548190046,
+                0.9805570588053455,
+                -7.616835962999605e-21
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0010004876544103,
+            "J_min": 1.0010004876544103,
+            "J_max": 1.0010004876544103,
+            "F_exact_relative_max": 0.00040834753254520215,
+            "F_discrete_relative_max": 8.56248875452756e-16,
+            "position_exact_max": 3.867930245784792e-05,
+            "position_discrete_max": 3.510833468576701e-16,
+            "F_spatial_max": 1.8619008071767824e-15,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 6.32459131585539e-10,
+            "tau_norm_max": 340.1176396729109,
+            "pressure_mean": -555.8264746723879,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 80,
+            "time": 0.2,
+            "F_mean": [
+              [
+                0.9219838034915703,
+                -0.389804877321447,
+                -2.5677726509258404e-20
+              ],
+              [
+                0.389804877321447,
+                0.9219838034915703,
+                4.719156692680859e-20
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.002001976284367,
+            "J_min": 1.0020019762843668,
+            "J_max": 1.0020019762843673,
+            "F_exact_relative_max": 0.0008168992873548601,
+            "F_discrete_relative_max": 1.629656657647015e-15,
+            "position_exact_max": 7.73779491607427e-05,
+            "position_discrete_max": 6.684427777288335e-16,
+            "F_spatial_max": 6.306077459462092e-15,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 5.695131172600878e-10,
+            "tau_norm_max": 680.06537852149,
+            "pressure_mean": -1112.209046870636,
+            "pressure_oracle_abs_max": 1.23463905765675e-10
+          }
+        ]
+      },
+      {
+        "id": "stretch-dt0.01",
+        "field": "stretch",
+        "dt": 0.01,
+        "steps": 20,
+        "L": [
+          [
+            0.5,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.25,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "snapshots": [
+          {
+            "step": 0,
+            "time": 0.0,
+            "F_mean": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 0.0,
+            "F_discrete_relative_max": 0.0,
+            "position_exact_max": 0.0,
+            "position_discrete_max": 0.0,
+            "F_spatial_max": 0.0,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 0.0,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 10,
+            "time": 0.1,
+            "F_mean": [
+              [
+                1.0511401320408011,
+                2.1436093968362685e-20,
+                -6.046101074808518e-20
+              ],
+              [
+                -2.807553841593605e-19,
+                0.9752793831785762,
+                -4.0368003300609498e-22
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0251552996109792,
+            "J_min": 1.025155299610979,
+            "J_max": 1.025155299610979,
+            "F_exact_relative_max": 7.691979887450085e-05,
+            "F_discrete_relative_max": 1.4204398459333063e-16,
+            "position_exact_max": 7.3541304661123545e-06,
+            "position_discrete_max": 1.5700924586837752e-16,
+            "F_spatial_max": 1.4743829593357533e-14,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 6.079633310853103e-10,
+            "tau_norm_max": 45833.25033809363,
+            "pressure_mean": -13975.16645054386,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 20,
+            "time": 0.2,
+            "F_mean": [
+              [
+                1.1048955771867255,
+                -6.299539916029948e-20,
+                -9.0767025172236e-20
+              ],
+              [
+                -1.7851412013013752e-19,
+                0.9511698752531736,
+                1.4811839135960735e-20
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0509433883204762,
+            "J_min": 1.0509433883204762,
+            "J_max": 1.0509433883204762,
+            "F_exact_relative_max": 0.00015932581608687482,
+            "F_discrete_relative_max": 5.063125153400835e-16,
+            "position_exact_max": 1.5405840317057317e-05,
+            "position_discrete_max": 2.482534153247273e-16,
+            "F_spatial_max": 7.464137311540955e-15,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 5.641981679870985e-10,
+            "tau_norm_max": 93831.90875256536,
+            "pressure_mean": -28301.882400264552,
+            "pressure_oracle_abs_max": 0.0
+          }
+        ]
+      },
+      {
+        "id": "stretch-dt0.005",
+        "field": "stretch",
+        "dt": 0.005,
+        "steps": 40,
+        "L": [
+          [
+            0.5,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.25,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "snapshots": [
+          {
+            "step": 0,
+            "time": 0.0,
+            "F_mean": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 0.0,
+            "F_discrete_relative_max": 0.0,
+            "position_exact_max": 0.0,
+            "position_discrete_max": 0.0,
+            "F_spatial_max": 0.0,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 0.0,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 20,
+            "time": 0.1,
+            "F_mean": [
+              [
+                1.0512055032813812,
+                3.610625195209762e-20,
+                1.8521703949469018e-20
+              ],
+              [
+                -5.802838201331725e-20,
+                0.9752946602189388,
+                -2.5147606350931907e-20
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0252351141431044,
+            "J_min": 1.0252351141431046,
+            "J_max": 1.0252351141431046,
+            "F_exact_relative_max": 3.8520060591092084e-05,
+            "F_discrete_relative_max": 2.8401534277988403e-16,
+            "position_exact_max": 3.6828171068154294e-06,
+            "position_discrete_max": 3.1401849173675503e-16,
+            "F_spatial_max": 8.576787871613658e-15,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 6.765313162148945e-10,
+            "tau_norm_max": 45868.210485819356,
+            "pressure_mean": -14019.507857280354,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 40,
+            "time": 0.2,
+            "F_mean": [
+              [
+                1.1050330101290788,
+                -4.993034765343289e-20,
+                3.591194283786151e-20
+              ],
+              [
+                6.531245979978114e-20,
+                0.9511996742515966,
+                -2.6979466288589076e-20
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0511070392720243,
+            "J_min": 1.0511070392720245,
+            "J_max": 1.0511070392720245,
+            "F_exact_relative_max": 7.979129433021612e-05,
+            "F_discrete_relative_max": 7.349998403880527e-16,
+            "position_exact_max": 7.715334333909402e-06,
+            "position_discrete_max": 5.661048867003676e-16,
+            "F_spatial_max": 1.1980639769906842e-14,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 7.734102915835871e-10,
+            "tau_norm_max": 93908.6404503696,
+            "pressure_mean": -28392.7995955692,
+            "pressure_oracle_abs_max": 0.0
+          }
+        ]
+      },
+      {
+        "id": "stretch-dt0.0025",
+        "field": "stretch",
+        "dt": 0.0025,
+        "steps": 80,
+        "L": [
+          [
+            0.5,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.25,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "snapshots": [
+          {
+            "step": 0,
+            "time": 0.0,
+            "F_mean": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 0.0,
+            "F_discrete_relative_max": 0.0,
+            "position_exact_max": 0.0,
+            "position_discrete_max": 0.0,
+            "F_spatial_max": 0.0,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 0.0,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 40,
+            "time": 0.1,
+            "F_mean": [
+              [
+                1.051238272017937,
+                -3.9458188859597945e-20,
+                -6.801436091326395e-21
+              ],
+              [
+                -1.0839681709827544e-19,
+                0.9753022892731,
+                8.739416410055754e-21
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0252750932705923,
+            "J_min": 1.0252750932705925,
+            "J_max": 1.0252750932705925,
+            "F_exact_relative_max": 1.927511741228566e-05,
+            "F_discrete_relative_max": 1.2702060892470292e-16,
+            "position_exact_max": 1.842850998944804e-06,
+            "position_discrete_max": 3.510833468576701e-16,
+            "F_spatial_max": 1.1776740450904651e-14,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 5.943490616120052e-10,
+            "tau_norm_max": 45885.75335226589,
+            "pressure_mean": -14041.718483662517,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 80,
+            "time": 0.2,
+            "F_mean": [
+              [
+                1.10510190455523,
+                -1.1625790670096389e-19,
+                -6.952570129471868e-21
+              ],
+              [
+                -5.3916212926739766e-20,
+                0.9512145554613737,
+                9.497972597828107e-21
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0511890168810223,
+            "J_min": 1.0511890168810227,
+            "J_max": 1.0511890168810227,
+            "F_exact_relative_max": 3.992784372099748e-05,
+            "F_discrete_relative_max": 1.4043546531139355e-16,
+            "position_exact_max": 3.860780378551283e-06,
+            "position_discrete_max": 4.002966042486721e-16,
+            "F_spatial_max": 1.2871407759298272e-14,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 5.818130388220541e-10,
+            "tau_norm_max": 93947.14207858466,
+            "pressure_mean": -28438.342711679175,
+            "pressure_oracle_abs_max": 1.2369127944111824e-10
+          }
+        ]
+      },
+      {
+        "id": "shear-dt0.01",
+        "field": "shear",
+        "dt": 0.01,
+        "steps": 20,
+        "L": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "snapshots": [
+          {
+            "step": 0,
+            "time": 0.0,
+            "F_mean": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 0.0,
+            "F_discrete_relative_max": 0.0,
+            "position_exact_max": 0.0,
+            "position_discrete_max": 0.0,
+            "F_spatial_max": 0.0,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 0.0,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 10,
+            "time": 0.1,
+            "F_mean": [
+              [
+                1.0,
+                0.1000000000000009,
+                -1.4979203712244744e-19
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 2.4031396795821295e-17,
+            "F_discrete_relative_max": 2.4031396795821295e-17,
+            "position_exact_max": 5.551115123125783e-16,
+            "position_discrete_max": 5.551115123125783e-16,
+            "F_spatial_max": 9.298141047242723e-16,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 2.390277641557988e-10,
+            "tau_norm_max": 59127.889330857695,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 20,
+            "time": 0.2,
+            "F_mean": [
+              [
+                1.0,
+                0.2000000000000018,
+                -1.3325655366725403e-19
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 3.1911994789518224e-17,
+            "F_discrete_relative_max": 3.1911994789518224e-17,
+            "position_exact_max": 1.1102230246251565e-15,
+            "position_discrete_max": 1.1102230246251565e-15,
+            "F_spatial_max": 1.80411256360781e-15,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 2.1540373197189363e-10,
+            "tau_norm_max": 119464.2086449757,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          }
+        ]
+      },
+      {
+        "id": "shear-dt0.005",
+        "field": "shear",
+        "dt": 0.005,
+        "steps": 40,
+        "L": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "snapshots": [
+          {
+            "step": 0,
+            "time": 0.0,
+            "F_mean": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 0.0,
+            "F_discrete_relative_max": 0.0,
+            "position_exact_max": 0.0,
+            "position_discrete_max": 0.0,
+            "F_spatial_max": 0.0,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 0.0,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 20,
+            "time": 0.1,
+            "F_mean": [
+              [
+                1.0,
+                0.1000000000000009,
+                -8.062775594334773e-20
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 1.6015670440052746e-17,
+            "F_discrete_relative_max": 1.6015670440052746e-17,
+            "position_exact_max": 8.881784197001252e-16,
+            "position_discrete_max": 8.881784197001252e-16,
+            "F_spatial_max": 9.020568884058633e-16,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 2.390279646460998e-10,
+            "tau_norm_max": 59127.88933085772,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 40,
+            "time": 0.2,
+            "F_mean": [
+              [
+                1.0,
+                0.2000000000000018,
+                -5.432786606609197e-20
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 4.780256318802852e-17,
+            "F_discrete_relative_max": 4.780256318802852e-17,
+            "position_exact_max": 1.7763568394002505e-15,
+            "position_discrete_max": 1.7763568394002505e-15,
+            "F_spatial_max": 1.720848489251941e-15,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 1.6800866367700272e-10,
+            "tau_norm_max": 119464.2086449757,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          }
+        ]
+      },
+      {
+        "id": "shear-dt0.0025",
+        "field": "shear",
+        "dt": 0.0025,
+        "steps": 80,
+        "L": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ],
+        "snapshots": [
+          {
+            "step": 0,
+            "time": 0.0,
+            "F_mean": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 0.0,
+            "F_discrete_relative_max": 0.0,
+            "position_exact_max": 0.0,
+            "position_discrete_max": 0.0,
+            "F_spatial_max": 0.0,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 0.0,
+            "tau_norm_max": 0.0,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 40,
+            "time": 0.1,
+            "F_mean": [
+              [
+                1.0,
+                0.1000000000000009,
+                -6.72991525244577e-20
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 2.40169354811739e-17,
+            "F_discrete_relative_max": 2.40169354811739e-17,
+            "position_exact_max": 2.1094237467877974e-15,
+            "position_discrete_max": 2.1094237467877974e-15,
+            "F_spatial_max": 8.604231372520394e-16,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 2.386561349501875e-10,
+            "tau_norm_max": 59127.889330857724,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          },
+          {
+            "step": 80,
+            "time": 0.2,
+            "F_mean": [
+              [
+                1.0,
+                0.2000000000000018,
+                -4.566047947694022e-20
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "J_mean": 1.0,
+            "J_min": 1.0,
+            "J_max": 1.0,
+            "F_exact_relative_max": 6.36904354065316e-17,
+            "F_discrete_relative_max": 6.36904354065316e-17,
+            "position_exact_max": 4.218847493575595e-15,
+            "position_discrete_max": 4.218847493575595e-15,
+            "F_spatial_max": 1.6653361899218409e-15,
+            "Fp_identity_max": 0.0,
+            "tau_oracle_abs_max": 1.0518506437000805e-10,
+            "tau_norm_max": 119464.20864497568,
+            "pressure_mean": 0.0,
+            "pressure_oracle_abs_max": 0.0
+          }
+        ]
+      }
+    ],
+    "stress": [
+      {
+        "name": "identity",
+        "id": 0,
+        "F": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "J": 1.0,
+        "tau": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "tau_norm": 0.0,
+        "pressure": 0.0,
+        "tau_oracle_abs": 0.0,
+        "tau_trace_abs": 0.0,
+        "tau_asymmetry": 0.0,
+        "tangent_asymmetry_relative": 0.0,
+        "tangent": [
+          {
+            "epsilon": 0.0001,
+            "native_relative": 6.72144035409268e-09,
+            "independent_relative": 6.721564648547236e-09
+          },
+          {
+            "epsilon": 1e-05,
+            "native_relative": 6.888758996993757e-11,
+            "independent_relative": 6.754752226423931e-11
+          },
+          {
+            "epsilon": 1e-06,
+            "native_relative": 1.0833878218166186e-10,
+            "independent_relative": 8.611944230046256e-11
+          }
+        ]
+      },
+      {
+        "name": "rotation30",
+        "id": 55,
+        "F": [
+          [
+            0.8660254037844387,
+            -0.49999999999999994,
+            0.0
+          ],
+          [
+            0.49999999999999994,
+            0.8660254037844387,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "J": 1.0,
+        "tau": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "tau_norm": 0.0,
+        "pressure": 0.0,
+        "tau_oracle_abs": 8.012344526598182e-11,
+        "tau_trace_abs": 0.0,
+        "tau_asymmetry": 0.0,
+        "tangent_asymmetry_relative": 3.825797868230142e-17,
+        "tangent": [
+          {
+            "epsilon": 0.0001,
+            "native_relative": 6.173528833640708e-09,
+            "independent_relative": 6.1734451796545694e-09
+          },
+          {
+            "epsilon": 1e-05,
+            "native_relative": 6.339179049549038e-11,
+            "independent_relative": 6.268838208651189e-11
+          },
+          {
+            "epsilon": 1e-06,
+            "native_relative": 1.9889985430615744e-10,
+            "independent_relative": 2.665979718031036e-10
+          }
+        ]
+      },
+      {
+        "name": "rotation90",
+        "id": 110,
+        "F": [
+          [
+            2.220446049250313e-16,
+            -1.0,
+            0.0
+          ],
+          [
+            1.0,
+            2.220446049250313e-16,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "J": 1.0,
+        "tau": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "tau_norm": 0.0,
+        "pressure": 0.0,
+        "tau_oracle_abs": 0.0,
+        "tau_trace_abs": 0.0,
+        "tau_asymmetry": 0.0,
+        "tangent_asymmetry_relative": 9.809155395003131e-33,
+        "tangent": [
+          {
+            "epsilon": 0.0001,
+            "native_relative": 6.721522933113719e-09,
+            "independent_relative": 6.721715418351958e-09
+          },
+          {
+            "epsilon": 1e-05,
+            "native_relative": 6.803017663709242e-11,
+            "independent_relative": 6.866226233298454e-11
+          },
+          {
+            "epsilon": 1e-06,
+            "native_relative": 1.1248731623510627e-10,
+            "independent_relative": 1.3459553782282864e-10
+          }
+        ]
+      },
+      {
+        "name": "isotropic095",
+        "id": 165,
+        "F": [
+          [
+            0.95,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.95,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.95
+          ]
+        ],
+        "J": 0.8573749999999999,
+        "tau": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "tau_norm": 0.0,
+        "pressure": 79236.11111111118,
+        "tau_oracle_abs": 0.0,
+        "tau_trace_abs": 0.0,
+        "tau_asymmetry": 0.0,
+        "tangent_asymmetry_relative": 0.0,
+        "tangent": [
+          {
+            "epsilon": 0.0001,
+            "native_relative": 7.447635043741477e-09,
+            "independent_relative": 7.447790042652241e-09
+          },
+          {
+            "epsilon": 1e-05,
+            "native_relative": 6.928474774107205e-11,
+            "independent_relative": 7.175173168930454e-11
+          },
+          {
+            "epsilon": 1e-06,
+            "native_relative": 5.298008807018877e-11,
+            "independent_relative": 1.0520340736088598e-10
+          }
+        ]
+      },
+      {
+        "name": "isotropic105",
+        "id": 220,
+        "F": [
+          [
+            1.05,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.05,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.05
+          ]
+        ],
+        "J": 1.1576250000000001,
+        "tau": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "tau_norm": 0.0,
+        "pressure": -87569.44444444453,
+        "tau_oracle_abs": 0.0,
+        "tau_trace_abs": 0.0,
+        "tau_asymmetry": 0.0,
+        "tangent_asymmetry_relative": 0.0,
+        "tangent": [
+          {
+            "epsilon": 0.0001,
+            "native_relative": 6.096847864829209e-09,
+            "independent_relative": 6.097240881585705e-09
+          },
+          {
+            "epsilon": 1e-05,
+            "native_relative": 6.063320638390574e-11,
+            "independent_relative": 6.42244294593718e-11
+          },
+          {
+            "epsilon": 1e-06,
+            "native_relative": 1.0809372308151547e-10,
+            "independent_relative": 1.448564712763366e-10
+          }
+        ]
+      },
+      {
+        "name": "axial090",
+        "id": 275,
+        "F": [
+          [
+            0.9,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "J": 0.9,
+        "tau": [
+          [
+            -55695.06660274929,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            27847.533301374646,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            27847.533301374646
+          ]
+        ],
+        "tau_norm": 68212.24718353017,
+        "pressure": 55555.55555555555,
+        "tau_oracle_abs": 7.128953417946986e-11,
+        "tau_trace_abs": 0.0,
+        "tau_asymmetry": 0.0,
+        "tangent_asymmetry_relative": 5.776210702141021e-17,
+        "tangent": [
+          {
+            "epsilon": 0.0001,
+            "native_relative": 7.686789112273357e-09,
+            "independent_relative": 7.686413970716911e-09
+          },
+          {
+            "epsilon": 1e-05,
+            "native_relative": 7.737846625568636e-11,
+            "independent_relative": 7.734586534761621e-11
+          },
+          {
+            "epsilon": 1e-06,
+            "native_relative": 7.999291476080462e-11,
+            "independent_relative": 8.486678868409317e-11
+          }
+        ]
+      },
+      {
+        "name": "axial110",
+        "id": 330,
+        "F": [
+          [
+            1.1,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "J": 1.1,
+        "tau": [
+          [
+            55665.95988342225,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -27832.97994171113,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -27832.97994171113
+          ]
+        ],
+        "tau_norm": 68176.59887831134,
+        "pressure": -55555.55555555561,
+        "tau_oracle_abs": 0.0,
+        "tau_trace_abs": 1.4551915228366852e-11,
+        "tau_asymmetry": 0.0,
+        "tangent_asymmetry_relative": 6.611197954556673e-17,
+        "tangent": [
+          {
+            "epsilon": 0.0001,
+            "native_relative": 6.597426815951813e-09,
+            "independent_relative": 6.597041209102561e-09
+          },
+          {
+            "epsilon": 1e-05,
+            "native_relative": 6.690054429155636e-11,
+            "independent_relative": 6.793887230891841e-11
+          },
+          {
+            "epsilon": 1e-06,
+            "native_relative": 3.9953050556617354e-11,
+            "independent_relative": 1.0033187131707726e-10
+          }
+        ]
+      },
+      {
+        "name": "shear-negative",
+        "id": 385,
+        "F": [
+          [
+            1.0,
+            -0.1,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "J": 1.0,
+        "tau": [
+          [
+            3127.8160370491087,
+            -41718.65254675646,
+            0.0
+          ],
+          [
+            -41718.65254675649,
+            -1044.0492176265373,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -2083.7668194225716
+          ]
+        ],
+        "tau_norm": 59127.889330857695,
+        "pressure": 0.0,
+        "tau_oracle_abs": 2.390238118515815e-10,
+        "tau_trace_abs": 0.0,
+        "tau_asymmetry": 5.144878968614994e-11,
+        "tangent_asymmetry_relative": 3.345702373336939e-17,
+        "tangent": [
+          {
+            "epsilon": 0.0001,
+            "native_relative": 6.7663355316014165e-09,
+            "independent_relative": 6.76634766435659e-09
+          },
+          {
+            "epsilon": 1e-05,
+            "native_relative": 6.452207695066097e-11,
+            "independent_relative": 6.233868729376469e-11
+          },
+          {
+            "epsilon": 1e-06,
+            "native_relative": 9.137835375995218e-11,
+            "independent_relative": 3.337386050096413e-09
+          }
+        ]
+      },
+      {
+        "name": "shear-positive",
+        "id": 440,
+        "F": [
+          [
+            1.0,
+            0.1,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "J": 1.0,
+        "tau": [
+          [
+            3127.8160370491087,
+            41718.65254675646,
+            0.0
+          ],
+          [
+            41718.65254675649,
+            -1044.0492176265373,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -2083.7668194225716
+          ]
+        ],
+        "tau_norm": 59127.889330857695,
+        "pressure": 0.0,
+        "tau_oracle_abs": 2.390238118515815e-10,
+        "tau_trace_abs": 0.0,
+        "tau_asymmetry": 5.144878968614994e-11,
+        "tangent_asymmetry_relative": 3.345702373336939e-17,
+        "tangent": [
+          {
+            "epsilon": 0.0001,
+            "native_relative": 6.7663355316014165e-09,
+            "independent_relative": 6.76634766435659e-09
+          },
+          {
+            "epsilon": 1e-05,
+            "native_relative": 6.452207695066097e-11,
+            "independent_relative": 6.233868729376469e-11
+          },
+          {
+            "epsilon": 1e-06,
+            "native_relative": 9.137835375995218e-11,
+            "independent_relative": 3.337386050096413e-09
+          }
+        ]
+      },
+      {
+        "name": "rotated-axial110",
+        "id": 495,
+        "F": [
+          [
+            0.9526279441628827,
+            -0.49999999999999994,
+            0.0
+          ],
+          [
+            0.5499999999999999,
+            0.8660254037844387,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "J": 1.1,
+        "tau": [
+          [
+            34791.22492713889,
+            36156.101538816816,
+            0.0
+          ],
+          [
+            36156.101538816845,
+            -6958.244985427776,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -27832.979941711117
+          ]
+        ],
+        "tau_norm": 68176.59887831131,
+        "pressure": -55555.55555555561,
+        "tau_oracle_abs": 4.874925537754242e-11,
+        "tau_trace_abs": 7.275957614183426e-12,
+        "tau_asymmetry": 4.1159031748919956e-11,
+        "tangent_asymmetry_relative": 1.0615296918734456e-16,
+        "tangent": [
+          {
+            "epsilon": 0.0001,
+            "native_relative": 6.1199063961734454e-09,
+            "independent_relative": 6.119821213944711e-09
+          },
+          {
+            "epsilon": 1e-05,
+            "native_relative": 5.99737611856908e-11,
+            "independent_relative": 6.339174187992961e-11
+          },
+          {
+            "epsilon": 1e-06,
+            "native_relative": 8.619353263197144e-11,
+            "independent_relative": 2.5004572831094727e-10
+          }
+        ]
+      },
+      {
+        "name": "rotated-shear-positive",
+        "id": 550,
+        "F": [
+          [
+            0.8660254037844387,
+            -0.41339745962155605,
+            0.0
+          ],
+          [
+            0.49999999999999994,
+            0.9160254037844388,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "J": 1.0,
+        "tau": [
+          [
+            -34044.56319376727,
+            22665.796919235665,
+            0.0
+          ],
+          [
+            22665.796919235574,
+            36128.330013189894,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -2083.766819422626
+          ]
+        ],
+        "tau_norm": 59127.88933085773,
+        "pressure": 0.0,
+        "tau_oracle_abs": 1.6705575806139454e-10,
+        "tau_trace_abs": 5.4569682106375694e-12,
+        "tau_asymmetry": 1.2862197421537486e-10,
+        "tangent_asymmetry_relative": 1.1118494910727738e-16,
+        "tangent": [
+          {
+            "epsilon": 0.0001,
+            "native_relative": 6.352103715081465e-09,
+            "independent_relative": 6.352071611810242e-09
+          },
+          {
+            "epsilon": 1e-05,
+            "native_relative": 5.990637654853362e-11,
+            "independent_relative": 6.37273929668557e-11
+          },
+          {
+            "epsilon": 1e-06,
+            "native_relative": 1.0043292327103481e-10,
+            "independent_relative": 3.3401476065180165e-09
+          }
+        ]
+      }
+    ],
+    "objectivity": [
+      {
+        "base": "axial110",
+        "tau_absolute": 3.8938696213531596e-11,
+        "tau_relative": 5.711445987945719e-16,
+        "pressure_difference": 0.0
+      },
+      {
+        "base": "shear-positive",
+        "tau_absolute": 1.1521542635537565e-10,
+        "tau_relative": 1.9485800636426057e-15,
+        "pressure_difference": 0.0
+      }
+    ],
+    "all_stress_evaluations": {
+      "count": 605,
+      "F_input_error_max": 0.0,
+      "Fp_identity_max": 0.0,
+      "tau_oracle_abs_max": 6.190635601925787e-09,
+      "pressure_oracle_abs_max": 1.2369127944111824e-10
+    },
+    "software": {
+      "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+      "numpy": "2.3.0",
+      "scipy": "1.15.3"
+    },
+    "analysis_sha256": "f85c8e83be7952a31168fa8c2a870632307d96b23532ee956cd4d2f08e82fa1a",
+    "raw_hashes_verified": true
+  }
+}

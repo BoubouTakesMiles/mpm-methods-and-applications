@@ -1,0 +1,165 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\braking-cylinder\\derived\\results.json",
+  "source_sha256": "03862a2b865c4b00cbc62a3c4060b52d844ca5b626136d6ce6f9c9d58582d9d1",
+  "selection": [
+    "unbaffled-v3",
+    "disk-baffles-v3"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "cases": [
+      {
+        "case": "unbaffled-v3",
+        "complete": true,
+        "status": {
+          "completed_steps": "6000",
+          "requested_steps": "6000",
+          "saved_frames": "151",
+          "particles": "8320",
+          "error": ""
+        },
+        "frames": 151,
+        "final_time_s": 3.0,
+        "particles": 8320,
+        "mass_kg": 31.73828125,
+        "reference_volume_m3": 0.03173828125,
+        "initial_top_reference_envelope_m": 0.1875,
+        "initial_top_particle_y_m": 0.4296875,
+        "initial_com_m": [
+          0.5,
+          0.36117788461538464,
+          0.5
+        ],
+        "particle_mass_values_kg": [
+          0.003814697265625
+        ],
+        "finite": true,
+        "mass_exact": true,
+        "all_liquid": true,
+        "enthalpy_unchanged": true,
+        "min_footprint_gap_m": -1.887379141862766e-15,
+        "min_detF": 0.974007473915381,
+        "stored_volume_ratio_range": [
+          0.9991652927786709,
+          1.0
+        ],
+        "before_braking": {
+          "window_s": [
+            0.0,
+            0.4
+          ],
+          "com_x_excursion_m": 2.4424906541753444e-15,
+          "mean_kinetic_J": 0.0006856134975079753,
+          "max_end_height_difference_m": 3.3306690738754696e-16,
+          "max_axial_rms_m_s": 0.0014106125842999926
+        },
+        "after_braking": {
+          "window_s": [
+            0.9,
+            3.0
+          ],
+          "com_x_excursion_m": 0.07839908015842573,
+          "mean_kinetic_J": 0.22933257180729902,
+          "max_end_height_difference_m": 0.13187883507804543,
+          "max_axial_rms_m_s": 0.2596379242303068
+        },
+        "final": {
+          "time_s": 3.0,
+          "mass_kg": 31.73828125,
+          "com_x_m": 0.502656156262565,
+          "com_y_m": 0.3635444706733069,
+          "com_z_m": 0.4999867894823113,
+          "kinetic_J": 0.0032277911538943146,
+          "axial_rms_m_s": 0.009589354673802808,
+          "max_speed_m_s": 0.036806720685278876,
+          "minimum_footprint_gap_m": 0.0,
+          "stored_volume_ratio": 0.9992648787685265,
+          "minimum_detF": 0.9841999572174076,
+          "left_height_m": 0.19156612956850438,
+          "right_height_m": 0.19589248684129051,
+          "end_height_difference_m": 0.00432635727278613
+        }
+      },
+      {
+        "case": "disk-baffles-v3",
+        "complete": true,
+        "status": {
+          "completed_steps": "6000",
+          "requested_steps": "6000",
+          "saved_frames": "151",
+          "particles": "8440",
+          "error": ""
+        },
+        "frames": 151,
+        "final_time_s": 3.0,
+        "particles": 8440,
+        "mass_kg": 31.73828125,
+        "reference_volume_m3": 0.03173828125,
+        "initial_top_reference_envelope_m": 0.20275592440007456,
+        "initial_top_particle_y_m": 0.4453125,
+        "initial_com_m": [
+          0.5000000000000007,
+          0.3693659855769244,
+          0.49999999999999933
+        ],
+        "particle_mass_values_kg": [
+          0.0032991976351351353,
+          0.003814697265625
+        ],
+        "finite": true,
+        "mass_exact": true,
+        "all_liquid": true,
+        "enthalpy_unchanged": true,
+        "min_footprint_gap_m": -1.6653345369377348e-15,
+        "min_detF": 0.9782817918165787,
+        "stored_volume_ratio_range": [
+          0.9991385109235431,
+          1.0
+        ],
+        "before_braking": {
+          "window_s": [
+            0.0,
+            0.4
+          ],
+          "com_x_excursion_m": 7.193488804624337e-08,
+          "mean_kinetic_J": 0.0007115748649110298,
+          "max_end_height_difference_m": 4.717093806394512e-06,
+          "max_axial_rms_m_s": 0.0012193252673479125
+        },
+        "after_braking": {
+          "window_s": [
+            0.9,
+            3.0
+          ],
+          "com_x_excursion_m": 0.004077181337273084,
+          "mean_kinetic_J": 0.0020352038018708785,
+          "max_end_height_difference_m": 0.029495707817156047,
+          "max_axial_rms_m_s": 0.02219024488962442
+        },
+        "final": {
+          "time_s": 3.0,
+          "mass_kg": 31.73828125,
+          "com_x_m": 0.5028721390384893,
+          "com_y_m": 0.3697764528443222,
+          "com_z_m": 0.49998317217217914,
+          "kinetic_J": 0.0007967093306202717,
+          "axial_rms_m_s": 0.002342726968706771,
+          "max_speed_m_s": 0.022273343883545536,
+          "minimum_footprint_gap_m": -1.3877787807814457e-15,
+          "stored_volume_ratio": 0.9992015724555738,
+          "minimum_detF": 0.9782817918165787,
+          "left_height_m": 0.20177658375052937,
+          "right_height_m": 0.2093984860099497,
+          "end_height_difference_m": 0.007621902259420332
+        }
+      }
+    ],
+    "equal_mass": true,
+    "reductions_percent": {
+      "com_x_excursion_m": 94.799452584094,
+      "mean_kinetic_J": 99.11255353488077,
+      "max_end_height_difference_m": 77.63423691170718,
+      "max_axial_rms_m_s": 91.45338842335644
+    }
+  }
+}

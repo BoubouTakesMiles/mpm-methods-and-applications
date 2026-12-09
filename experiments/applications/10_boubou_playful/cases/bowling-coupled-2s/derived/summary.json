@@ -1,0 +1,117 @@
+{
+  "case": "bowling-coupled-2s",
+  "kind": "bowling",
+  "particle_count": 9950,
+  "saved_frames": 1,
+  "simulated_time_s": 0.0,
+  "requested_time_s": 2.0,
+  "completed_requested_duration": false,
+  "wall_seconds": 188.9059926000191,
+  "all_saved_values_finite": true,
+  "particle_masses_unchanged": true,
+  "enthalpy_unchanged_every_saved_frame": true,
+  "all_particles_remain_solid": true,
+  "maximum_Fp_identity_error": 0,
+  "minimum_saved_elastic_determinant": 1.0,
+  "maximum_saved_speed_m_s": 0,
+  "solver_status": {
+    "completed_steps": "0",
+    "simulated_seconds": "0",
+    "requested_seconds": "2",
+    "saved_frames": "1",
+    "particles": "9950",
+    "wall_seconds": "0",
+    "rejected_attempts": "0",
+    "heat_transfer": "disabled",
+    "error": ""
+  },
+  "letter_results": {
+    "B1": {
+      "final_displacement_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "final_best_fit_z_rotation_deg": 4.1428714965506354e-17,
+      "final_upright_axis_tilt_deg": 1.2074182697257333e-06,
+      "maximum_upright_axis_tilt_deg": 1.2074182697257333e-06,
+      "final_vertical_extent_m": 0.11351351351351355
+    },
+    "O2": {
+      "final_displacement_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "final_best_fit_z_rotation_deg": -3.5340064096431907e-16,
+      "final_upright_axis_tilt_deg": 1.4787793334710982e-06,
+      "maximum_upright_axis_tilt_deg": 1.4787793334710982e-06,
+      "final_vertical_extent_m": 0.11351351351351355
+    },
+    "U3": {
+      "final_displacement_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "final_best_fit_z_rotation_deg": -6.574485715739328e-15,
+      "final_upright_axis_tilt_deg": 0.0,
+      "maximum_upright_axis_tilt_deg": 0.0,
+      "final_vertical_extent_m": 0.11351351351351355
+    },
+    "B4": {
+      "final_displacement_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "final_best_fit_z_rotation_deg": 2.214297050047334e-15,
+      "final_upright_axis_tilt_deg": 0.0,
+      "maximum_upright_axis_tilt_deg": 0.0,
+      "final_vertical_extent_m": 0.11351351351351355
+    },
+    "O5": {
+      "final_displacement_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "final_best_fit_z_rotation_deg": -1.89606888941047e-16,
+      "final_upright_axis_tilt_deg": 8.537736462515939e-07,
+      "maximum_upright_axis_tilt_deg": 8.537736462515939e-07,
+      "final_vertical_extent_m": 0.11351351351351355
+    },
+    "U6": {
+      "final_displacement_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "final_best_fit_z_rotation_deg": 2.467559086355993e-15,
+      "final_upright_axis_tilt_deg": 0.0,
+      "maximum_upright_axis_tilt_deg": 0.0,
+      "final_vertical_extent_m": 0.11351351351351355
+    }
+  },
+  "rotation_method": "Mass-weighted proper orthogonal Procrustes fit to initial saved positions. A deformable letter is approximated by one rotation; this is not a rigid-body assumption in the simulation.",
+  "software": {
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "numpy": "2.3.0",
+    "matplotlib": "3.10.3"
+  },
+  "limitations": [
+    "Qualitative presentation material, not calibrated rubber.",
+    "One shared mechanical field for all letters; contacting letters can exchange momentum through that field.",
+    "Graphical surfaces reconstruct the same saved material points.",
+    "Floor and retaining planes retain the existing contact rule; no restitution change.",
+    "The user-approved rigid ball follows a prescribed path and does not slow down in response to the letters."
+  ],
+  "ball_path_max_error_m": 0.0,
+  "termination": {
+    "stopped_by": "AM",
+    "reason": "Repeated contact-position consistency failures at time zero. Attempted time steps 0.0025, 0.00125 and 0.000625 s were rejected; retries were too slow for the requested inexpensive presentation scene.",
+    "method": "Stopped only the exact verified software-coupled/solver.exe process, PID 29660, after checking its executable path and bowling-coupled-2s command line.",
+    "saved_result": "Initial frame only; no successful bowling motion is claimed.",
+    "raw_data_policy": "Original saved frame, logs and status file preserved without alteration. The last status file predates the forced termination."
+  }
+}

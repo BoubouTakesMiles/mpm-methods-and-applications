@@ -1,0 +1,35 @@
+{
+  "id": "05_phase_change/release-grid",
+  "name": "release-grid",
+  "unit": "05_phase_change",
+  "path": "experiments/showcases/05_phase_change/cases/release-grid",
+  "role": "main",
+  "report_locator": "Part II, Heat transport and phase change; Appendix A melting comparison images",
+  "inclusion_reason": "Stationary fronts, mechanical release and thermal-cycle/refinement checks explicitly cited.",
+  "build": "melting_check",
+  "command": [
+    "{root}/software/builds/melting_check/original.exe",
+    "{root}/experiments/showcases/05_phase_change/cases/release-grid/inputs/release-grid.txt",
+    "{output}/release-grid"
+  ],
+  "environment": {},
+  "output_prefix": "release-grid",
+  "inputs": [
+    "experiments/showcases/05_phase_change/cases/release-grid/inputs/release-grid.txt"
+  ],
+  "raw": [
+    "experiments/showcases/05_phase_change/cases/release-grid/raw/release-grid.bin",
+    "experiments/showcases/05_phase_change/cases/release-grid/raw/release-grid.frames.csv",
+    "experiments/showcases/05_phase_change/cases/release-grid/raw/release-grid.log",
+    "experiments/showcases/05_phase_change/cases/release-grid/raw/release-grid.mixed.jsonl",
+    "experiments/showcases/05_phase_change/cases/release-grid/raw/release-grid.projection.jsonl",
+    "experiments/showcases/05_phase_change/cases/release-grid/raw/release-grid.regions.jsonl",
+    "experiments/showcases/05_phase_change/cases/release-grid/raw/release-grid.spray.jsonl",
+    "experiments/showcases/05_phase_change/cases/release-grid/raw/release-grid.status.txt",
+    "experiments/showcases/05_phase_change/cases/release-grid/raw/release-grid.steps.csv",
+    "experiments/showcases/05_phase_change/cases/release-grid/raw/release-grid.thermal.jsonl"
+  ],
+  "fields": 38,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/05_phase_change/cases/release-grid/record.json"
+}

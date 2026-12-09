@@ -1,0 +1,20 @@
+{
+  "id": "layer-rest",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\layer-rest.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\layer-rest"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\layer-rest.bin": "9fa0f6f8317459140dbd89e65ea19072f8448a37e2a37ad5cac1b7d58bcfe323",
+    "runs\\layer-rest.connection.jsonl": "76ea50c7c4f163c48bac1f97d649e13c634a78c2c25c9ea52bbb8999ab16f581",
+    "runs\\layer-rest.frames.csv": "e76fdb4205edcf279c7567066dfe95cc98b8179ea595cc25316c07d63280fb8e",
+    "runs\\layer-rest.log": "03034285f182f0abc9c64b2fb66a6086fb3e689af9ce313dcf3a03f1c06f5aa5",
+    "runs\\layer-rest.projection.jsonl": "8c0a874a76fdafda7ffa2ff21d328644b6af536e904985bbb3c8306aa911b9fd",
+    "runs\\layer-rest.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+    "runs\\layer-rest.spray.jsonl": "dc6eb6c17a5aeaa3eb87243377bf09c0186f9f16b8cf30827ecbe30969cb356e",
+    "runs\\layer-rest.status.txt": "37b063d9ecec7c6179f8297eb7a59285700d71916d97c883ba6c355c2132225b",
+    "runs\\layer-rest.steps.csv": "e5f34d5da99993b25a49923409bd9d9b765986d9e2f1d45fce39beec827064e8"
+  }
+}

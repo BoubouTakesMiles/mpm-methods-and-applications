@@ -1,0 +1,5 @@
+completed_steps=4000
+requested_steps=4000
+saved_frames=501
+particles=1024
+error=

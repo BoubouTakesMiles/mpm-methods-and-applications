@@ -1,0 +1,49 @@
+{
+  "case": {
+    "id": "disk-baffles",
+    "variant": 1,
+    "n": 32,
+    "dt": 0.0005,
+    "duration_s": 3.0,
+    "steps": 6000,
+    "stride": 40,
+    "run_id": "disk-baffles-v3"
+  },
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\braking-cylinder\\scene.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\braking-cylinder\\inputs\\disk-baffles-v3.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\braking-cylinder\\runs\\disk-baffles-v3"
+  ],
+  "input": "1 32 0.0005 6000 40\n",
+  "source_hashes": {
+    "scene.cu": "a3680ce8364ee934dc8bb56a436e6192190a57e3777029349c8549416c52d6b4",
+    "tank_geometry.cuh": "30d92828003c5cad936d3426a83d5275959328550c3e8436bea0d350beff1125",
+    "scene.exe": "67f541ec83c14f878fbaf74c24fc474cdcdc6f989bcd8f2dbbaa5b7c4f03f707",
+    "src\\averaged_bulk.cuh": "08add8edba4dd75a1023fc0733d851c736dcaba12901e207eac42192c8fa3f67",
+    "src\\brittle_check.cu": "efea8f31ad9057bfa134aebd8d33b765c7ac31f235fce72d85eb8950a29772c4",
+    "src\\checkpoint.cuh": "f2108d10b60218366622463d050ce2ab05a6c2239f07addf953b67cf6c126fad",
+    "src\\connect.cuh": "8eda646003ab587af62f7e6cbb3d871c61089c6ab8f2449c2e660e229abd600f",
+    "src\\contact_fallback.hpp": "e803ed6d4fc64fe840735a2d2d69747fc2d0f5fb804df51801a4081a4db9ff70",
+    "src\\contact_precise.cuh": "94a6177420ae7c816065d5e69ce6689350948e2ce099d84df228c0c8ba6f7ec7",
+    "src\\contact_primal.hpp": "6708f933d05b8406d8ed77a5dafd26f9cd4a154f46f72bcbf6c54a43a5045744",
+    "src\\coupled_variational.cuh": "2c858f2a967522df33f62b45efb40cc53b990a5cc9aeda873a8a3d73976ac16a",
+    "src\\course_check.cu": "5c975a42c8ece92cd057607fb63c4f51a02d978fdfeca271974bd6e39cd9663c",
+    "src\\hybrid_check.cu": "c8a1d8b816e140d6ca86c4ff1fc09bfba6520de2da4dec566caa7d36817b89bc",
+    "src\\integrated_kernels.cuh": "c4307463e454ae83b73d05e0e05da509ee80090c48c4d693f871f5ffab59cf76",
+    "src\\integrated_mixed.cuh": "dd2a36608d8a11640ba9544ae02558d2c6a01a5e2852329068873ebdd3e2d1fd",
+    "src\\mpm.cu": "c43168e9a834d90695d2df6ef4e1b7a916d64af3f9a251c769e74203443a556e",
+    "src\\mpm_core.cuh": "b14cf99bac21a3bd9fab9e6f74999a897a03363fb0025800d4b5c91fc23c7e2b",
+    "src\\objects.cuh": "19c2f2f249201c5f13769cbe4e41f31848bc2eaa4877ec904092812fc4b534b1",
+    "src\\particle_bulk.cuh": "7b1f8212ae53fc30b690dfeb41d421ba25bb364c9845c95c7e703506aa4f72bc",
+    "src\\phase_contact.cuh": "9ac45516e1eef140f066e6b664b9d60f1fbfa531c817575372cf8ce344354875",
+    "src\\pressure_boundary.cuh": "a9b782934d924bff318d1bfa4c2f640f9a1f6f99ef08509a70dee745af13f0a7",
+    "src\\progress.hpp": "1da3a75c1a9c9247a664e1a031734ddf1fdc70f7df49ea35e60eb93e3a909c43",
+    "src\\reference_svd.cuh": "eb342530ffe0ef3e6c56b2266c908a2f5531f40c3b00fcdd614c72169745c897",
+    "src\\region_transfer.cuh": "513c7b7fb7dac85b6dd2b3758fdb9694bde5280ddd7a05d316297a98d60c90ec",
+    "src\\simultaneous_contact.cuh": "93e927fc243d213f357a92f851b53566a9a88b62e0e67788429cb32e2e2fc57d",
+    "src\\solid_wall.cuh": "3c13eda64c655ca9428b8b57194eab6aa50526db3f14990126a22e708ccd7556",
+    "src\\spray.cuh": "e94b3d3e6022c2960fdfc062cb7ec79e77dcb480ffad7c8582ee16e7ced66cd2"
+  },
+  "exit_code": 0,
+  "wall_seconds": 398.034862600005
+}

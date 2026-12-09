@@ -1,0 +1,21 @@
+{
+  "melt-pilot": {
+    "saved_end_s": 2.08,
+    "steps_end_s": 2.0875,
+    "saved_frames": 105,
+    "particles": 1092,
+    "finite": true,
+    "mass_initial_kg": 4.1656494140625,
+    "mass_final_kg": 4.1656494140625,
+    "reference_volume_m3": 0.0041656494140625,
+    "represented_volume_m3": 0.004154688017352552,
+    "minimum_det_F": 0.9491548864479112,
+    "max_liquid_fraction": 1.0,
+    "final_liquid_fraction": 0.0,
+    "final_liquid_phase_fraction": 0.0,
+    "final_above_rim_centre_mass_fraction": 0.23809523809523808,
+    "max_y_m": 0.4474953802513955,
+    "min_y_m": 0.33940175761702984,
+    "final_kinetic_J": 2.1567227441823667e-07
+  }
+}

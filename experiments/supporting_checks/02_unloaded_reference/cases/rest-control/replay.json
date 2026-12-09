@@ -1,0 +1,34 @@
+{
+  "id": "02_unloaded_reference/rest-control",
+  "name": "rest-control",
+  "unit": "02_unloaded_reference",
+  "path": "experiments/supporting_checks/02_unloaded_reference/cases/rest-control",
+  "role": "supporting",
+  "report_locator": "Appendix A, Unloaded solid-release control",
+  "inclusion_reason": "Only the unloaded reference shown in the report; older loaded release runs are excluded.",
+  "build": "solid_reference",
+  "command": [
+    "{root}/software/builds/solid_reference/original.exe",
+    "{root}/experiments/supporting_checks/02_unloaded_reference/cases/rest-control/inputs/rest-control.txt",
+    "{output}/rest-control"
+  ],
+  "environment": {},
+  "output_prefix": "rest-control",
+  "inputs": [
+    "experiments/supporting_checks/02_unloaded_reference/cases/rest-control/inputs/rest-control.txt"
+  ],
+  "raw": [
+    "experiments/supporting_checks/02_unloaded_reference/cases/rest-control/raw/rest-control.bin",
+    "experiments/supporting_checks/02_unloaded_reference/cases/rest-control/raw/rest-control.frames.csv",
+    "experiments/supporting_checks/02_unloaded_reference/cases/rest-control/raw/rest-control.log",
+    "experiments/supporting_checks/02_unloaded_reference/cases/rest-control/raw/rest-control.mixed.jsonl",
+    "experiments/supporting_checks/02_unloaded_reference/cases/rest-control/raw/rest-control.projection.jsonl",
+    "experiments/supporting_checks/02_unloaded_reference/cases/rest-control/raw/rest-control.regions.jsonl",
+    "experiments/supporting_checks/02_unloaded_reference/cases/rest-control/raw/rest-control.spray.jsonl",
+    "experiments/supporting_checks/02_unloaded_reference/cases/rest-control/raw/rest-control.status.txt",
+    "experiments/supporting_checks/02_unloaded_reference/cases/rest-control/raw/rest-control.steps.csv"
+  ],
+  "fields": 37,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/supporting_checks/02_unloaded_reference/cases/rest-control/record.json"
+}

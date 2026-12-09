@@ -1,0 +1,28 @@
+{
+  "kind": "bounce",
+  "particle_count": 9950,
+  "saved_frames": 99,
+  "last_saved_time_s": 2.45,
+  "video_fps": 40,
+  "video_frames": 99,
+  "video": "BOUBOU-bounce-white-surface.mp4",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "new_simulation": false,
+  "walls_visible": false,
+  "background": "white",
+  "method": "All saved particles, current-volume weighted trilinear density splat; Gaussian sigma 0.6 particle spacings; isovalue 0.32; 12 windowed-sinc smoothing iterations, passband 0.15. Graphical surface estimate. Floor clips display density only. No temporal interpolation.",
+  "voxel_spacing_m": 0.002702702702702703,
+  "source_case": "C:\\Users\\Lenovo\\Desktop\\capstone_final\\experiments\\applications\\09_boubou_bounce\\cases\\soft-bounce-5s",
+  "source_hashes": {
+    "simulation.bin": "966a3f3d29cc03684e8fb5b77fe1f337032889463b3467ea76a4a670a703535d",
+    "simulation.frames.csv": "1ee87b3d5483c6e1359e6ccb98a6fadc05b65ef7c9690cc1ee8c584f03c34f65"
+  },
+  "versions": {
+    "vtk": "9.5.2",
+    "numpy": "1.26.4"
+  },
+  "render_wall_seconds": 11.001273155212402
+}

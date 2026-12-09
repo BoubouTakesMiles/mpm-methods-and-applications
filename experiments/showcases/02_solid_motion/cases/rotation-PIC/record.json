@@ -1,0 +1,12 @@
+{
+  "id": "rotation-PIC",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\showcase-revision\\solid.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\showcase-revision\\inputs\\rotation-PIC.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\showcase-revision\\runs\\rotation-PIC"
+  ],
+  "exit_code": 0,
+  "timeout": false,
+  "wall_seconds": 41.37214769999264,
+  "executable_sha256": "0496781be4a4100e5c160e3e55e40706d161f8320c97caf4c41b831da1c6c6bc"
+}

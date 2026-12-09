@@ -1,0 +1,167 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\protocol.json",
+  "source_sha256": "109747f52db1de6570426972eade61ad8bb94651704b847f6a5a4493f896734a",
+  "selection": [
+    "front-grid",
+    "front-grid-halfdt",
+    "front-grid-refined",
+    "release-grid",
+    "cycle-grid",
+    "front-pair",
+    "front-pair-halfdt",
+    "front-pair-refined",
+    "release-pair",
+    "cycle-pair",
+    "release-noheat"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "source": "C:\\Users\\Lenovo\\Desktop\\capstone3\\experiments\\experiment2\\mpm\\src",
+    "cases": [
+      {
+        "id": "front-grid",
+        "mode": 0,
+        "pair": 0,
+        "nx": 16,
+        "tn": 32,
+        "dt": 0.01,
+        "steps": 200,
+        "stride": 2,
+        "k": 100
+      },
+      {
+        "id": "front-grid-halfdt",
+        "mode": 0,
+        "pair": 0,
+        "nx": 16,
+        "tn": 32,
+        "dt": 0.005,
+        "steps": 400,
+        "stride": 4,
+        "k": 100
+      },
+      {
+        "id": "front-grid-refined",
+        "mode": 0,
+        "pair": 0,
+        "nx": 32,
+        "tn": 64,
+        "dt": 0.005,
+        "steps": 400,
+        "stride": 4,
+        "k": 100
+      },
+      {
+        "id": "release-grid",
+        "mode": 1,
+        "pair": 0,
+        "nx": 16,
+        "tn": 32,
+        "dt": 0.01,
+        "steps": 200,
+        "stride": 2,
+        "k": 100
+      },
+      {
+        "id": "cycle-grid",
+        "mode": 2,
+        "pair": 0,
+        "nx": 16,
+        "tn": 32,
+        "dt": 0.01,
+        "steps": 200,
+        "stride": 2,
+        "k": 0
+      },
+      {
+        "id": "front-pair",
+        "mode": 0,
+        "pair": 1,
+        "nx": 16,
+        "tn": 32,
+        "dt": 0.01,
+        "steps": 200,
+        "stride": 2,
+        "k": 100
+      },
+      {
+        "id": "front-pair-halfdt",
+        "mode": 0,
+        "pair": 1,
+        "nx": 16,
+        "tn": 32,
+        "dt": 0.005,
+        "steps": 400,
+        "stride": 4,
+        "k": 100
+      },
+      {
+        "id": "front-pair-refined",
+        "mode": 0,
+        "pair": 1,
+        "nx": 32,
+        "tn": 64,
+        "dt": 0.005,
+        "steps": 400,
+        "stride": 4,
+        "k": 100
+      },
+      {
+        "id": "release-pair",
+        "mode": 1,
+        "pair": 1,
+        "nx": 16,
+        "tn": 32,
+        "dt": 0.01,
+        "steps": 200,
+        "stride": 2,
+        "k": 100
+      },
+      {
+        "id": "cycle-pair",
+        "mode": 2,
+        "pair": 1,
+        "nx": 16,
+        "tn": 32,
+        "dt": 0.01,
+        "steps": 200,
+        "stride": 2,
+        "k": 0
+      },
+      {
+        "id": "release-noheat",
+        "mode": 1,
+        "pair": 0,
+        "nx": 16,
+        "tn": 32,
+        "dt": 0.01,
+        "steps": 200,
+        "stride": 2,
+        "k": 0
+      }
+    ],
+    "comparison": "Both native thermal operators run through the existing Params.particleHeat switch in the unchanged experiment-2 source. Mechanical host is common to both; not a comparison of two differently configured application executables.",
+    "rho": 1000,
+    "cp": 100,
+    "tm": 300,
+    "latent": 2000,
+    "k": 100,
+    "alpha": 0.001,
+    "geometry": "Insulated slab x=[.375,.625], y,z=[.46875,.53125]; uniform reference cubes; left half liquid at320K (e=4000), right half solid at295K (e=-500). No ambient or plate heater. Floor disabled during heat-only conditioning.",
+    "reference": "Independent 1D conservative explicit finite-volume enthalpy integration of rho de/dt=k d2T/dx2, same insulated ends and equal phase conductivities/capacities; 512 and1024 cells for reference sensitivity. T(e)=Tm+min(e,0)/cp+max(e-L,0)/cp.",
+    "front_question": "Characterize heat/latent-front evolution and operator/refinement sensitivity using equivalent melted depth of initially cold material and spatial profiles; no calibrated real-material claim.",
+    "mechanical_release": "After2s stationary conditioning, enable gravity and floor y=.46875, continue native coupled mechanics+heat for.2s atdt=.0005. Compare grid, pair and zero-conductivity control from identical geometry. Set timeOrigin to keep physical time continuous when changing timestep. Track initially solid material separately from initially hot liquid.",
+    "cycle": "Short control imposes uniform e=[-500,1000,2100,1000,-500]J/kg; native heat stage with k=0 updates phase and deformation. External enthalpy assignment is an explicit test input, not a simulated heating process. Initial Fe=diag(1.05,1/sqrt(1.05),1/sqrt(1.05)), Fp=I; positions fixed. Tests phase memory and canonicalization only.",
+    "phaseDensity": false,
+    "brittle": false,
+    "randomness": "None",
+    "measurements": [
+      "Energy change and native heat residuals, temperature bounds, liquid fraction clamp(e/L,0,1), mechanical phase mass fraction separately",
+      "Initially cold equivalent melted depth=sum(Vref*f)/cross_section; cross-section profiles; comparison with reference at saved times",
+      "Release: original-cold phase fraction, displacement/RMSspeed/extent and volume; floor footprints and solver completion; all cases have images"
+    ],
+    "failure_policy": "Retain failed outcomes and last completed states. No source modifications, silent parameter changes or excluded cases.",
+    "frame_layout": "little-endian FP64 x3 v3 Fe9 Fp9 C9 mass Vref phase enthalpy spray=38; metadata stage0 heat-only,1 release,2 prescribed cycle input,3 native cycle output",
+    "scope": "The finite reservoir permits a shared insulated comparison because the pair operator has no plate/ambient source. This is not the constant-temperature semi-infinite Stefan solution. Partial enthalpy and binary mechanical labels are distinct."
+  }
+}

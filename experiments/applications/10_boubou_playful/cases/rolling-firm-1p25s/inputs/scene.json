@@ -1,0 +1,100 @@
+{
+  "kind": "rolling",
+  "word": "BOUBOU",
+  "particle_count": 9950,
+  "particle_spacing_m": 0.005405405405405406,
+  "duration_s": 1.25,
+  "floor_y_m": 0.1875,
+  "heat_transfer": false,
+  "purely_elastic": true,
+  "density_kg_m3": 1000,
+  "shear_modulus_Pa": 50000,
+  "bulk_modulus_Pa": 250000,
+  "mechanical_grid": 64,
+  "transfer": "99.5% FLIP / 0.5% PIC",
+  "dt_cap_s": 0.0025,
+  "output_interval_s": 0.025,
+  "retaining_planes": {
+    "x": [
+      0.05,
+      0.95
+    ],
+    "z": [
+      0.07,
+      0.94
+    ]
+  },
+  "walls_visible": false,
+  "material": "Firmer version of the same elastic model; user approved after soft O letters flattened in the setup check",
+  "random_seed": "Not applicable: deterministic existing lattice and prescribed initial state",
+  "O_initial_conditions": [
+    {
+      "label": 1,
+      "center_m": [
+        0.31081081081081086,
+        0.24695945945945946,
+        0.42000000000000004
+      ],
+      "rolling_radius_m": 0.05945945945945948,
+      "initial_translation_m_s": [
+        0.14,
+        0.0,
+        0.0
+      ],
+      "initial_angular_velocity_rad_s": [
+        0.0,
+        0.0,
+        -2.354545454545454
+      ]
+    },
+    {
+      "label": 4,
+      "center_m": [
+        0.6864864864864865,
+        0.24695945945945946,
+        0.42000000000000004
+      ],
+      "rolling_radius_m": 0.05945945945945948,
+      "initial_translation_m_s": [
+        0.14,
+        0.0,
+        0.0
+      ],
+      "initial_angular_velocity_rad_s": [
+        0.0,
+        0.0,
+        -2.354545454545454
+      ]
+    }
+  ],
+  "O_backward_offset_m": 0.08,
+  "motion": "Initial rightward translation plus clockwise angular velocity. No prescribed letter trajectories or continuing drive.",
+  "camera": {
+    "position": [
+      0.68,
+      0.52,
+      1.8
+    ],
+    "focal": [
+      0.5,
+      0.265,
+      0.47
+    ],
+    "parallel_scale": 0.29
+  },
+  "input_columns": [
+    "x",
+    "y",
+    "z",
+    "reference_volume",
+    "mass",
+    "letter_label",
+    "vx",
+    "vy",
+    "vz",
+    "omega_x",
+    "omega_y",
+    "omega_z"
+  ],
+  "duration_reason": "Short rolling shot; initial speed 0.14 m/s and 1.25 s target keep the right O within the existing unit simulation domain."
+}

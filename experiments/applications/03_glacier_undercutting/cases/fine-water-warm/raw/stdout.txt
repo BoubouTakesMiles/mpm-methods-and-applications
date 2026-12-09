@@ -1,0 +1,26 @@
+MPM | device NVIDIA GeForce RTX 4060 Laptop GPU
+MPM | heating | step 0/2400 | time 0.000/1.200 s | 0.0%
+MPM | heating | step 100/2400 | time 0.050/1.200 s | 4.2%
+MPM | heating | step 200/2400 | time 0.100/1.200 s | 8.3%
+MPM | heating | step 300/2400 | time 0.150/1.200 s | 12.5%
+MPM | heating | step 400/2400 | time 0.200/1.200 s | 16.7%
+MPM | heating | step 500/2400 | time 0.250/1.200 s | 20.8%
+MPM | heating | step 600/2400 | time 0.300/1.200 s | 25.0%
+MPM | heating | step 700/2400 | time 0.350/1.200 s | 29.2%
+MPM | heating | step 800/2400 | time 0.400/1.200 s | 33.3%
+MPM | heating | step 900/2400 | time 0.450/1.200 s | 37.5%
+MPM | heating | step 1000/2400 | time 0.500/1.200 s | 41.7%
+MPM | heating | step 1100/2400 | time 0.550/1.200 s | 45.8%
+MPM | heating | step 1200/2400 | time 0.600/1.200 s | 50.0%
+MPM | heating | step 1300/2400 | time 0.650/1.200 s | 54.2%
+MPM | heating | step 1400/2400 | time 0.700/1.200 s | 58.3%
+MPM | heating | step 1500/2400 | time 0.750/1.200 s | 62.5%
+MPM | heating | step 1600/2400 | time 0.800/1.200 s | 66.7%
+MPM | heating | step 1700/2400 | time 0.850/1.200 s | 70.8%
+MPM | heating | step 1800/2400 | time 0.900/1.200 s | 75.0%
+MPM | heating | step 1900/2400 | time 0.950/1.200 s | 79.2%
+MPM | heating | step 2000/2400 | time 1.000/1.200 s | 83.3%
+MPM | heating | step 2100/2400 | time 1.050/1.200 s | 87.5%
+MPM | heating | step 2200/2400 | time 1.100/1.200 s | 91.7%
+MPM | heating | step 2300/2400 | time 1.150/1.200 s | 95.8%
+MPM | heating | step 2400/2400 | time 1.200/1.200 s | 100.0%

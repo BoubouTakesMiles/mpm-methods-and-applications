@@ -1,0 +1,34 @@
+{
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melt-channel\\scene.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melt-channel\\inputs\\thin-block.particles.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melt-channel\\runs\\melt-first\\simulation",
+    ".0005",
+    "4800",
+    "40",
+    "0",
+    ".8",
+    "1.2",
+    "5",
+    "1",
+    "30"
+  ],
+  "case": "thin-block",
+  "arguments": [
+    ".0005",
+    "4800",
+    "40",
+    "0",
+    ".8",
+    "1.2",
+    "5",
+    "1",
+    "30"
+  ],
+  "start_utc": "2026-11-26T02:43:44Z",
+  "executable_sha256": "529385a90dbfa0cfb0918570aed10c6fe45b85deed4fab2e5251428770a84958",
+  "driver_sha256": "e86e8e3df3bd0353250aba1cb51145f747939e99a4f4fd32a8bb6a37e75937e2",
+  "input_sha256": "28b6af1e0e504093d42bb892e96d56b9c487b25228ad88fe6d214da511f57d0e",
+  "exit_code": 0,
+  "wall_seconds": 978.4002460999982
+}

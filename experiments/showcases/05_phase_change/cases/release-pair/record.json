@@ -1,0 +1,21 @@
+{
+  "id": "release-pair",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\release-pair.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\release-pair"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\release-pair.bin": "3c2f8557ace932902ef32f7971163728645a95e6ebab1eb6e2f2c4e0c58d8f9e",
+    "runs\\release-pair.frames.csv": "b68b327792cc486ec322c155caa68ffef295d560658266aa095b156df062fa69",
+    "runs\\release-pair.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs\\release-pair.mixed.jsonl": "24b500e9c5d27b30f6e97fe77080f17c590b59c7886dda34c8d87025012eb098",
+    "runs\\release-pair.particle_heat.jsonl": "0aad26746e03d3292baaf73d1d42e2ae8bb144c9713ad16ba184f69559cc39af",
+    "runs\\release-pair.projection.jsonl": "3fc73c3d6aa89d1a6691f5ce0869da6456e53a9c38138b79b5c49f2307dca996",
+    "runs\\release-pair.regions.jsonl": "d5d651d01e5cb63c234bc7b29bf99e291d1522694108f53fb0743c4f9cbdb126",
+    "runs\\release-pair.spray.jsonl": "3129026b13b9845ffacf8e76dc6285fd09d657bc1d64d113095455d975a89a44",
+    "runs\\release-pair.status.txt": "ea4768c1f5f5e24c9192ae6c1aa43a7d335e31d0b5bddbc968b90d3eb32c67bf",
+    "runs\\release-pair.steps.csv": "0e8dd1f0e70ad0916d3d529be5e7366d376ea4137fd8d782a5bfa8bf4c348ef4"
+  }
+}

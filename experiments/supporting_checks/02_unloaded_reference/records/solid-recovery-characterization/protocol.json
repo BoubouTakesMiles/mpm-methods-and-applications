@@ -1,0 +1,70 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\solid-recovery-characterization\\protocol.json",
+  "source_sha256": "0d45a95f21522c9bdac734652726f43ad9c2feddd45dc79d4eda8a09e8bc4fb4",
+  "selection": [
+    "rest-control"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "question": "Does a freely released, initially stretched solid recover and oscillate; how much do amplitude, time step, spatial resolution and transfer change its response?",
+    "scope": "Full unchanged Solver.step(mechanics=true, heat=false), including current connectedMixed route; initialized prestrain is the loaded starting state, not a simulated loading history.",
+    "source": "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src",
+    "cases": [
+      {
+        "id": "rest-control",
+        "n": 32,
+        "np": 8,
+        "stretch": 1.0,
+        "dt": 0.0001,
+        "duration": 0.004,
+        "transfer": 0,
+        "pic": 0,
+        "steps": 40,
+        "stride": 2
+      }
+    ],
+    "width": 0.125,
+    "centre": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "rho": 1000,
+    "mu": 416666.6666666667,
+    "bulk": 555555.5555555556,
+    "F0": "diag(stretch, stretch^-0.5, stretch^-0.5); position=center+F0*X",
+    "Fp0": "identity",
+    "velocity0": "zero",
+    "affine0": "zero",
+    "enthalpy": -1000,
+    "thetaC": 0.2,
+    "thetaS": 0.2,
+    "gravity": false,
+    "heat": false,
+    "contact": false,
+    "plasticity": "Default volume-preserving projection stays enabled; coursePlasticity, hybridTotalBulk and brittleFragments false. Detect any Fp change; do not silently call a yielded run elastic.",
+    "reference": "Unloaded homogeneous reference cube and zero-load rest control. No exact transient continuum reference; refinement comparisons are sensitivity evidence, not physical validation.",
+    "measurements": [
+      "Global least-squares affine map from reference particle coordinates; axial strain and first zero crossing",
+      "First contraction and rebound extrema, peak attenuation and final residual motion",
+      "Non-affine displacement, volume ratio, centre-of-mass drift, Fp change",
+      "Particle kinetic energy and continuum constitutive elastic-energy proxy; not the exact discrete solver energy",
+      "Solver completion, native residuals, runtime (not a controlled scaling benchmark)"
+    ],
+    "frame_layout": [
+      "x(3)",
+      "v(3)",
+      "F(9)",
+      "Fp(9)",
+      "C(9)",
+      "mass",
+      "reference_volume",
+      "phase",
+      "enthalpy"
+    ],
+    "binary": "little-endian FP64, frames then particles, 37 values per particle",
+    "randomness": "None",
+    "images": "All cases: actual particle plane at initial, first contraction, first rebound and final available state; incomplete runs shown explicitly. Common scales and error plots.",
+    "failure_policy": "Retain every failed case and last completed state; no solver changes or silent retries with different parameters."
+  }
+}

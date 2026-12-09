@@ -1,0 +1,35 @@
+{
+  "id": "01_sampling_and_transfer/representation-n4-s0.5",
+  "name": "representation-n4-s0.5",
+  "unit": "01_sampling_and_transfer",
+  "path": "experiments/showcases/01_sampling_and_transfer/cases/representation-n4-s0.5",
+  "role": "supporting",
+  "report_locator": "Part II, Material representation; Appendix A elementary checks; Appendix C",
+  "inclusion_reason": "All 21 representation and transfer cases cited in the report.",
+  "build": "transfer_check",
+  "command": [
+    "{root}/software/builds/transfer_check/original.exe",
+    "{output}/representation-n4-s0.5",
+    "4",
+    "0.5",
+    "stationary",
+    "1",
+    "1",
+    "1"
+  ],
+  "environment": {},
+  "output_prefix": "representation-n4-s0.5",
+  "inputs": [],
+  "raw": [
+    "experiments/showcases/01_sampling_and_transfer/cases/representation-n4-s0.5/raw/representation-n4-s0.5-cell-mass.bin",
+    "experiments/showcases/01_sampling_and_transfer/cases/representation-n4-s0.5/raw/representation-n4-s0.5-face-mass.bin",
+    "experiments/showcases/01_sampling_and_transfer/cases/representation-n4-s0.5/raw/representation-n4-s0.5-face-velocity.bin",
+    "experiments/showcases/01_sampling_and_transfer/cases/representation-n4-s0.5/raw/representation-n4-s0.5-p0.csv",
+    "experiments/showcases/01_sampling_and_transfer/cases/representation-n4-s0.5/raw/representation-n4-s0.5-p1.csv",
+    "experiments/showcases/01_sampling_and_transfer/cases/representation-n4-s0.5/raw/representation-n4-s0.5-stencil.json",
+    "experiments/showcases/01_sampling_and_transfer/cases/representation-n4-s0.5/raw/representation-n4-s0.5.log"
+  ],
+  "fields": null,
+  "recorded_exit_code": null,
+  "original_record": "experiments/showcases/01_sampling_and_transfer/cases/representation-n4-s0.5/record.json"
+}

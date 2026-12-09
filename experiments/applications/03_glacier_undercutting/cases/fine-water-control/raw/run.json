@@ -1,0 +1,68 @@
+{
+  "id": "fine-water-control",
+  "input": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\glacier-undercutting\\inputs\\fine-water-control.txt",
+  "input_sha256": "6429e3438dac58daa7e45b9a18e90793d5e2b8494553ba3c7e2de5a33c44aa22",
+  "source_input": "C:\\Users\\Lenovo\\Desktop\\capstone3\\experiments\\experiment2\\inputs\\glacier-thin\\no-heat.txt",
+  "source_input_sha256": "c84082f7eb183d60175d70a3bf7f97059e4bcc48ea8e7eea999bff1671e80c4f",
+  "heating": false,
+  "inland_wall": "free-slip",
+  "steps": 2400,
+  "dt": 0.0005,
+  "stride": 10,
+  "duration_s": 1.2,
+  "particle_count": 1872,
+  "initial_ice_count": 432,
+  "scene_revision": "Water uses the same 1/48 m spacing as ice. A six-cell-wide basin leaves two grid cells between the ice and either lateral wall. Keep the initial waterline, ice, material settings and approved fixed volumes.",
+  "side_bounds_m": [
+    0.3333333333333333,
+    0.5833333333333334
+  ],
+  "reference_volume": "Fixed at each particle initial value; mechanics may still change represented volume.",
+  "thermal_density_update": false,
+  "input_format": "MPM2",
+  "phase_metadata": "Mass and constant reference volume derived from input; actual volume and liquid fraction derived from saved F, Fp and enthalpy. No native phase.bin in MPM2.",
+  "initial_water_count": 1440,
+  "water_spacing_m": 0.020833333333333332,
+  "water_bounds": [
+    [
+      0.5,
+      0.25,
+      0.3333333333333333
+    ],
+    [
+      0.75,
+      0.4583333333333333,
+      0.5833333333333334
+    ]
+  ],
+  "initial_water_mass_kg": 13.02083333333333,
+  "interpretation": "A revised geometry and water sampling, with a matched no-heat control. It is not an isolated test of lateral-wall damping.",
+  "selected": true,
+  "window_reason": "Author-approved focused window, covering undercut formation, front-block fracture and descent. The longer exploratory run is retained separately.",
+  "selection_gate": "No-heating control must stay connected over the selected window. Prior coarse-water comparison rejected and retained.",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\glacier-undercutting\\snapshot\\solver.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\glacier-undercutting\\runs\\fine-water-control\\input.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\glacier-undercutting\\runs\\fine-water-control\\simulation",
+    "2400",
+    "0.0005",
+    "10",
+    "coupled",
+    "free-slip"
+  ],
+  "flags": {
+    "CAPSTONE_COURSE_XI": "5",
+    "CAPSTONE_TOTAL_BULK": "1",
+    "EXP2_PARTICLE_HEAT": "1",
+    "EXP2_WATER_BULK": "555555.5555555556",
+    "EXP2_DISABLE_SPRAY": "1",
+    "EXP2_DISABLE_EXPANSION_RESET": "1",
+    "EXP2_LIQUID_APIC": "1",
+    "CAPSTONE_BRITTLE_STRAIN": "0.0075"
+  },
+  "exe_sha256": "c4b5de65e502aa04cd0ab4f9f7511a23a898dd9936b21677813f5ad2a486f11d",
+  "status": "completed",
+  "randomness": null,
+  "exit_code": 0,
+  "wall_seconds": 298.49932409999747
+}

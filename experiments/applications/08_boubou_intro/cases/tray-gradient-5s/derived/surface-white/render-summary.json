@@ -1,0 +1,28 @@
+{
+  "kind": "melting",
+  "particle_count": 9950,
+  "saved_frames": 53,
+  "last_saved_time_s": 1.3,
+  "video_fps": 40,
+  "video_frames": 53,
+  "video": "BOUBOU-melting-white-surface.mp4",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "new_simulation": false,
+  "walls_visible": false,
+  "background": "white",
+  "method": "All saved particles, current-volume weighted trilinear density splat; Gaussian sigma 0.6 particle spacings; isovalue 0.32; 12 windowed-sinc smoothing iterations, passband 0.15. Graphical surface estimate. Floor clips display density only. No temporal interpolation.",
+  "voxel_spacing_m": 0.002702702702702703,
+  "source_case": "C:\\Users\\Lenovo\\Desktop\\capstone_final\\experiments\\applications\\08_boubou_intro\\cases\\tray-gradient-5s",
+  "source_hashes": {
+    "simulation.bin": "90ad074b38fad85c5e42f86804aff85ae239d1e5732bc76d0446fabc8e08dc20",
+    "simulation.frames.csv": "303580a1153a843ab72fefc32391723d500ca8eff1f7a3527acc2a9f23c6d0aa"
+  },
+  "versions": {
+    "vtk": "9.5.2",
+    "numpy": "1.26.4"
+  },
+  "render_wall_seconds": 9.616278648376465
+}

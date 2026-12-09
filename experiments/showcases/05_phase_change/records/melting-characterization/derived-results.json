@@ -1,0 +1,628 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\derived\\results.json",
+  "source_sha256": "5b0944788e4ed200586c861ff6ff08e44b2d9231a1e4f099ff0cdb9438241d54",
+  "selection": [
+    "front-grid",
+    "front-grid-halfdt",
+    "front-grid-refined",
+    "release-grid",
+    "cycle-grid",
+    "front-pair",
+    "front-pair-halfdt",
+    "front-pair-refined",
+    "release-pair",
+    "cycle-pair",
+    "release-noheat"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "cases": [
+      {
+        "case": {
+          "id": "front-grid",
+          "mode": 0,
+          "pair": 0,
+          "nx": 16,
+          "tn": 32,
+          "dt": 0.01,
+          "steps": 200,
+          "stride": 2,
+          "k": 100
+        },
+        "status": {
+          "completed_steps": "200",
+          "requested_steps": "200",
+          "saved_frames": "101",
+          "particles": "256",
+          "error": ""
+        },
+        "last_saved_time": 2.0,
+        "final_cold_equivalent_depth": 0.04369205983099275,
+        "final_cold_liquid_fraction": 0.349536478647942,
+        "final_cold_mechanical_liquid_fraction": 0.0625,
+        "max_energy_change_J": 8.033111953409389e-10,
+        "max_energy_change_over_initial_absolute_energy": 3.655958506796095e-13,
+        "temperature_range": [
+          295.0,
+          320.0
+        ],
+        "final_cold_rms_speed": 0.0,
+        "final_cold_rms_displacement": 0.0,
+        "volume_ratio_range": [
+          1.0,
+          1.0
+        ],
+        "mass_unchanged": true,
+        "stationary_max_displacement": 0.0,
+        "conditioned_cold_depth": 0.04369205983099275,
+        "reference_depth": 0.021441138428029624,
+        "depth_error": 0.022250921402963128,
+        "temperature_rms_vs_reference": 5.967497282215202,
+        "fraction_rms_vs_reference": 0.4279952899688228,
+        "conditioned_cold_liquid_fraction": 0.349536478647942,
+        "conditioned_cold_mechanical_liquid_fraction": 0.0625,
+        "max_stationary_depth_error": 0.022250921402963128
+      },
+      {
+        "case": {
+          "id": "front-grid-halfdt",
+          "mode": 0,
+          "pair": 0,
+          "nx": 16,
+          "tn": 32,
+          "dt": 0.005,
+          "steps": 400,
+          "stride": 4,
+          "k": 100
+        },
+        "status": {
+          "completed_steps": "400",
+          "requested_steps": "400",
+          "saved_frames": "101",
+          "particles": "256",
+          "error": ""
+        },
+        "last_saved_time": 2.0,
+        "final_cold_equivalent_depth": 0.0435318950104482,
+        "final_cold_liquid_fraction": 0.34825516008358565,
+        "final_cold_mechanical_liquid_fraction": 0.125,
+        "max_energy_change_J": 1.5797922969795763e-09,
+        "max_energy_change_over_initial_absolute_energy": 7.189810276031494e-13,
+        "temperature_range": [
+          295.0,
+          320.0
+        ],
+        "final_cold_rms_speed": 0.0,
+        "final_cold_rms_displacement": 0.0,
+        "volume_ratio_range": [
+          1.0,
+          1.0
+        ],
+        "mass_unchanged": true,
+        "stationary_max_displacement": 0.0,
+        "conditioned_cold_depth": 0.0435318950104482,
+        "reference_depth": 0.021441138428029624,
+        "depth_error": 0.022090756582418575,
+        "temperature_rms_vs_reference": 5.98747425817313,
+        "fraction_rms_vs_reference": 0.42766497697814826,
+        "conditioned_cold_liquid_fraction": 0.34825516008358565,
+        "conditioned_cold_mechanical_liquid_fraction": 0.125,
+        "max_stationary_depth_error": 0.022090756582418575
+      },
+      {
+        "case": {
+          "id": "front-grid-refined",
+          "mode": 0,
+          "pair": 0,
+          "nx": 32,
+          "tn": 64,
+          "dt": 0.005,
+          "steps": 400,
+          "stride": 4,
+          "k": 100
+        },
+        "status": {
+          "completed_steps": "400",
+          "requested_steps": "400",
+          "saved_frames": "101",
+          "particles": "2048",
+          "error": ""
+        },
+        "last_saved_time": 2.0,
+        "final_cold_equivalent_depth": 0.02998416772009015,
+        "final_cold_liquid_fraction": 0.2398733417607212,
+        "final_cold_mechanical_liquid_fraction": 0.09375,
+        "max_energy_change_J": 9.059249350684695e-09,
+        "max_energy_change_over_initial_absolute_energy": 4.122965037822724e-12,
+        "temperature_range": [
+          295.0,
+          320.0
+        ],
+        "final_cold_rms_speed": 0.0,
+        "final_cold_rms_displacement": 0.0,
+        "volume_ratio_range": [
+          1.0,
+          1.0
+        ],
+        "mass_unchanged": true,
+        "stationary_max_displacement": 0.0,
+        "conditioned_cold_depth": 0.02998416772009015,
+        "reference_depth": 0.021441138428029624,
+        "depth_error": 0.008543029292060526,
+        "temperature_rms_vs_reference": 3.759166130734716,
+        "fraction_rms_vs_reference": 0.2507165164724882,
+        "conditioned_cold_liquid_fraction": 0.2398733417607212,
+        "conditioned_cold_mechanical_liquid_fraction": 0.09375,
+        "max_stationary_depth_error": 0.008543029292060526
+      },
+      {
+        "case": {
+          "id": "release-grid",
+          "mode": 1,
+          "pair": 0,
+          "nx": 16,
+          "tn": 32,
+          "dt": 0.01,
+          "steps": 200,
+          "stride": 2,
+          "k": 100
+        },
+        "status": {
+          "completed_steps": "600",
+          "requested_steps": "600",
+          "saved_frames": "202",
+          "particles": "256",
+          "error": ""
+        },
+        "last_saved_time": 2.2,
+        "final_cold_equivalent_depth": 0.046220109059149625,
+        "final_cold_liquid_fraction": 0.369760872473197,
+        "final_cold_mechanical_liquid_fraction": 0.140625,
+        "max_energy_change_J": 8.033111953409389e-10,
+        "max_energy_change_over_initial_absolute_energy": 3.655958506796095e-13,
+        "temperature_range": [
+          295.0,
+          320.0
+        ],
+        "final_cold_rms_speed": 0.04471392546047078,
+        "final_cold_rms_displacement": 0.007571016430784675,
+        "volume_ratio_range": [
+          0.9998710349970218,
+          1.0
+        ],
+        "mass_unchanged": true,
+        "stationary_max_displacement": 0.0,
+        "conditioned_cold_depth": 0.04369205983099275,
+        "reference_depth": 0.021441138428029624,
+        "depth_error": 0.022250921402963128,
+        "temperature_rms_vs_reference": 5.967497282215202,
+        "fraction_rms_vs_reference": 0.4279952899688228,
+        "conditioned_cold_liquid_fraction": 0.349536478647942,
+        "conditioned_cold_mechanical_liquid_fraction": 0.0625,
+        "max_stationary_depth_error": 0.022250921402963128,
+        "release_min_floor_reference_gap": 0.0
+      },
+      {
+        "case": {
+          "id": "cycle-grid",
+          "mode": 2,
+          "pair": 0,
+          "nx": 16,
+          "tn": 32,
+          "dt": 0.01,
+          "steps": 200,
+          "stride": 2,
+          "k": 0
+        },
+        "status": {
+          "completed_steps": "5",
+          "requested_steps": "5",
+          "saved_frames": "11",
+          "particles": "256",
+          "error": ""
+        },
+        "last_saved_time": 0.05,
+        "final_cold_equivalent_depth": 0.0,
+        "final_cold_liquid_fraction": 0.0,
+        "final_cold_mechanical_liquid_fraction": 0.0,
+        "max_energy_change_J": 2539.0625,
+        "max_energy_change_over_initial_absolute_energy": 5.2,
+        "temperature_range": [
+          295.0,
+          301.0
+        ],
+        "final_cold_rms_speed": 0.0,
+        "final_cold_rms_displacement": 0.0,
+        "volume_ratio_range": [
+          0.9999999999999999,
+          1.0
+        ],
+        "mass_unchanged": true,
+        "stationary_max_displacement": 0.0,
+        "cycle_outputs": [
+          {
+            "enthalpy": -500.0,
+            "temperature": 295.0,
+            "liquid_fraction": 0.0,
+            "mechanical_liquid_fraction": 0.0,
+            "Fe_identity_max": 0.0605112631480459
+          },
+          {
+            "enthalpy": 1000.0,
+            "temperature": 300.0,
+            "liquid_fraction": 0.5,
+            "mechanical_liquid_fraction": 0.0,
+            "Fe_identity_max": 0.0605112631480459
+          },
+          {
+            "enthalpy": 2100.0,
+            "temperature": 301.0,
+            "liquid_fraction": 1.0,
+            "mechanical_liquid_fraction": 1.0,
+            "Fe_identity_max": 0.0
+          },
+          {
+            "enthalpy": 1000.0,
+            "temperature": 300.0,
+            "liquid_fraction": 0.5,
+            "mechanical_liquid_fraction": 1.0,
+            "Fe_identity_max": 0.0
+          },
+          {
+            "enthalpy": -500.0,
+            "temperature": 295.0,
+            "liquid_fraction": 0.0,
+            "mechanical_liquid_fraction": 0.0,
+            "Fe_identity_max": 0.0
+          }
+        ]
+      },
+      {
+        "case": {
+          "id": "front-pair",
+          "mode": 0,
+          "pair": 1,
+          "nx": 16,
+          "tn": 32,
+          "dt": 0.01,
+          "steps": 200,
+          "stride": 2,
+          "k": 100
+        },
+        "status": {
+          "completed_steps": "200",
+          "requested_steps": "200",
+          "saved_frames": "101",
+          "particles": "256",
+          "error": ""
+        },
+        "last_saved_time": 2.0,
+        "final_cold_equivalent_depth": 0.019601072579261802,
+        "final_cold_liquid_fraction": 0.15680858063409442,
+        "final_cold_mechanical_liquid_fraction": 0.125,
+        "max_energy_change_J": 9.094947017729282e-13,
+        "max_energy_change_over_initial_absolute_energy": 4.13921144273546e-16,
+        "temperature_range": [
+          295.0,
+          320.0
+        ],
+        "final_cold_rms_speed": 0.0,
+        "final_cold_rms_displacement": 0.0,
+        "volume_ratio_range": [
+          1.0,
+          1.0
+        ],
+        "mass_unchanged": true,
+        "stationary_max_displacement": 0.0,
+        "conditioned_cold_depth": 0.019601072579261802,
+        "reference_depth": 0.021441138428029624,
+        "depth_error": -0.0018400658487678218,
+        "temperature_rms_vs_reference": 0.1933819943842078,
+        "fraction_rms_vs_reference": 0.06361716126818884,
+        "conditioned_cold_liquid_fraction": 0.15680858063409442,
+        "conditioned_cold_mechanical_liquid_fraction": 0.125,
+        "max_stationary_depth_error": 0.0039054094349859525
+      },
+      {
+        "case": {
+          "id": "front-pair-halfdt",
+          "mode": 0,
+          "pair": 1,
+          "nx": 16,
+          "tn": 32,
+          "dt": 0.005,
+          "steps": 400,
+          "stride": 4,
+          "k": 100
+        },
+        "status": {
+          "completed_steps": "400",
+          "requested_steps": "400",
+          "saved_frames": "101",
+          "particles": "256",
+          "error": ""
+        },
+        "last_saved_time": 2.0,
+        "final_cold_equivalent_depth": 0.019587846598560103,
+        "final_cold_liquid_fraction": 0.15670277278848085,
+        "final_cold_mechanical_liquid_fraction": 0.125,
+        "max_energy_change_J": 9.094947017729282e-13,
+        "max_energy_change_over_initial_absolute_energy": 4.13921144273546e-16,
+        "temperature_range": [
+          295.0,
+          320.0
+        ],
+        "final_cold_rms_speed": 0.0,
+        "final_cold_rms_displacement": 0.0,
+        "volume_ratio_range": [
+          1.0,
+          1.0
+        ],
+        "mass_unchanged": true,
+        "stationary_max_displacement": 0.0,
+        "conditioned_cold_depth": 0.019587846598560103,
+        "reference_depth": 0.021441138428029624,
+        "depth_error": -0.0018532918294695208,
+        "temperature_rms_vs_reference": 0.1942009036939614,
+        "fraction_rms_vs_reference": 0.06340554557696164,
+        "conditioned_cold_liquid_fraction": 0.15670277278848085,
+        "conditioned_cold_mechanical_liquid_fraction": 0.125,
+        "max_stationary_depth_error": 0.003976605116757635
+      },
+      {
+        "case": {
+          "id": "front-pair-refined",
+          "mode": 0,
+          "pair": 1,
+          "nx": 32,
+          "tn": 64,
+          "dt": 0.005,
+          "steps": 400,
+          "stride": 4,
+          "k": 100
+        },
+        "status": {
+          "completed_steps": "400",
+          "requested_steps": "400",
+          "saved_frames": "101",
+          "particles": "2048",
+          "error": ""
+        },
+        "last_saved_time": 2.0,
+        "final_cold_equivalent_depth": 0.021411070725935892,
+        "final_cold_liquid_fraction": 0.17128856580748714,
+        "final_cold_mechanical_liquid_fraction": 0.125,
+        "max_energy_change_J": 1.1368683772161603e-12,
+        "max_energy_change_over_initial_absolute_energy": 5.174014303419325e-16,
+        "temperature_range": [
+          295.0,
+          320.0
+        ],
+        "final_cold_rms_speed": 0.0,
+        "final_cold_rms_displacement": 0.0,
+        "volume_ratio_range": [
+          1.0,
+          1.0
+        ],
+        "mass_unchanged": true,
+        "stationary_max_displacement": 0.0,
+        "conditioned_cold_depth": 0.021411070725935892,
+        "reference_depth": 0.021441138428029624,
+        "depth_error": -3.006770209373205e-05,
+        "temperature_rms_vs_reference": 0.08145838908497197,
+        "fraction_rms_vs_reference": 0.045852860201141196,
+        "conditioned_cold_liquid_fraction": 0.17128856580748714,
+        "conditioned_cold_mechanical_liquid_fraction": 0.125,
+        "max_stationary_depth_error": 0.001956431001775006
+      },
+      {
+        "case": {
+          "id": "release-pair",
+          "mode": 1,
+          "pair": 1,
+          "nx": 16,
+          "tn": 32,
+          "dt": 0.01,
+          "steps": 200,
+          "stride": 2,
+          "k": 100
+        },
+        "status": {
+          "completed_steps": "600",
+          "requested_steps": "600",
+          "saved_frames": "202",
+          "particles": "256",
+          "error": ""
+        },
+        "last_saved_time": 2.2,
+        "final_cold_equivalent_depth": 0.0206024603111906,
+        "final_cold_liquid_fraction": 0.16481968248952478,
+        "final_cold_mechanical_liquid_fraction": 0.125,
+        "max_energy_change_J": 9.094947017729282e-13,
+        "max_energy_change_over_initial_absolute_energy": 4.13921144273546e-16,
+        "temperature_range": [
+          295.0,
+          320.0
+        ],
+        "final_cold_rms_speed": 0.025481842973136184,
+        "final_cold_rms_displacement": 0.005737427537989483,
+        "volume_ratio_range": [
+          0.9998928776458796,
+          1.0
+        ],
+        "mass_unchanged": true,
+        "stationary_max_displacement": 0.0,
+        "conditioned_cold_depth": 0.019601072579261802,
+        "reference_depth": 0.021441138428029624,
+        "depth_error": -0.0018400658487678218,
+        "temperature_rms_vs_reference": 0.1933819943842078,
+        "fraction_rms_vs_reference": 0.06361716126818884,
+        "conditioned_cold_liquid_fraction": 0.15680858063409442,
+        "conditioned_cold_mechanical_liquid_fraction": 0.125,
+        "max_stationary_depth_error": 0.0039054094349859525,
+        "release_min_floor_reference_gap": 0.0
+      },
+      {
+        "case": {
+          "id": "cycle-pair",
+          "mode": 2,
+          "pair": 1,
+          "nx": 16,
+          "tn": 32,
+          "dt": 0.01,
+          "steps": 200,
+          "stride": 2,
+          "k": 0
+        },
+        "status": {
+          "completed_steps": "5",
+          "requested_steps": "5",
+          "saved_frames": "11",
+          "particles": "256",
+          "error": ""
+        },
+        "last_saved_time": 0.05,
+        "final_cold_equivalent_depth": 0.0,
+        "final_cold_liquid_fraction": 0.0,
+        "final_cold_mechanical_liquid_fraction": 0.0,
+        "max_energy_change_J": 2539.0625,
+        "max_energy_change_over_initial_absolute_energy": 5.2,
+        "temperature_range": [
+          295.0,
+          301.0
+        ],
+        "final_cold_rms_speed": 0.0,
+        "final_cold_rms_displacement": 0.0,
+        "volume_ratio_range": [
+          0.9999999999999999,
+          1.0
+        ],
+        "mass_unchanged": true,
+        "stationary_max_displacement": 0.0,
+        "cycle_outputs": [
+          {
+            "enthalpy": -500.0,
+            "temperature": 295.0,
+            "liquid_fraction": 0.0,
+            "mechanical_liquid_fraction": 0.0,
+            "Fe_identity_max": 0.0605112631480459
+          },
+          {
+            "enthalpy": 1000.0,
+            "temperature": 300.0,
+            "liquid_fraction": 0.5,
+            "mechanical_liquid_fraction": 0.0,
+            "Fe_identity_max": 0.0605112631480459
+          },
+          {
+            "enthalpy": 2100.0,
+            "temperature": 301.0,
+            "liquid_fraction": 1.0,
+            "mechanical_liquid_fraction": 1.0,
+            "Fe_identity_max": 0.0
+          },
+          {
+            "enthalpy": 1000.0,
+            "temperature": 300.0,
+            "liquid_fraction": 0.5,
+            "mechanical_liquid_fraction": 1.0,
+            "Fe_identity_max": 0.0
+          },
+          {
+            "enthalpy": -500.0,
+            "temperature": 295.0,
+            "liquid_fraction": 0.0,
+            "mechanical_liquid_fraction": 0.0,
+            "Fe_identity_max": 0.0
+          }
+        ]
+      },
+      {
+        "case": {
+          "id": "release-noheat",
+          "mode": 1,
+          "pair": 0,
+          "nx": 16,
+          "tn": 32,
+          "dt": 0.01,
+          "steps": 200,
+          "stride": 2,
+          "k": 0
+        },
+        "status": {
+          "completed_steps": "600",
+          "requested_steps": "600",
+          "saved_frames": "202",
+          "particles": "256",
+          "error": ""
+        },
+        "last_saved_time": 2.2,
+        "final_cold_equivalent_depth": 0.0,
+        "final_cold_liquid_fraction": 0.0,
+        "final_cold_mechanical_liquid_fraction": 0.0,
+        "max_energy_change_J": 0.0,
+        "max_energy_change_over_initial_absolute_energy": 0.0,
+        "temperature_range": [
+          295.0,
+          320.0
+        ],
+        "final_cold_rms_speed": 0.00019193142015172467,
+        "final_cold_rms_displacement": 2.8686802725163615e-05,
+        "volume_ratio_range": [
+          0.999893119685801,
+          1.0
+        ],
+        "mass_unchanged": true,
+        "stationary_max_displacement": 0.0,
+        "conditioned_cold_depth": 0.0,
+        "reference_depth": 0.0,
+        "depth_error": 0.0,
+        "temperature_rms_vs_reference": 0.0,
+        "fraction_rms_vs_reference": 0.0,
+        "conditioned_cold_liquid_fraction": 0.0,
+        "conditioned_cold_mechanical_liquid_fraction": 0.0,
+        "max_stationary_depth_error": 0.0,
+        "release_min_floor_reference_gap": 0.0
+      }
+    ],
+    "reference": {
+      "equation": "rho de/dt = k d2T(e)/dx2",
+      "boundary": "zero flux at both ends",
+      "initial": "e=4000 left half, -500 right half",
+      "scheme": "Conservative finite-volume fluxes with forward Euler; dt <= .4 dx^2/alpha; uniform cross-section, no mechanics",
+      "records": [
+        {
+          "cells": 512,
+          "dx": 0.00048828125,
+          "substeps_per_output": 210,
+          "dt": 9.523809523809524e-05,
+          "max_energy_drift_per_area": 6.402842700481415e-10,
+          "final_equivalent_melted_depth": 0.021445728420612896
+        },
+        {
+          "cells": 1024,
+          "dx": 0.000244140625,
+          "substeps_per_output": 839,
+          "dt": 2.3837902264600716e-05,
+          "max_energy_drift_per_area": 2.270098775625229e-09,
+          "final_equivalent_melted_depth": 0.021441138428029624
+        }
+      ],
+      "max_depth_difference": 3.241470069768838e-05,
+      "final_depth_difference": 4.589992583271807e-06,
+      "script_sha256": "48a475d281802fbfea0bddf9971cd02101639de6267e5fb4a059a64af2c7d434",
+      "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+      "numpy": "2.3.0"
+    },
+    "analysis_sha256": "2a19cd4be7e3312873b08f92e9a089ed9c4240c932b798c5dcd66dc4e1ad69ce",
+    "software": {
+      "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+      "numpy": "2.3.0",
+      "matplotlib": "3.10.3"
+    },
+    "raw_hashes_verified": true,
+    "depth_definition": "Integral of latent liquid fraction over initially cold material divided by initial cross-section. It is an equivalent volume-based depth, not a sharp front position.",
+    "phase_definition": "Mechanical label stays at previous phase while0<e<L. Latent fraction is clamp(e/L,0,1).",
+    "cycle_energy": "Externally prescribed enthalpies; global energy changes in cycle cases are inputs, not conservation errors."
+  }
+}

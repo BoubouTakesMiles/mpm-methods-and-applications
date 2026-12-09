@@ -1,0 +1,22 @@
+{
+  "id": "split-threshold03",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\split-threshold03.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\split-threshold03"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\split-threshold03.bin": "4fb4efa15a1e96cfa69c399e988aee68f360cdec9dc714362272745c42a13bf9",
+    "runs\\split-threshold03.brittle.jsonl": "c0e73ddb1ef4aee41b8867c61243b459d2a58bdc83b60de699e5793fede2a714",
+    "runs\\split-threshold03.fragment_memory.jsonl": "40a5f673b96a8e5d5280cc8f6d78459928fae5c36befc2a12e40fdf19ff2b43c",
+    "runs\\split-threshold03.frames.csv": "a33d494b5e6cdb28dd273e421c2fde4de5e44687860cd3f266d1c87692bb497e",
+    "runs\\split-threshold03.labels.bin": "f4c7baf51386c26eef006afc1751f795d42e82e6a600792c4352126a3197f26c",
+    "runs\\split-threshold03.log": "023ab4fe2a19253682b2c21c56d18b4f8ad54efa752b7dfd316c77bf0bbe8147",
+    "runs\\split-threshold03.mixed.jsonl": "07daa9991e00d334a1227a292a8fe889c2bbad1b8b90dcb0271870976f0bf6a7",
+    "runs\\split-threshold03.projection.jsonl": "9d2824bea258c1a3714f3da12e5d19fa3763ffac90d70ee7813b81c3df79dc0c",
+    "runs\\split-threshold03.spray.jsonl": "25d186b5c2ec1a0ec0d595e0931e9fd8ff58a3dfa6a0c03ffd86a892e3d57d1a",
+    "runs\\split-threshold03.status.txt": "6a5ee6c05e42d1c45b38e3c0c6d65d504eaff7a900779915ea834762b822499f",
+    "runs\\split-threshold03.steps.csv": "7851e38d46860fb2c252c5f17c88cfe84aac3364b3a49af0ff6b854e11baed73"
+  }
+}

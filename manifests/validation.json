@@ -1,0 +1,1151 @@
+{
+  "date": "2026-11-26",
+  "status": "passed",
+  "scope": "Package delivery checks, not new scientific validation. No full suite rerun. Original report evidence remains unchanged.",
+  "package_hash_and_link_check": {
+    "passed": true,
+    "files_checked_before_final_metadata": 3070,
+    "local_html_links_checked_before_final_metadata": 3938
+  },
+  "frame_layout_check": {
+    "passed": true,
+    "validated_cases": 109,
+    "note": "File layout and finite initial/final saved values only; no new physical validation. CSV-only checks are covered by hashes and their retained original checks.",
+    "cases": [
+      {
+        "case": "01_braking_tank/unbaffled-v3",
+        "frames": 151,
+        "particles": 8320,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "01_braking_tank/disk-baffles-v3",
+        "frames": 151,
+        "particles": 8440,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "02_gravel_scoop/gravel-mu50-small-dt-retry1",
+        "frames": 151,
+        "particles": 1612,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "02_gravel_scoop/gravel-mu1000-retry2",
+        "frames": 151,
+        "particles": 1612,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "02_gravel_scoop/gravel-mu50-retry2",
+        "frames": 151,
+        "particles": 1612,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_glacier_undercutting/fine-water-warm",
+        "frames": 241,
+        "particles": 1872,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_glacier_undercutting/fine-water-control",
+        "frames": 241,
+        "particles": 1872,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_extrusion/extrusion-full-mu5",
+        "frames": 151,
+        "particles": 3648,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_extrusion/extrusion-full-mu200",
+        "frames": 151,
+        "particles": 3648,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "05_bridge_supports/unbraced-load300",
+        "frames": 67,
+        "particles": 7560,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "05_bridge_supports/braced-load300",
+        "frames": 101,
+        "particles": 9048,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "06_thermal_battery/hotter-fine-grid",
+        "frames": 10,
+        "particles": 1024,
+        "fields": 8,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "06_thermal_battery/hotter-half-dt",
+        "frames": 9,
+        "particles": 1024,
+        "fields": 8,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "06_thermal_battery/hotter-pilot",
+        "frames": 9,
+        "particles": 1024,
+        "fields": 8,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "06_thermal_battery/hotter-refined",
+        "frames": 9,
+        "particles": 8192,
+        "fields": 8,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "06_thermal_battery/hotter-refined-half-dt",
+        "frames": 9,
+        "particles": 8192,
+        "fields": 8,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "06_thermal_battery/moderate-fine-grid",
+        "frames": 36,
+        "particles": 1024,
+        "fields": 8,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "06_thermal_battery/moderate-half-dt",
+        "frames": 25,
+        "particles": 1024,
+        "fields": 8,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "06_thermal_battery/moderate-pilot",
+        "frames": 25,
+        "particles": 1024,
+        "fields": 8,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "06_thermal_battery/moderate-refined",
+        "frames": 30,
+        "particles": 8192,
+        "fields": 8,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "06_thermal_battery/moderate-refined-half-dt",
+        "frames": 30,
+        "particles": 8192,
+        "fields": 8,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "07_v_mould/melt-first",
+        "frames": 121,
+        "particles": 728,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "07_v_mould/initial-liquid",
+        "frames": 121,
+        "particles": 728,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "07_v_mould/melt-pilot",
+        "frames": 121,
+        "particles": 1092,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "07_v_mould/thin-melt",
+        "frames": 121,
+        "particles": 728,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "02_solid_motion/rotation-PIC",
+        "frames": 101,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "02_solid_motion/release-PIC",
+        "frames": 101,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "02_solid_motion/rotation-FLIP",
+        "frames": 101,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "02_solid_motion/release-FLIP",
+        "frames": 101,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "02_solid_motion/rotation-blend05",
+        "frames": 101,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "02_solid_motion/release-blend05",
+        "frames": 101,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "02_solid_motion/rotation-APIC",
+        "frames": 101,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "02_solid_motion/release-APIC",
+        "frames": 101,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_liquid_motion/viscosity-0",
+        "frames": 101,
+        "particles": 1024,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_liquid_motion/viscosity-5",
+        "frames": 101,
+        "particles": 1024,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_liquid_motion/viscosity-50",
+        "frames": 101,
+        "particles": 1024,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_liquid_motion/viscosity-200",
+        "frames": 101,
+        "particles": 1024,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_liquid_motion/column-baseline",
+        "frames": 151,
+        "particles": 1024,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_liquid_motion/column-halfdt",
+        "frames": 151,
+        "particles": 1024,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_liquid_motion/column-refined",
+        "frames": 151,
+        "particles": 8192,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_liquid_motion/column-apic",
+        "frames": 151,
+        "particles": 1024,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_liquid_motion/column-viscous",
+        "frames": 151,
+        "particles": 1024,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_liquid_motion/layer-rest",
+        "frames": 151,
+        "particles": 4096,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_liquid_motion/wall-oblique",
+        "frames": 61,
+        "particles": 512,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_liquid_motion/liquid-solid",
+        "frames": 61,
+        "particles": 1024,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_liquid_motion/liquid-solid-halfdt",
+        "frames": 61,
+        "particles": 1024,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_liquid_motion/column-baseline-long",
+        "frames": 501,
+        "particles": 1024,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_liquid_motion/column-halfdt-long",
+        "frames": 501,
+        "particles": 1024,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-grid-r0-dt0.02-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-grid-r0.5-dt0.02-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-grid-r1-dt0.005-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-grid-r1-dt0.01-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-grid-r1-dt0.02-k0",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-grid-r1-dt0.02-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-grid-r1.1-dt0.02-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-grid-r1.24-dt0.02-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-grid-r1.26-dt0.02-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-grid-r2-dt0.02-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-pair-r0-dt0.02-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-pair-r0.5-dt0.02-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-pair-r1-dt0.005-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-pair-r1-dt0.01-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-pair-r1-dt0.02-k0",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-pair-r1-dt0.02-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-pair-r1.1-dt0.02-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-pair-r1.24-dt0.02-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-pair-r1.26-dt0.02-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1A-pair-r2-dt0.02-k100",
+        "frames": 101,
+        "particles": 2,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-grid-n12-g32-dt0.01-j0",
+        "frames": 101,
+        "particles": 432,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-grid-n12-g48-dt0.01-j0",
+        "frames": 101,
+        "particles": 432,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-grid-n16-g64-dt0.01-j0",
+        "frames": 101,
+        "particles": 1024,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-grid-n4-g16-dt0.01-j0",
+        "frames": 101,
+        "particles": 16,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-grid-n4-g32-dt0.01-j0",
+        "frames": 101,
+        "particles": 16,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-grid-n8-g16-dt0.01-j0",
+        "frames": 101,
+        "particles": 128,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-grid-n8-g32-dt0.01-j0",
+        "frames": 101,
+        "particles": 128,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-grid-n8-g32-dt0.01-j1",
+        "frames": 101,
+        "particles": 128,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-grid-n8-g32-dt0.02-j0",
+        "frames": 101,
+        "particles": 128,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-grid-n8-g32-dt0.04-j0",
+        "frames": 101,
+        "particles": 128,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-grid-n8-g48-dt0.01-j0",
+        "frames": 101,
+        "particles": 128,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-pair-n12-g48-dt0.01-j0",
+        "frames": 101,
+        "particles": 432,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-pair-n16-g64-dt0.01-j0",
+        "frames": 101,
+        "particles": 1024,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-pair-n4-g16-dt0.01-j0",
+        "frames": 101,
+        "particles": 16,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-pair-n8-g32-dt0.01-j0",
+        "frames": 101,
+        "particles": 128,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-pair-n8-g32-dt0.01-j1",
+        "frames": 101,
+        "particles": 128,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-pair-n8-g32-dt0.02-j0",
+        "frames": 101,
+        "particles": 128,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "04_heat_transport/1B-pair-n8-g32-dt0.04-j0",
+        "frames": 101,
+        "particles": 128,
+        "fields": 26,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "05_phase_change/front-grid",
+        "frames": 101,
+        "particles": 256,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "05_phase_change/front-grid-halfdt",
+        "frames": 101,
+        "particles": 256,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "05_phase_change/front-grid-refined",
+        "frames": 101,
+        "particles": 2048,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "05_phase_change/release-grid",
+        "frames": 202,
+        "particles": 256,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "05_phase_change/cycle-grid",
+        "frames": 11,
+        "particles": 256,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "05_phase_change/front-pair",
+        "frames": 101,
+        "particles": 256,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "05_phase_change/front-pair-halfdt",
+        "frames": 101,
+        "particles": 256,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "05_phase_change/front-pair-refined",
+        "frames": 101,
+        "particles": 2048,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "05_phase_change/release-pair",
+        "frames": 202,
+        "particles": 256,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "05_phase_change/cycle-pair",
+        "frames": 11,
+        "particles": 256,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "05_phase_change/release-noheat",
+        "frames": 202,
+        "particles": 256,
+        "fields": 38,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "02_unloaded_reference/rest-control",
+        "frames": 21,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_plasticity_and_fragments/plastic-1.19",
+        "frames": 242,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_plasticity_and_fragments/plastic-1.21",
+        "frames": 242,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_plasticity_and_fragments/plastic-0.81",
+        "frames": 242,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_plasticity_and_fragments/plastic-0.79",
+        "frames": 242,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_plasticity_and_fragments/plastic-1.35-halfdt",
+        "frames": 242,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_plasticity_and_fragments/plastic-0.65-halfdt",
+        "frames": 242,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_plasticity_and_fragments/split-disabled",
+        "frames": 201,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_plasticity_and_fragments/split-rotated",
+        "frames": 201,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_plasticity_and_fragments/split-threshold03",
+        "frames": 201,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_plasticity_and_fragments/split-halfdt",
+        "frames": 401,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      },
+      {
+        "case": "03_plasticity_and_fragments/separated-translation",
+        "frames": 201,
+        "particles": 512,
+        "fields": 37,
+        "finite_first_and_last": true
+      }
+    ]
+  },
+  "clean_build": {
+    "build": "transfer_check",
+    "source": "Packaged source dependency closure",
+    "toolchain": "CUDA 12.6, Visual Studio 2022 Build Tools, sm_89, C++17, O2, fmad=false",
+    "passed": true,
+    "rebuilt_executable_sha256": "84d115db547e3b44314638efb1c81740678a5f1d3c5582daf2b02f59b2574218"
+  },
+  "short_replay": {
+    "case": "01_sampling_and_transfer/transfer-translation-APIC",
+    "passed": true,
+    "exit_code": 0,
+    "particles": 512,
+    "cycles": 100,
+    "maximum_velocity_error_m_s": 7.577272143066693e-15,
+    "note": "Existing report-used check replayed from the clean build. QA output is outside the final evidence package."
+  },
+  "point_export": {
+    "passed": true,
+    "VTK_version": "9.5.2",
+    "cases": [
+      {
+        "name": "solid",
+        "points": 512,
+        "fields": 37,
+        "VTK_read_passed": true
+      },
+      {
+        "name": "tank",
+        "points": 8440,
+        "fields": 38,
+        "VTK_read_passed": true
+      },
+      {
+        "name": "glacier",
+        "points": 1872,
+        "fields": 26,
+        "VTK_read_passed": true
+      },
+      {
+        "name": "battery",
+        "points": 8192,
+        "fields": 8,
+        "VTK_read_passed": true
+      }
+    ]
+  },
+  "report_rebuild": {
+    "passed": true,
+    "pages": 100,
+    "all_page_text_matches_supplied_report": true,
+    "supplied_report_sha256": "7f40fd4becb2f6a3160a7f908a06a4df14d85a5a4719238f67008742f8a913fa",
+    "source_sha256": "99c1e2fd8730f3381f658e37e58fb7055972ad20e75ba8252b738c6b3149d567",
+    "compiler": "Bundled Tectonic with supplied offline TeX bundle"
+  },
+  "limitations": [
+    "Only one of the 15 selected simulation builds was freshly compiled; all 15 original executables were included and hashed.",
+    "The 143 archived cases were not rerun as a suite.",
+    "Historical method scripts preserve original paths; portable replay/build/export tools are the package entry points.",
+    "CUDA/Visual Studio and full Python/ParaView environments remain external dependencies."
+  ],
+  "boubou_addition_20261202": {
+    "scope": "Saved-output checks for the requested presentation scene; not physical validation",
+    "result": {
+      "case": "tray-gradient-5s",
+      "particle_count": 9950,
+      "saved_frames": 53,
+      "fields": 38,
+      "simulated_time_s": 1.3,
+      "software": {
+        "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+        "numpy": "2.3.0",
+        "matplotlib": "3.10.3"
+      },
+      "requested_time_s": 5.0,
+      "completed_requested_duration": false,
+      "wall_seconds": 986.4820689999979,
+      "all_saved_values_finite": true,
+      "particle_masses_unchanged": true,
+      "total_mass_kg": 1.5714765166920028,
+      "temperature_min_K": 290.0,
+      "temperature_max_K": 398.05216076075703,
+      "maximum_saved_speed_m_s": 1.3573997084428682,
+      "position_bounds_m": [
+        [
+          0.0827027027027027,
+          0.1902027027027027,
+          0.2527027027027027
+        ],
+        [
+          0.9172972972972974,
+          0.30371621621621625,
+          0.7472972972972973
+        ]
+      ],
+      "letters_left_to_right": [
+        "B1",
+        "O2",
+        "U3",
+        "B4",
+        "O5",
+        "U6"
+      ],
+      "final_letter_melt_fractions": {
+        "B1": 0.16120586445914628,
+        "O2": 0.4110946943878575,
+        "U3": 0.6365534947156752,
+        "B4": 0.7284608869267144,
+        "O5": 0.976922968766134,
+        "U6": 0.9997467096558141
+      },
+      "first_saved_threshold_crossing_s": {
+        "B1": {
+          "0.1": 1.0,
+          "0.5": null,
+          "0.9": null
+        },
+        "O2": {
+          "0.1": 0.47500000000000003,
+          "0.5": null,
+          "0.9": null
+        },
+        "U3": {
+          "0.1": 0.325,
+          "0.5": 1.075,
+          "0.9": null
+        },
+        "B4": {
+          "0.1": 0.275,
+          "0.5": 1.0,
+          "0.9": null
+        },
+        "O5": {
+          "0.1": 0.2,
+          "0.5": 0.725,
+          "0.9": 1.2
+        },
+        "U6": {
+          "0.1": 0.15,
+          "0.5": 0.5,
+          "0.9": 1.0
+        }
+      },
+      "limitations": [
+        "Presentation demonstration, not a calibrated material prediction.",
+        "One shared mechanical field, matching the mould driver.",
+        "Particle spheres are display glyphs, not individual physical grains.",
+        "Threshold crossing times have the saved-frame time resolution; no interpolation.",
+        "Saved particle temperatures overshoot the hottest floor temperature; retain this numerical limitation."
+      ]
+    },
+    "report_hashes_unchanged": {
+      "report/main.tex": "02f4796c911beb1d83b69773b6c47f3eecb13cdfc0708d9173e998c2ca4f9cd6",
+      "report/capstone-report.pdf": "7f40fd4becb2f6a3160a7f908a06a4df14d85a5a4719238f67008742f8a913fa"
+    },
+    "package_verification": {
+      "date": "2026-12-02",
+      "new_boubou_files_verified": 218,
+      "new_boubou_hash_check_passed": true,
+      "catalog_replay_dry_run_passed": true,
+      "video_decode_passed": true,
+      "report_source_and_pdf_unchanged_by_this_work": true,
+      "full_package_check": {
+        "passed": false,
+        "hashed_files": 3296,
+        "local_html_links": 3968,
+        "cases": 147,
+        "builds": 18,
+        "errors": [
+          "Changed report/main.tex",
+          "Missing AGENTS.md"
+        ]
+      },
+      "preexisting_issues": "AGENTS.md was absent at the first project inspection. The report/main.tex hash already differed from the delivery manifest; the before/after hash for this task is identical. These unrelated files were not repaired or replaced.",
+      "result_scope": "Partial simulation saved at the user request: 53 frames through 1.3 s, run stopped at 1.3175 s, 5 s target not completed; no restart."
+    }
+  },
+  "boubou_bounce_20261202": {
+    "scope": "Saved-state and delivery checks, not physical calibration",
+    "result": {
+      "case": "soft-bounce-5s",
+      "particle_count": 9950,
+      "saved_frames": 99,
+      "simulated_time_s": 2.45,
+      "requested_time_s": 5,
+      "completed_requested_duration": false,
+      "wall_seconds": 377.01274620000186,
+      "all_saved_values_finite": true,
+      "particle_masses_unchanged": true,
+      "enthalpy_unchanged_every_saved_frame": true,
+      "all_particles_remain_solid": true,
+      "maximum_Fp_identity_error": 0,
+      "maximum_saved_speed_m_s": 1.3157727347025603,
+      "rebound_height_peaks": {
+        "B1": [
+          {
+            "time_s": 0.225,
+            "centre_above_floor_m": 0.07426288822606203,
+            "minimum_particle_gap_m": 0.010878093729906418
+          },
+          {
+            "time_s": 0.42500000000000004,
+            "centre_above_floor_m": 0.06690071841165585,
+            "minimum_particle_gap_m": 0.009529616880039726
+          }
+        ],
+        "O2": [
+          {
+            "time_s": 0.225,
+            "centre_above_floor_m": 0.05323259922737231,
+            "minimum_particle_gap_m": 0.008814732439666989
+          },
+          {
+            "time_s": 0.42500000000000004,
+            "centre_above_floor_m": 0.05819001148246464,
+            "minimum_particle_gap_m": 0.008932008528451746
+          }
+        ],
+        "U3": [
+          {
+            "time_s": 0.225,
+            "centre_above_floor_m": 0.06836713193635907,
+            "minimum_particle_gap_m": 0.008830597210831459
+          },
+          {
+            "time_s": 0.65,
+            "centre_above_floor_m": 0.05997330086382435,
+            "minimum_particle_gap_m": 0.008329601990550495
+          }
+        ],
+        "B4": [
+          {
+            "time_s": 0.225,
+            "centre_above_floor_m": 0.07520716601328747,
+            "minimum_particle_gap_m": 0.010730001627856173
+          },
+          {
+            "time_s": 0.42500000000000004,
+            "centre_above_floor_m": 0.0644942732324355,
+            "minimum_particle_gap_m": 0.008511856973720894
+          }
+        ],
+        "O5": [],
+        "U6": [
+          {
+            "time_s": 0.325,
+            "centre_above_floor_m": 0.06012624836658487,
+            "minimum_particle_gap_m": 0.008728061061905157
+          },
+          {
+            "time_s": 0.55,
+            "centre_above_floor_m": 0.058816473129839925,
+            "minimum_particle_gap_m": 0.009197519146848271
+          }
+        ]
+      },
+      "peak_detection": "Centre-height peaks with prominence >= 0.002 m, at least 3 saved frames apart; not an analytic bounce count",
+      "solver_status": {
+        "completed_steps": "982",
+        "simulated_seconds": "2.4500000000000002",
+        "requested_seconds": "5",
+        "saved_frames": "99",
+        "particles": "9950",
+        "wall_seconds": "375.07658340000012",
+        "rejected_attempts": "0",
+        "heat_transfer": "disabled",
+        "error": "Stopped by request"
+      },
+      "software": {
+        "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+        "numpy": "2.3.0",
+        "matplotlib": "3.10.3"
+      },
+      "limitations": [
+        "Presentation elastic material, not calibrated rubber.",
+        "One shared mechanical grid; retaining planes match the scene.",
+        "Visible particle spheres mark saved sample centres.",
+        "No thermal solve, no phase change, and plastic projection is disabled.",
+        "The user chose to retain the existing contact model; rebounds lose amplitude and settle rather than maintaining a high restitution bounce."
+      ]
+    },
+    "report_hashes_unchanged": {
+      "report/main.tex": "02f4796c911beb1d83b69773b6c47f3eecb13cdfc0708d9173e998c2ca4f9cd6",
+      "report/capstone-report.pdf": "7f40fd4becb2f6a3160a7f908a06a4df14d85a5a4719238f67008742f8a913fa"
+    },
+    "package_verification": {
+      "date": "2026-12-02",
+      "new_boubou_files_verified": 192,
+      "new_boubou_hash_check_passed": true,
+      "catalog_replay_dry_run_passed": true,
+      "video_decode_passed": true,
+      "report_source_and_pdf_unchanged_by_this_work": true,
+      "full_package_check": {
+        "passed": false,
+        "hashed_files": 3489,
+        "local_html_links": 3986,
+        "cases": 150,
+        "builds": 20,
+        "errors": [
+          "Changed report/main.tex",
+          "Missing AGENTS.md"
+        ]
+      },
+      "preexisting_issues": "AGENTS.md was absent at the first project inspection. The report/main.tex hash already differed from the delivery manifest; the before/after hash for this task is identical. These unrelated files were not repaired or replaced.",
+      "result_scope": "Simulation stopped at user request: 99 frames through 2.45 s, 9,950 particles, no heat transfer, no phase change, no plastic deformation, no rejected steps. The original 5 s target was not completed; no restart."
+    }
+  },
+  "boubou_surface_renders_20261207": {
+    "results": [
+      {
+        "case": "08_boubou_intro/tray-gradient-5s",
+        "video": "experiments/applications/08_boubou_intro/cases/tray-gradient-5s/derived/surface-white/BOUBOU-melting-white-surface.mp4",
+        "all_frames_decoded": true,
+        "decoded_frames": 53,
+        "source_hashes_match_original_manifest": true,
+        "last_saved_time_s": 1.3,
+        "no_new_simulation": true
+      },
+      {
+        "case": "09_boubou_bounce/soft-bounce-5s",
+        "video": "experiments/applications/09_boubou_bounce/cases/soft-bounce-5s/derived/surface-white/BOUBOU-bounce-white-surface.mp4",
+        "all_frames_decoded": true,
+        "decoded_frames": 99,
+        "source_hashes_match_original_manifest": true,
+        "last_saved_time_s": 2.45,
+        "no_new_simulation": true
+      }
+    ],
+    "original_raw_hashes_verified": true,
+    "baseline_package_issues": [
+      "Changed report/main.tex",
+      "Missing AGENTS.md"
+    ]
+  },
+  "boubou_playful_20261207": {
+    "final_result_type": "Two user-approved prescribed rigid animations, not MPM simulation results",
+    "animation_video_checks": [
+      {
+        "name": "rolling-rigid-1p25s",
+        "result_type": "prescribed rigid animation, not MPM simulation",
+        "frames_decoded": 51,
+        "video_decoded_without_errors": true,
+        "render_source_hashes_verified": true,
+        "video_sha256": "bf3cd717e0cfacadafb25ea76517f2411841fba0b13ef27ff15d22d84a090369",
+        "animation_duration_s": 1.25
+      },
+      {
+        "name": "bowling-rigid-2s",
+        "result_type": "prescribed rigid knockdown animation, not MPM simulation",
+        "frames_decoded": 81,
+        "video_decoded_without_errors": true,
+        "render_source_hashes_verified": true,
+        "video_sha256": "21b722fb64c9a3a4ec7ec3ec704d4eacec0f77a3f824c32c6e4db7d5b932971b",
+        "animation_duration_s": 2.0
+      }
+    ],
+    "simulation_setup_outcomes": {
+      "rolling-2s": "Soft letters flattened; stopped by AM during setup.",
+      "rolling-firm-1p25s": "Firmer O letters rocked and reversed direction; stopped by AM.",
+      "rolling-clear-lane-1p25s": "Wider O lane still produced reversal; stopped by AM.",
+      "bowling-firm-2s": "Original-contact bowling failed near 0.446 s; saved frames end at 0.425 s.",
+      "bowling-coupled-2s": "Coupled contact repeatedly failed at time zero; AM terminated the exact process after three rejected steps. Initial frame only."
+    },
+    "report_hashes_unchanged": {
+      "report/main.tex": "02f4796c911beb1d83b69773b6c47f3eecb13cdfc0708d9173e998c2ca4f9cd6",
+      "report/capstone-report.pdf": "7f40fd4becb2f6a3160a7f908a06a4df14d85a5a4719238f67008742f8a913fa"
+    },
+    "baseline_package_issues": [
+      "Changed report/main.tex",
+      "Missing AGENTS.md"
+    ]
+  }
+}

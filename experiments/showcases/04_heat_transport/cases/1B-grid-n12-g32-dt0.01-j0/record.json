@@ -1,0 +1,40 @@
+{
+  "name": "1B-grid-n12-g32-dt0.01-j0",
+  "variant": "grid",
+  "kind": "slab",
+  "n": 432,
+  "h": 0.020833333333333332,
+  "grid": 32,
+  "dt": 0.01,
+  "end": 4.0,
+  "steps": 400,
+  "stride": 4,
+  "mass": 0.009042245370370369,
+  "cp": 100.0,
+  "rho": 1000.0,
+  "k": 100.0,
+  "tm": 300.0,
+  "flags": {},
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\thermal-characterization\\snapshot\\grid\\solver.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\thermal-characterization\\runs\\1B-grid-n12-g32-dt0.01-j0\\input.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\thermal-characterization\\runs\\1B-grid-n12-g32-dt0.01-j0\\simulation",
+    "400",
+    "0.01",
+    "4",
+    "heat",
+    "free-slip"
+  ],
+  "input_sha256": "1416aacc2e3ff475ebc8759a8463fce78324adb6990dfe4fef426a21a1a60879",
+  "extra": {
+    "L": 0.25,
+    "origin": [
+      0.375,
+      0.4375,
+      0.4375
+    ],
+    "jitter": false
+  },
+  "exit_code": 0,
+  "wall_seconds": 1.6066722000032314
+}

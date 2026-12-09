@@ -1,0 +1,34 @@
+{
+  "id": "02_solid_motion/release-PIC",
+  "name": "release-PIC",
+  "unit": "02_solid_motion",
+  "path": "experiments/showcases/02_solid_motion/cases/release-PIC",
+  "role": "main",
+  "report_locator": "Part II, Solid motion and transfer choices",
+  "inclusion_reason": "Four transfer choices for rotation and stretched-block release.",
+  "build": "solid_showcase",
+  "command": [
+    "{root}/software/builds/solid_showcase/original.exe",
+    "{root}/experiments/showcases/02_solid_motion/cases/release-PIC/inputs/release-PIC.txt",
+    "{output}/release-PIC"
+  ],
+  "environment": {},
+  "output_prefix": "release-PIC",
+  "inputs": [
+    "experiments/showcases/02_solid_motion/cases/release-PIC/inputs/release-PIC.txt"
+  ],
+  "raw": [
+    "experiments/showcases/02_solid_motion/cases/release-PIC/raw/release-PIC.bin",
+    "experiments/showcases/02_solid_motion/cases/release-PIC/raw/release-PIC.frames.csv",
+    "experiments/showcases/02_solid_motion/cases/release-PIC/raw/release-PIC.log",
+    "experiments/showcases/02_solid_motion/cases/release-PIC/raw/release-PIC.mixed.jsonl",
+    "experiments/showcases/02_solid_motion/cases/release-PIC/raw/release-PIC.projection.jsonl",
+    "experiments/showcases/02_solid_motion/cases/release-PIC/raw/release-PIC.regions.jsonl",
+    "experiments/showcases/02_solid_motion/cases/release-PIC/raw/release-PIC.spray.jsonl",
+    "experiments/showcases/02_solid_motion/cases/release-PIC/raw/release-PIC.status.txt",
+    "experiments/showcases/02_solid_motion/cases/release-PIC/raw/release-PIC.steps.csv"
+  ],
+  "fields": 37,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/02_solid_motion/cases/release-PIC/record.json"
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "bowling",
+  "particle_count": 9950,
+  "saved_frames": 18,
+  "last_saved_time_s": 0.42500000000000004,
+  "video_fps": 40,
+  "video_frames": 18,
+  "video": "BOUBOU-bowling-white-surface.mp4",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "render_uses_saved_states_only": true,
+  "walls_visible": false,
+  "background": "white",
+  "method": "All saved particles, current-volume weighted trilinear density splat; Gaussian sigma 0.6 particle spacings; isovalue 0.32; 12 windowed-sinc smoothing iterations, passband 0.15. Graphical surface estimate. Floor clips display density only. No temporal interpolation.",
+  "voxel_spacing_m": 0.002702702702702703,
+  "source_case": "boubou-intro\\playful-20261207\\cases\\bowling-firm-2s",
+  "source_hashes": {
+    "simulation.bin": "8e9c59bd3724ee3f9c993652b997743a2f5e000781a51343e15018a625d01adc",
+    "simulation.frames.csv": "4fac1ea0b462282248fa1eb491239e17b68594e365c868831675191b33263fff",
+    "simulation.objects.csv": "f425cbf3e1f77875af5fcb7953bfac6d0a685df457a47eb26bc5905d5f104e26"
+  },
+  "versions": {
+    "vtk": "9.5.2",
+    "numpy": "1.26.4"
+  },
+  "render_wall_seconds": 3.1089932918548584,
+  "state_source": "MPM saved simulation states"
+}

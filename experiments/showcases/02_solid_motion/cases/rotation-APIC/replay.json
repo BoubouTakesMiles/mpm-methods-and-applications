@@ -1,0 +1,34 @@
+{
+  "id": "02_solid_motion/rotation-APIC",
+  "name": "rotation-APIC",
+  "unit": "02_solid_motion",
+  "path": "experiments/showcases/02_solid_motion/cases/rotation-APIC",
+  "role": "main",
+  "report_locator": "Part II, Solid motion and transfer choices",
+  "inclusion_reason": "Four transfer choices for rotation and stretched-block release.",
+  "build": "solid_showcase",
+  "command": [
+    "{root}/software/builds/solid_showcase/original.exe",
+    "{root}/experiments/showcases/02_solid_motion/cases/rotation-APIC/inputs/rotation-APIC.txt",
+    "{output}/rotation-APIC"
+  ],
+  "environment": {},
+  "output_prefix": "rotation-APIC",
+  "inputs": [
+    "experiments/showcases/02_solid_motion/cases/rotation-APIC/inputs/rotation-APIC.txt"
+  ],
+  "raw": [
+    "experiments/showcases/02_solid_motion/cases/rotation-APIC/raw/rotation-APIC.bin",
+    "experiments/showcases/02_solid_motion/cases/rotation-APIC/raw/rotation-APIC.frames.csv",
+    "experiments/showcases/02_solid_motion/cases/rotation-APIC/raw/rotation-APIC.log",
+    "experiments/showcases/02_solid_motion/cases/rotation-APIC/raw/rotation-APIC.mixed.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-APIC/raw/rotation-APIC.projection.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-APIC/raw/rotation-APIC.regions.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-APIC/raw/rotation-APIC.spray.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-APIC/raw/rotation-APIC.status.txt",
+    "experiments/showcases/02_solid_motion/cases/rotation-APIC/raw/rotation-APIC.steps.csv"
+  ],
+  "fields": 37,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/02_solid_motion/cases/rotation-APIC/record.json"
+}

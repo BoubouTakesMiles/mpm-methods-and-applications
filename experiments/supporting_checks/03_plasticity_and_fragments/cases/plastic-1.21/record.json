@@ -1,0 +1,21 @@
+{
+  "id": "plastic-1.21",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\plastic-1.21.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\plastic-1.21"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\plastic-1.21.bin": "448f09df2c20898695f3e3324219b3351a57812810edf39162a775c32ed4b225",
+    "runs\\plastic-1.21.frames.csv": "8035f274c1c31502020533da7c83252c1138db0bd97d583ddb5b978428c7c914",
+    "runs\\plastic-1.21.labels.bin": "8a77aa12367c7154eaad2fdb9f2c6c915ee8449f7e9ec4febaeaa5f30c1afd30",
+    "runs\\plastic-1.21.log": "08372807f4f0d1e41728c0177b51bdd3f2ad653cd70cb678206d84ac47c93aa6",
+    "runs\\plastic-1.21.mixed.jsonl": "d4a1bc7bed12ca4d3004c6ad8903fada442535f4c9985c7fbf9484189a61f3ba",
+    "runs\\plastic-1.21.projection.jsonl": "34b3aadf022bb4f39af81e44b9663c12763805237c7e37320080c8d95368b247",
+    "runs\\plastic-1.21.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+    "runs\\plastic-1.21.spray.jsonl": "45a087cb000f824817b7361e94ee38f25228cd1e1cd4dd4ee0294e89a07d713f",
+    "runs\\plastic-1.21.status.txt": "eaa70a625f277beef462b531892a56665880ebe0a6d9d99be5e093e8158c2906",
+    "runs\\plastic-1.21.steps.csv": "9d88abc33c49319c860d09113bb76bff3f50a458714f224e7454fc3dc07321fc"
+  }
+}

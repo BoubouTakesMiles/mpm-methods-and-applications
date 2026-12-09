@@ -1,0 +1,48 @@
+ffmpeg version 6.1-full_build-www.gyan.dev Copyright (c) 2000-2023 the FFmpeg developers
+  built with gcc 12.2.0 (Rev10, Built by MSYS2 project)
+  configuration: --enable-gpl --enable-version3 --enable-static --pkg-config=pkgconf --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-sdl2 --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-libuavs3d --enable-libzvbi --enable-librav1e --enable-libsvtav1 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxvid --enable-libaom --enable-libjxl --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-ffnvcodec --enable-nvdec --enable-nvenc --enable-dxva2 --enable-d3d11va --enable-libvpl --enable-libshaderc --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+Input #0, rawvideo, from 'fd:':
+  Duration: N/A, start: 0.000000, bitrate: 1990656 kb/s
+  Stream #0:0: Video: rawvideo (RGB[24] / 0x18424752), rgb24, 1920x1080, 1990656 kb/s, 40 tbr, 40 tbn
+Stream mapping:
+  Stream #0:0 -> #0:0 (rawvideo (native) -> h264 (libx264))
+[libx264 @ 00000263ef750e40] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 00000263ef750e40] profile High, level 4.2, 4:2:0, 8-bit
+[libx264 @ 00000263ef750e40] 264 - core 164 r3161 a354f11 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=34 lookahead_threads=5 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'boubou-intro\playful-20261207\cases\bowling-firm-2s\derived\BOUBOU-bowling-white-surface.mp4':
+  Metadata:
+    encoder         : Lavf60.16.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1920x1080, q=2-31, 40 fps, 10240 tbn
+    Metadata:
+      encoder         : Lavc60.31.102 libx264
+    Side data:
+      cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    frame=    0 fps=0.0 q=0.0 size=       0kB time=N/A bitrate=N/A speed=N/A    [mp4 @ 00000263ef769840] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 00000263ef739940] video:105kB audio:0kB subtitle:0kB other streams:0kB global headers:0kB muxing overhead: 1.006269%
+frame=   18 fps=7.2 q=-1.0 Lsize=     106kB time=00:00:00.37 bitrate=2306.3kbits/s speed=0.149x    
+[libx264 @ 00000263ef750e40] frame I:1     Avg QP:12.25  size: 56825
+[libx264 @ 00000263ef750e40] frame P:5     Avg QP:19.81  size:  4606
+[libx264 @ 00000263ef750e40] frame B:12    Avg QP:25.47  size:  2207
+[libx264 @ 00000263ef750e40] consecutive B-frames: 11.1%  0.0%  0.0% 88.9%
+[libx264 @ 00000263ef750e40] mb I  I16..4: 10.5% 79.8%  9.8%
+[libx264 @ 00000263ef750e40] mb P  I16..4:  0.3%  0.6%  0.2%  P16..4:  4.0%  2.3%  1.2%  0.0%  0.0%    skip:91.5%
+[libx264 @ 00000263ef750e40] mb B  I16..4:  0.0%  0.0%  0.0%  B16..8:  8.2%  1.4%  0.2%  direct: 0.2%  skip:90.0%  L0:42.5% L1:54.9% BI: 2.6%
+[libx264 @ 00000263ef750e40] 8x8 transform intra:78.3% inter:57.9%
+[libx264 @ 00000263ef750e40] coded y,uvDC,uvAC intra: 49.2% 9.2% 7.5% inter: 1.0% 0.9% 0.2%
+[libx264 @ 00000263ef750e40] i16 v,h,dc,p: 58% 32%  6%  4%
+[libx264 @ 00000263ef750e40] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 41% 21% 31%  2%  1%  1%  1%  1%  2%
+[libx264 @ 00000263ef750e40] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 31% 20% 24%  7%  5%  3%  6%  2%  3%
+[libx264 @ 00000263ef750e40] i8c dc,h,v,p: 91%  3%  5%  2%
+[libx264 @ 00000263ef750e40] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 00000263ef750e40] ref P L0: 74.7%  4.6% 13.5%  7.1%
+[libx264 @ 00000263ef750e40] ref B L0: 80.8% 16.8%  2.4%
+[libx264 @ 00000263ef750e40] ref B L1: 89.3% 10.7%
+[libx264 @ 00000263ef750e40] kb/s:1890.47

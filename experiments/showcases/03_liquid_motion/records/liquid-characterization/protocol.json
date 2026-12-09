@@ -1,0 +1,144 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\protocol.json",
+  "source_sha256": "ea1815c86389a8f2b66011e08e6dfa1782f2df06a6d13984865d1c1cf7e03611",
+  "selection": [
+    "column-baseline",
+    "column-halfdt",
+    "column-refined",
+    "column-apic",
+    "column-viscous",
+    "layer-rest",
+    "wall-oblique",
+    "liquid-solid",
+    "liquid-solid-halfdt",
+    "column-baseline-long",
+    "column-halfdt-long"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "source": "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src",
+    "cases": [
+      {
+        "id": "column-baseline",
+        "mode": 0,
+        "n": 32,
+        "dt": 0.0005,
+        "steps": 600,
+        "stride": 4,
+        "transfer": 1,
+        "pic": 0.05,
+        "viscosity": 0
+      },
+      {
+        "id": "column-halfdt",
+        "mode": 0,
+        "n": 32,
+        "dt": 0.00025,
+        "steps": 1200,
+        "stride": 8,
+        "transfer": 1,
+        "pic": 0.05,
+        "viscosity": 0
+      },
+      {
+        "id": "column-refined",
+        "mode": 0,
+        "n": 64,
+        "dt": 0.00025,
+        "steps": 1200,
+        "stride": 8,
+        "transfer": 1,
+        "pic": 0.05,
+        "viscosity": 0
+      },
+      {
+        "id": "column-apic",
+        "mode": 0,
+        "n": 32,
+        "dt": 0.0005,
+        "steps": 600,
+        "stride": 4,
+        "transfer": 0,
+        "pic": 0,
+        "viscosity": 0
+      },
+      {
+        "id": "column-viscous",
+        "mode": 0,
+        "n": 32,
+        "dt": 0.0005,
+        "steps": 600,
+        "stride": 4,
+        "transfer": 1,
+        "pic": 0.05,
+        "viscosity": 5
+      },
+      {
+        "id": "layer-rest",
+        "mode": 1,
+        "n": 32,
+        "dt": 0.0005,
+        "steps": 600,
+        "stride": 4,
+        "transfer": 1,
+        "pic": 0.05,
+        "viscosity": 0
+      },
+      {
+        "id": "wall-oblique",
+        "mode": 2,
+        "n": 32,
+        "dt": 0.0005,
+        "steps": 240,
+        "stride": 4,
+        "transfer": 1,
+        "pic": 0.05,
+        "viscosity": 0
+      },
+      {
+        "id": "liquid-solid",
+        "mode": 3,
+        "n": 32,
+        "dt": 0.0005,
+        "steps": 240,
+        "stride": 4,
+        "transfer": 1,
+        "pic": 0.05,
+        "viscosity": 0
+      },
+      {
+        "id": "liquid-solid-halfdt",
+        "mode": 3,
+        "n": 32,
+        "dt": 0.00025,
+        "steps": 480,
+        "stride": 8,
+        "transfer": 1,
+        "pic": 0.05,
+        "viscosity": 0
+      }
+    ],
+    "rho": 1000,
+    "bulk": 555555.5555555556,
+    "solid_mu": 416666.6666666667,
+    "spacing": "h/2; eight particles per reference grid cell",
+    "liquid_state": "phase=1, enthalpy=30000, Fe=Fp=I; zero affine velocity",
+    "solid_state": "phase=0, enthalpy=-1000, Fe=Fp=I",
+    "heat": false,
+    "randomness": "None",
+    "column": "0.125 x 0.25 x 0.125 m column, bottom y=.25, centred x=z=.5; 0.5m square basin bounded by free-slip planes x,z=.25,.75 and floor y=.25; gravity -9.81 y; zero initial velocity",
+    "layer": "Same basin completely covered by a .0625m-deep layer initially at rest with Fe=I; initial pressure not hydrostatic, so transient adjustment expected; not an exact discrete-equilibrium initial state",
+    "wall": "0.125m cube, lower corner (.4375,.28125,.4375), initial velocity (.5,-1,0) m/s, floor .25, zero gravity; free-slip tangential momentum reference xCOM=xCOM0+.5t",
+    "mixed": "Two 0.125m cubes with reference-surface gap .03125m: solid lower x=.359375, liquid lower x=.515625; y,z lower=.4375. Liquid velocity -1 x, solid zero. No gravity or walls. Momentum exchange and no-external-force COM reference; not a calibrated impact-restitution reference.",
+    "baseline": "Default 5% PIC/FLIP liquid transfer, APIC comparison explicit; default compressible bulk and expansion projection retained, phaseDensity/incompressibleWater/brittle false. No solver source modifications.",
+    "measurements": [
+      "Represented volume sum(Vref detFe detFp) separately from mass and occupied particle extents",
+      "Column height/width and late RMS speed/kinetic energy, volume projection activity and spray fraction",
+      "Reference-footprint boundary gaps, tangential centre-of-mass trajectory on wall, mixed-body momentum exchange and total momentum/COM conservation",
+      "Native connection/mixed residuals, completion and failures; saved particle-state images for every case"
+    ],
+    "limitations": "Resolution comparison refines particles and grid jointly; compare against coarse halfdt at same timestep. No calibrated water viscosity/material identity, surface tension, exact column-collapse benchmark, or physical impact restitution is assumed.",
+    "failure_policy": "Keep every outcome and last completed saved state; do not change solver, loosen tolerances or silently replace failed configurations.",
+    "frame_layout": "little-endian FP64 x3 v3 Fe9 Fp9 C9 mass Vref phase enthalpy spray = 38 per particle; frames.csv times; stages are full Solver.step mechanics only"
+  }
+}

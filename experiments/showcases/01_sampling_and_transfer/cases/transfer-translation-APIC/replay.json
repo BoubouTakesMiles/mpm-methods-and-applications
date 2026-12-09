@@ -1,0 +1,37 @@
+{
+  "id": "01_sampling_and_transfer/transfer-translation-APIC",
+  "name": "transfer-translation-APIC",
+  "unit": "01_sampling_and_transfer",
+  "path": "experiments/showcases/01_sampling_and_transfer/cases/transfer-translation-APIC",
+  "role": "supporting",
+  "report_locator": "Part II, Material representation; Appendix A elementary checks; Appendix C",
+  "inclusion_reason": "All 21 representation and transfer cases cited in the report.",
+  "build": "transfer_check",
+  "command": [
+    "{root}/software/builds/transfer_check/original.exe",
+    "{output}/transfer-translation-APIC",
+    "8",
+    "0.25",
+    "translation",
+    "0",
+    "0",
+    "100"
+  ],
+  "environment": {},
+  "output_prefix": "transfer-translation-APIC",
+  "inputs": [],
+  "raw": [
+    "experiments/showcases/01_sampling_and_transfer/cases/transfer-translation-APIC/raw/transfer-translation-APIC-cell-mass.bin",
+    "experiments/showcases/01_sampling_and_transfer/cases/transfer-translation-APIC/raw/transfer-translation-APIC-face-mass.bin",
+    "experiments/showcases/01_sampling_and_transfer/cases/transfer-translation-APIC/raw/transfer-translation-APIC-face-velocity.bin",
+    "experiments/showcases/01_sampling_and_transfer/cases/transfer-translation-APIC/raw/transfer-translation-APIC-p0.csv",
+    "experiments/showcases/01_sampling_and_transfer/cases/transfer-translation-APIC/raw/transfer-translation-APIC-p1.csv",
+    "experiments/showcases/01_sampling_and_transfer/cases/transfer-translation-APIC/raw/transfer-translation-APIC-p10.csv",
+    "experiments/showcases/01_sampling_and_transfer/cases/transfer-translation-APIC/raw/transfer-translation-APIC-p100.csv",
+    "experiments/showcases/01_sampling_and_transfer/cases/transfer-translation-APIC/raw/transfer-translation-APIC-stencil.json",
+    "experiments/showcases/01_sampling_and_transfer/cases/transfer-translation-APIC/raw/transfer-translation-APIC.log"
+  ],
+  "fields": null,
+  "recorded_exit_code": null,
+  "original_record": "experiments/showcases/01_sampling_and_transfer/cases/transfer-translation-APIC/record.json"
+}

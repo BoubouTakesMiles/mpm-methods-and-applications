@@ -1,0 +1,36 @@
+{
+  "name": "1A-pair-r0.5-dt0.02-k100",
+  "variant": "pair",
+  "kind": "pair",
+  "n": 2,
+  "h": 0.025,
+  "grid": 32,
+  "dt": 0.02,
+  "end": 2.0,
+  "steps": 100,
+  "stride": 1,
+  "mass": 0.015625000000000003,
+  "cp": 100.0,
+  "rho": 1000.0,
+  "k": 100.0,
+  "tm": 300.0,
+  "flags": {
+    "EXP2_PARTICLE_HEAT": "1"
+  },
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\thermal-characterization\\snapshot\\pair\\solver.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\thermal-characterization\\runs\\1A-pair-r0.5-dt0.02-k100\\input.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\thermal-characterization\\runs\\1A-pair-r0.5-dt0.02-k100\\simulation",
+    "100",
+    "0.02",
+    "1",
+    "heat",
+    "free-slip"
+  ],
+  "input_sha256": "add832d6c7cdb9be5b1acdfc97deda6bc9c2035bcdef4d26e058326d5cb1ce40",
+  "extra": {
+    "ratio": 0.5
+  },
+  "exit_code": 0,
+  "wall_seconds": 0.16276639999705367
+}

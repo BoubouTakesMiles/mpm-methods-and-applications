@@ -1,0 +1,26 @@
+GLACIER UNDERCUTTING: VERIFIED DEMONSTRATION
+
+Both matched runs completed 1.2 seconds with the existing solver checks active.
+Heating: first substantial solid separation at 0.4465 seconds.
+Initial separated front piece: 134 particles, 1.111093 kg.
+Heating at the end: 166 of 432 initial ice particles remain solid.
+The tracked material in the first front piece has a final centroid descent of 7.82 cm; this includes material that later melts or breaks further.
+No heat transfer: 432 ice particles remain solid in one connected body.
+At the first separation: 4 new melt-related link losses and 0 new tensile link losses. Earlier tensile damage is retained in both runs; connected-body separation is the reported outcome.
+
+Scene changes: sliding inland wall; lateral walls moved away from the thin ice specimen; widened basin filled to the original waterline.
+Author-approved assumptions: fixed particle reference volumes and a 1.2-second demonstration window.
+Heating, melting, solid fracture and mechanical volume deformation remain active. Solver source, executable and acceptance tolerances are unchanged.
+Ice: 432 particles at spacing 1/48 m. Water: 1440 particles at spacing 0.020833333 m. Grid: 24 cubed. Time step: 0.0005 s.
+The two final inputs differ only in conductivity: 1000 versus 0. All initial positions, masses, enthalpies and boundaries match.
+
+Run from the capstone3 directory:
+  .\run-experiment2.ps1
+  .\run-experiment2.ps1 -Control
+The previous glacier-thin and glacier-original scenes remain available through -Scene.
+
+Particle views use saved positions. Graphical views use solid particle domains and reconstructed liquid surfaces. Plots use saved data and native component logs.
+Earlier failed or stopped setup attempts and the longer 1.968-second exploration are retained in the workspace glacier-undercutting directory.
+The capstone report has not been edited.
+
+ALLIED MASTERCOMPUTER

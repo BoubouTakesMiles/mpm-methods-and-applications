@@ -1,0 +1,13 @@
+{
+  "id": "gravel-mu50-small-dt-retry1",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\application-followup\\scene-v6.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\application-followup\\inputs\\gravel-mu50-small-dt-retry1.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\application-followup\\runs\\gravel-mu50-small-dt-retry1"
+  ],
+  "exit_code": 0,
+  "timeout": false,
+  "wall_seconds": 698.2146686000015,
+  "executable_sha256": "bbaae7baaa292660cf51332a438cba31169ed8daaea33aab7e965705db795e98",
+  "input_values": "1 1 32 5e-05 60000 400 50 -1 1 1 0 0"
+}

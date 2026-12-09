@@ -1,0 +1,34 @@
+{
+  "id": "02_solid_motion/rotation-PIC",
+  "name": "rotation-PIC",
+  "unit": "02_solid_motion",
+  "path": "experiments/showcases/02_solid_motion/cases/rotation-PIC",
+  "role": "main",
+  "report_locator": "Part II, Solid motion and transfer choices",
+  "inclusion_reason": "Four transfer choices for rotation and stretched-block release.",
+  "build": "solid_showcase",
+  "command": [
+    "{root}/software/builds/solid_showcase/original.exe",
+    "{root}/experiments/showcases/02_solid_motion/cases/rotation-PIC/inputs/rotation-PIC.txt",
+    "{output}/rotation-PIC"
+  ],
+  "environment": {},
+  "output_prefix": "rotation-PIC",
+  "inputs": [
+    "experiments/showcases/02_solid_motion/cases/rotation-PIC/inputs/rotation-PIC.txt"
+  ],
+  "raw": [
+    "experiments/showcases/02_solid_motion/cases/rotation-PIC/raw/rotation-PIC.bin",
+    "experiments/showcases/02_solid_motion/cases/rotation-PIC/raw/rotation-PIC.frames.csv",
+    "experiments/showcases/02_solid_motion/cases/rotation-PIC/raw/rotation-PIC.log",
+    "experiments/showcases/02_solid_motion/cases/rotation-PIC/raw/rotation-PIC.mixed.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-PIC/raw/rotation-PIC.projection.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-PIC/raw/rotation-PIC.regions.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-PIC/raw/rotation-PIC.spray.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-PIC/raw/rotation-PIC.status.txt",
+    "experiments/showcases/02_solid_motion/cases/rotation-PIC/raw/rotation-PIC.steps.csv"
+  ],
+  "fields": 37,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/02_solid_motion/cases/rotation-PIC/record.json"
+}

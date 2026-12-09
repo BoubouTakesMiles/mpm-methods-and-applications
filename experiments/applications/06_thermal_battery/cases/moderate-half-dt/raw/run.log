@@ -1,0 +1,4 @@
+step=250 time=0.25 energy=37708.2 wall=0.879485
+step=500 time=0.5 energy=63613 wall=1.71536
+step=750 time=0.75 energy=84108.6 wall=2.60418
+CHARGE_TARGET time=0.95362608302200014 energy=97656.250000000742

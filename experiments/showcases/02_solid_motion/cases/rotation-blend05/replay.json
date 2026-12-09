@@ -1,0 +1,34 @@
+{
+  "id": "02_solid_motion/rotation-blend05",
+  "name": "rotation-blend05",
+  "unit": "02_solid_motion",
+  "path": "experiments/showcases/02_solid_motion/cases/rotation-blend05",
+  "role": "main",
+  "report_locator": "Part II, Solid motion and transfer choices",
+  "inclusion_reason": "Four transfer choices for rotation and stretched-block release.",
+  "build": "solid_showcase",
+  "command": [
+    "{root}/software/builds/solid_showcase/original.exe",
+    "{root}/experiments/showcases/02_solid_motion/cases/rotation-blend05/inputs/rotation-blend05.txt",
+    "{output}/rotation-blend05"
+  ],
+  "environment": {},
+  "output_prefix": "rotation-blend05",
+  "inputs": [
+    "experiments/showcases/02_solid_motion/cases/rotation-blend05/inputs/rotation-blend05.txt"
+  ],
+  "raw": [
+    "experiments/showcases/02_solid_motion/cases/rotation-blend05/raw/rotation-blend05.bin",
+    "experiments/showcases/02_solid_motion/cases/rotation-blend05/raw/rotation-blend05.frames.csv",
+    "experiments/showcases/02_solid_motion/cases/rotation-blend05/raw/rotation-blend05.log",
+    "experiments/showcases/02_solid_motion/cases/rotation-blend05/raw/rotation-blend05.mixed.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-blend05/raw/rotation-blend05.projection.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-blend05/raw/rotation-blend05.regions.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-blend05/raw/rotation-blend05.spray.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-blend05/raw/rotation-blend05.status.txt",
+    "experiments/showcases/02_solid_motion/cases/rotation-blend05/raw/rotation-blend05.steps.csv"
+  ],
+  "fields": 37,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/02_solid_motion/cases/rotation-blend05/record.json"
+}

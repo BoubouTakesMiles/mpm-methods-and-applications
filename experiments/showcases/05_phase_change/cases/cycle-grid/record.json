@@ -1,0 +1,17 @@
+{
+  "id": "cycle-grid",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\cycle-grid.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\cycle-grid"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\cycle-grid.bin": "8fa68e9837a72e4d92e2968018397c02d634ada6a3812db747b89d018cb6091b",
+    "runs\\cycle-grid.frames.csv": "2519de609801622fe929da5d1c2805407edd36645809ef08e0aa65583462cbed",
+    "runs\\cycle-grid.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs\\cycle-grid.status.txt": "42e9e644c20cc6bc9610be3eee332ce0474f8b4516a523bfa0c230522eeb755f",
+    "runs\\cycle-grid.steps.csv": "dea14c9696f84f5f627931fa533429c1d14e9e4b90cb0c917ac578230c1be90a",
+    "runs\\cycle-grid.thermal.jsonl": "4722904af2f136a46b6c0b8c02c5e7d83a524add12e57875388276cf1e25c287"
+  }
+}

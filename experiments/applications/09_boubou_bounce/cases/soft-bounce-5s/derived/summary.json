@@ -1,0 +1,102 @@
+{
+  "case": "soft-bounce-5s",
+  "particle_count": 9950,
+  "saved_frames": 99,
+  "simulated_time_s": 2.45,
+  "requested_time_s": 5,
+  "completed_requested_duration": false,
+  "wall_seconds": 377.01274620000186,
+  "all_saved_values_finite": true,
+  "particle_masses_unchanged": true,
+  "enthalpy_unchanged_every_saved_frame": true,
+  "all_particles_remain_solid": true,
+  "maximum_Fp_identity_error": 0,
+  "maximum_saved_speed_m_s": 1.3157727347025603,
+  "rebound_height_peaks": {
+    "B1": [
+      {
+        "time_s": 0.225,
+        "centre_above_floor_m": 0.07426288822606203,
+        "minimum_particle_gap_m": 0.010878093729906418
+      },
+      {
+        "time_s": 0.42500000000000004,
+        "centre_above_floor_m": 0.06690071841165585,
+        "minimum_particle_gap_m": 0.009529616880039726
+      }
+    ],
+    "O2": [
+      {
+        "time_s": 0.225,
+        "centre_above_floor_m": 0.05323259922737231,
+        "minimum_particle_gap_m": 0.008814732439666989
+      },
+      {
+        "time_s": 0.42500000000000004,
+        "centre_above_floor_m": 0.05819001148246464,
+        "minimum_particle_gap_m": 0.008932008528451746
+      }
+    ],
+    "U3": [
+      {
+        "time_s": 0.225,
+        "centre_above_floor_m": 0.06836713193635907,
+        "minimum_particle_gap_m": 0.008830597210831459
+      },
+      {
+        "time_s": 0.65,
+        "centre_above_floor_m": 0.05997330086382435,
+        "minimum_particle_gap_m": 0.008329601990550495
+      }
+    ],
+    "B4": [
+      {
+        "time_s": 0.225,
+        "centre_above_floor_m": 0.07520716601328747,
+        "minimum_particle_gap_m": 0.010730001627856173
+      },
+      {
+        "time_s": 0.42500000000000004,
+        "centre_above_floor_m": 0.0644942732324355,
+        "minimum_particle_gap_m": 0.008511856973720894
+      }
+    ],
+    "O5": [],
+    "U6": [
+      {
+        "time_s": 0.325,
+        "centre_above_floor_m": 0.06012624836658487,
+        "minimum_particle_gap_m": 0.008728061061905157
+      },
+      {
+        "time_s": 0.55,
+        "centre_above_floor_m": 0.058816473129839925,
+        "minimum_particle_gap_m": 0.009197519146848271
+      }
+    ]
+  },
+  "peak_detection": "Centre-height peaks with prominence >= 0.002 m, at least 3 saved frames apart; not an analytic bounce count",
+  "solver_status": {
+    "completed_steps": "982",
+    "simulated_seconds": "2.4500000000000002",
+    "requested_seconds": "5",
+    "saved_frames": "99",
+    "particles": "9950",
+    "wall_seconds": "375.07658340000012",
+    "rejected_attempts": "0",
+    "heat_transfer": "disabled",
+    "error": "Stopped by request"
+  },
+  "software": {
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "numpy": "2.3.0",
+    "matplotlib": "3.10.3"
+  },
+  "limitations": [
+    "Presentation elastic material, not calibrated rubber.",
+    "One shared mechanical grid; retaining planes match the scene.",
+    "Visible particle spheres mark saved sample centres.",
+    "No thermal solve, no phase change, and plastic projection is disabled.",
+    "The user chose to retain the existing contact model; rebounds lose amplitude and settle rather than maintaining a high restitution bounce."
+  ]
+}

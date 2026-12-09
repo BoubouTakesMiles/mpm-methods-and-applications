@@ -1,0 +1,48 @@
+{
+  "word": "BOUBOU",
+  "particle_count": 9950,
+  "letter_counts": [
+    1797,
+    1708,
+    1477,
+    1846,
+    1652,
+    1470
+  ],
+  "particle_spacing_m": 0.005405405405405406,
+  "preview_to_simulation_scale": 0.125,
+  "density_kg_m3": 1000,
+  "floor_y_m": 0.1875,
+  "floor_temperature": {
+    "type": "clamped linear spatial gradient",
+    "left_x_m": 0.14,
+    "right_x_m": 0.86,
+    "left_K": 305,
+    "right_K": 350
+  },
+  "initial_temperature_K": 290,
+  "melting_temperature_K": 300,
+  "specific_heat_J_kgK": 100,
+  "latent_heat_J_kg": 2000,
+  "conductivity_W_mK": 30,
+  "solid_shear_modulus_Pa": 10000,
+  "bulk_modulus_Pa": 50000,
+  "liquid_viscosity_Pa_s": 5,
+  "gravity_m_s2": [
+    0,
+    -9.81,
+    0
+  ],
+  "mechanical_grid": 64,
+  "thermal_grid": 64,
+  "dt_s": 0.0025,
+  "duration_s": 5.0,
+  "steps": 2000,
+  "output_stride": 10,
+  "thermal_transfer_beta": 1,
+  "ambient": "insulated; no ambient heating",
+  "mechanical_fields": "one shared field, matching mould driver",
+  "purpose": "Presentation introduction using the existing simplified phase-change material; not physical copper",
+  "changes_from_mould": "Flat heated floor with spatial gradient; insulated exposed boundaries; original conductivity 30; beta=1 enthalpy-increment transfer; scaled BOUBOU geometry; grid 64; larger time step approved for presentation trial",
+  "simulation_executed": false
+}

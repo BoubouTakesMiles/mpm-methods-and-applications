@@ -1,0 +1,34 @@
+{
+  "id": "02_solid_motion/release-blend05",
+  "name": "release-blend05",
+  "unit": "02_solid_motion",
+  "path": "experiments/showcases/02_solid_motion/cases/release-blend05",
+  "role": "main",
+  "report_locator": "Part II, Solid motion and transfer choices",
+  "inclusion_reason": "Four transfer choices for rotation and stretched-block release.",
+  "build": "solid_showcase",
+  "command": [
+    "{root}/software/builds/solid_showcase/original.exe",
+    "{root}/experiments/showcases/02_solid_motion/cases/release-blend05/inputs/release-blend05.txt",
+    "{output}/release-blend05"
+  ],
+  "environment": {},
+  "output_prefix": "release-blend05",
+  "inputs": [
+    "experiments/showcases/02_solid_motion/cases/release-blend05/inputs/release-blend05.txt"
+  ],
+  "raw": [
+    "experiments/showcases/02_solid_motion/cases/release-blend05/raw/release-blend05.bin",
+    "experiments/showcases/02_solid_motion/cases/release-blend05/raw/release-blend05.frames.csv",
+    "experiments/showcases/02_solid_motion/cases/release-blend05/raw/release-blend05.log",
+    "experiments/showcases/02_solid_motion/cases/release-blend05/raw/release-blend05.mixed.jsonl",
+    "experiments/showcases/02_solid_motion/cases/release-blend05/raw/release-blend05.projection.jsonl",
+    "experiments/showcases/02_solid_motion/cases/release-blend05/raw/release-blend05.regions.jsonl",
+    "experiments/showcases/02_solid_motion/cases/release-blend05/raw/release-blend05.spray.jsonl",
+    "experiments/showcases/02_solid_motion/cases/release-blend05/raw/release-blend05.status.txt",
+    "experiments/showcases/02_solid_motion/cases/release-blend05/raw/release-blend05.steps.csv"
+  ],
+  "fields": 37,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/02_solid_motion/cases/release-blend05/record.json"
+}

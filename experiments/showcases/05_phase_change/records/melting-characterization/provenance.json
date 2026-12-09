@@ -1,0 +1,257 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\provenance.json",
+  "source_sha256": "d81ca33723f759b4ce9382f2821d50814ba3d701057dcb0df234c43e62ff7c4d",
+  "selection": [
+    "front-grid",
+    "front-grid-halfdt",
+    "front-grid-refined",
+    "release-grid",
+    "cycle-grid",
+    "front-pair",
+    "front-pair-halfdt",
+    "front-pair-refined",
+    "release-pair",
+    "cycle-pair",
+    "release-noheat"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "source_hashes": {
+      "averaged_bulk.cuh": "45d42f36ec94c3bd197fa0932f25a28956f3d3414d46344014e876ab8e39f441",
+      "brittle_check.cu": "e2e7da6ff97b55f3812ddfb2e41e4edb98255c558cf30d907e6383d1f04109bc",
+      "checkpoint.cuh": "0314b2257aca38c4f573c4e3527b07fda7225df5ad6ab4e0ea6c57429d14d4cf",
+      "connect.cuh": "8222003fef94e508207fe39e869b46a39dde7374bd7121a7b5b7e42dcbf2eaa2",
+      "contact_fallback.hpp": "5a1cf0870997fab81811452fb6fae34cecd1878218fad36dc55a78efec203af6",
+      "contact_precise.cuh": "f409716bdb30f0194196bc197d407ec922d23ea665f5870aa6b8857613ebb320",
+      "contact_primal.hpp": "7043160fa6f81f416e23fbe233aa0070e16e98cc32c940175d15b3099ad4c751",
+      "coupled_variational.cuh": "6fb42c13b8ce2a16e37d42d8b134288a667153bb8e9c3f6a5872c72c3e9676e0",
+      "course_check.cu": "f5de6d1298c6636afc06cc9d1ab1fc12e93878a22a114aaa3610b25fef7ecbb7",
+      "experiment2_heat.inl": "0c04bf0f4293d02396bd3c32a1af05480b690564b9c7df778d24c62f9ce3abef",
+      "hybrid_check.cu": "a6de52fe8f10b2b143cfda8959056403e3079d3a5f0fea1f147319dada03a5b1",
+      "integrated_kernels.cuh": "27b161fbd0eb2f3ba7fd0479acebca7eb251faf22532fc93ffc47f28c784c833",
+      "integrated_mixed.cuh": "f125405f4280e912fb627847a449ec196e36d4ce18758c7cf58bd9361b7ee3c7",
+      "mpm.cu": "fb20e27cfcafb1999cedf087f6fabd1ca9d0dc789f4aa6c8ca4a96d3944f23c2",
+      "mpm_core.cuh": "23f5d5ac099de9ecd25e45e019abc0194ed987ab5be7ced395b4b8e332201c54",
+      "objects.cuh": "7dfb02e467190334a44a89be5a54a1871545a3ae6fa4272af5304e7330d503cf",
+      "particle_bulk.cuh": "cc7867a0e1c4f9b7fe87ea2eddbeec4f02089d790ffcd119d3be08ec18299ffc",
+      "phase_contact.cuh": "ef3617da635b89a82d231c86eb4aeb57c48969cf6307aa524830536ef851a799",
+      "pressure_boundary.cuh": "afa96baec4d6a739a83418f8eca7e01547a1f3482790c2c0377ca5ee735dc76c",
+      "progress.hpp": "3e59b7f37d1b1285d4cca88d5389d99a4549b493540b117c3216ced8cc408f2f",
+      "reference_svd.cuh": "eb342530ffe0ef3e6c56b2266c908a2f5531f40c3b00fcdd614c72169745c897",
+      "region_transfer.cuh": "d1f307ed725a106accf6ff33cdd4115f4783bb1147be7c0dd39d1c35955e3b2d",
+      "simultaneous_contact.cuh": "6e667472aac0764c6c35464d0f46335485caf20b51fc529d7b0885f3c4633fbe",
+      "solid_wall.cuh": "c9dda59b2bfaf3c82035edc930265b9d70a97c96fbc110f338e8ee4f3ecde995",
+      "spray.cuh": "f12559a7857394e6524e9a235830d9b4a3753a3c4ddf0e21431c05c71b8fbb00"
+    },
+    "harness_sha256": "9b40da13ed4015864db0ef4edba47715f0f3a3efc4462dcc9bee9c94e0bb5a34",
+    "driver_sha256": "ae3d9e1fe60ef09a8aa002e6072123cc8d35d3f364c9f38a112dfb83cee34e41",
+    "executable_sha256": "922f577b8fb2d15b54eabd73e0a646543f0249ab06fbf16bea88d65e6e0c849f",
+    "protocol_sha256": "109747f52db1de6570426972eade61ad8bb94651704b847f6a5a4493f896734a",
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2024 NVIDIA Corporation\nBuilt on Wed_Oct_30_01:18:48_Pacific_Daylight_Time_2024\nCuda compilation tools, release 12.6, V12.6.85\nBuild cuda_12.6.r12.6/compiler.35059454_0\n",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 566.26\n",
+    "cases": [
+      {
+        "id": "front-grid",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\front-grid.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\front-grid"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\front-grid.bin": "fe87744461fdae5e7f48110692fde6ba20773bd54628afc7e4490114ae8e6881",
+          "runs\\front-grid.frames.csv": "88401fe70276195a0a8e509fc38983c4c5cc3a48eb160999f18bb022abd3943b",
+          "runs\\front-grid.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "runs\\front-grid.status.txt": "c72e46f1a1247bda50de10986cf2c4594db2e7aadd1f694f3448e43b6eb72aed",
+          "runs\\front-grid.steps.csv": "7a91d97f5f0279a16af2cb5eddb4c7e73d036ea215be9ed1b8f5e63f92ade15a",
+          "runs\\front-grid.thermal.jsonl": "dcf35c0e0c371cd6680128eafa531908d1c3642c078a80c208f0ffdc70264595"
+        }
+      },
+      {
+        "id": "front-grid-halfdt",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\front-grid-halfdt.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\front-grid-halfdt"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\front-grid-halfdt.bin": "61d8279cc952a605821ee7f2522c2c4c480eeee47d7a8e2fd4c2a79e6033ee85",
+          "runs\\front-grid-halfdt.frames.csv": "639e1c8c611f6e127c632f0d72d849f20b23782d6581d80167174c986c243649",
+          "runs\\front-grid-halfdt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "runs\\front-grid-halfdt.status.txt": "ef123860630ab7db3f237a2129a00b746bbb144e8fdb7d4df22456d2f588bdca",
+          "runs\\front-grid-halfdt.steps.csv": "0f7bf7fba11f301bc35ef857b0706a5bbed80e81662917eaf7fa33a5e17e49e5",
+          "runs\\front-grid-halfdt.thermal.jsonl": "58e6606ce375f036acc676b3edac8e48d6163426b4b442eb8894b851ad4e8287"
+        }
+      },
+      {
+        "id": "front-grid-refined",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\front-grid-refined.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\front-grid-refined"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\front-grid-refined.bin": "b721c159446a04af583b9fdf985ec1b5d75ce31c000d6d2aff499faef19ab556",
+          "runs\\front-grid-refined.frames.csv": "639e1c8c611f6e127c632f0d72d849f20b23782d6581d80167174c986c243649",
+          "runs\\front-grid-refined.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "runs\\front-grid-refined.status.txt": "e3abaeba7dee06052207ffe0e132f88624a7c649b0b132dbf4c17dc940494f3e",
+          "runs\\front-grid-refined.steps.csv": "897c32338e40349d9914f61bf406eb55646a7627b668774bc95f9d33cb79d549",
+          "runs\\front-grid-refined.thermal.jsonl": "0b002030104ce07676e7baf71f08d92334e2e9ffcaaf6019b059c1bd9cc4836a"
+        }
+      },
+      {
+        "id": "release-grid",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\release-grid.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\release-grid"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\release-grid.bin": "6b3bacf03feec1f1301732adb1ba3943245f507623902ae69d4146dcd73a28ca",
+          "runs\\release-grid.frames.csv": "b68b327792cc486ec322c155caa68ffef295d560658266aa095b156df062fa69",
+          "runs\\release-grid.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "runs\\release-grid.mixed.jsonl": "a12c7fca374bb57509db9a70c6845c3e5c0fd8f0e07b15941e6b147585e37cd0",
+          "runs\\release-grid.projection.jsonl": "5b5b6195b5c7e879a514ecbb29074ff1396faaab37f95d983f798092e6a2758f",
+          "runs\\release-grid.regions.jsonl": "d5d651d01e5cb63c234bc7b29bf99e291d1522694108f53fb0743c4f9cbdb126",
+          "runs\\release-grid.spray.jsonl": "3129026b13b9845ffacf8e76dc6285fd09d657bc1d64d113095455d975a89a44",
+          "runs\\release-grid.status.txt": "ea4768c1f5f5e24c9192ae6c1aa43a7d335e31d0b5bddbc968b90d3eb32c67bf",
+          "runs\\release-grid.steps.csv": "28346a2f1e62996d0cba7ac9d882ecf1528ff4e065fe6a140801f2cb6831970d",
+          "runs\\release-grid.thermal.jsonl": "05bcab15afb15df8042de57d17d04640b01f2a8e8893e2a36f04e143a0bcb338"
+        }
+      },
+      {
+        "id": "cycle-grid",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\cycle-grid.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\cycle-grid"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\cycle-grid.bin": "8fa68e9837a72e4d92e2968018397c02d634ada6a3812db747b89d018cb6091b",
+          "runs\\cycle-grid.frames.csv": "2519de609801622fe929da5d1c2805407edd36645809ef08e0aa65583462cbed",
+          "runs\\cycle-grid.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "runs\\cycle-grid.status.txt": "42e9e644c20cc6bc9610be3eee332ce0474f8b4516a523bfa0c230522eeb755f",
+          "runs\\cycle-grid.steps.csv": "dea14c9696f84f5f627931fa533429c1d14e9e4b90cb0c917ac578230c1be90a",
+          "runs\\cycle-grid.thermal.jsonl": "4722904af2f136a46b6c0b8c02c5e7d83a524add12e57875388276cf1e25c287"
+        }
+      },
+      {
+        "id": "front-pair",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\front-pair.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\front-pair"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\front-pair.bin": "5185a66da658604ab6468506ecf144f76637480980c47a9eac9ebcbaa99ff2c8",
+          "runs\\front-pair.frames.csv": "88401fe70276195a0a8e509fc38983c4c5cc3a48eb160999f18bb022abd3943b",
+          "runs\\front-pair.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "runs\\front-pair.particle_heat.jsonl": "5c1f65a57d12adb65e3cdccfb67a579bbc74ae30215ae4db8f1caaec7dd54143",
+          "runs\\front-pair.status.txt": "c72e46f1a1247bda50de10986cf2c4594db2e7aadd1f694f3448e43b6eb72aed",
+          "runs\\front-pair.steps.csv": "423fc2f9766a8985e2fd4c3ab96f515c16e31179d00d0c6dd5da752e5aead123"
+        }
+      },
+      {
+        "id": "front-pair-halfdt",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\front-pair-halfdt.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\front-pair-halfdt"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\front-pair-halfdt.bin": "27044cc74cd7cf076b34c36183c40b312e98d115b7084e6eeece6f294a285182",
+          "runs\\front-pair-halfdt.frames.csv": "639e1c8c611f6e127c632f0d72d849f20b23782d6581d80167174c986c243649",
+          "runs\\front-pair-halfdt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "runs\\front-pair-halfdt.particle_heat.jsonl": "71b7de6d9fdecf4c64e5d88a3b81fd848386de2a777395e87754a29239f12e79",
+          "runs\\front-pair-halfdt.status.txt": "ef123860630ab7db3f237a2129a00b746bbb144e8fdb7d4df22456d2f588bdca",
+          "runs\\front-pair-halfdt.steps.csv": "4a4b2f887f266f4cccdce37f680c7432c019e1b67b39b81c3181033c8e5e2b52"
+        }
+      },
+      {
+        "id": "front-pair-refined",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\front-pair-refined.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\front-pair-refined"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\front-pair-refined.bin": "94a4c70a8001902d94e0c3943f8bb55476619d9258f954377ffc0ba84401c9b2",
+          "runs\\front-pair-refined.frames.csv": "639e1c8c611f6e127c632f0d72d849f20b23782d6581d80167174c986c243649",
+          "runs\\front-pair-refined.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "runs\\front-pair-refined.particle_heat.jsonl": "07e3f6675eda325b6742e807ca63f5c958de1c1b0b0929a0ee797c073bcd297f",
+          "runs\\front-pair-refined.status.txt": "e3abaeba7dee06052207ffe0e132f88624a7c649b0b132dbf4c17dc940494f3e",
+          "runs\\front-pair-refined.steps.csv": "962e110e16b5b331f581874f5304850184bd485dafb11b9116f5773cb58856eb"
+        }
+      },
+      {
+        "id": "release-pair",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\release-pair.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\release-pair"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\release-pair.bin": "3c2f8557ace932902ef32f7971163728645a95e6ebab1eb6e2f2c4e0c58d8f9e",
+          "runs\\release-pair.frames.csv": "b68b327792cc486ec322c155caa68ffef295d560658266aa095b156df062fa69",
+          "runs\\release-pair.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "runs\\release-pair.mixed.jsonl": "24b500e9c5d27b30f6e97fe77080f17c590b59c7886dda34c8d87025012eb098",
+          "runs\\release-pair.particle_heat.jsonl": "0aad26746e03d3292baaf73d1d42e2ae8bb144c9713ad16ba184f69559cc39af",
+          "runs\\release-pair.projection.jsonl": "3fc73c3d6aa89d1a6691f5ce0869da6456e53a9c38138b79b5c49f2307dca996",
+          "runs\\release-pair.regions.jsonl": "d5d651d01e5cb63c234bc7b29bf99e291d1522694108f53fb0743c4f9cbdb126",
+          "runs\\release-pair.spray.jsonl": "3129026b13b9845ffacf8e76dc6285fd09d657bc1d64d113095455d975a89a44",
+          "runs\\release-pair.status.txt": "ea4768c1f5f5e24c9192ae6c1aa43a7d335e31d0b5bddbc968b90d3eb32c67bf",
+          "runs\\release-pair.steps.csv": "0e8dd1f0e70ad0916d3d529be5e7366d376ea4137fd8d782a5bfa8bf4c348ef4"
+        }
+      },
+      {
+        "id": "cycle-pair",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\cycle-pair.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\cycle-pair"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\cycle-pair.bin": "8fa68e9837a72e4d92e2968018397c02d634ada6a3812db747b89d018cb6091b",
+          "runs\\cycle-pair.frames.csv": "2519de609801622fe929da5d1c2805407edd36645809ef08e0aa65583462cbed",
+          "runs\\cycle-pair.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "runs\\cycle-pair.particle_heat.jsonl": "6020aec9215858eff762b80d8033796bf34fc205326d2b8a2bbb0ea30a40c286",
+          "runs\\cycle-pair.status.txt": "42e9e644c20cc6bc9610be3eee332ce0474f8b4516a523bfa0c230522eeb755f",
+          "runs\\cycle-pair.steps.csv": "dea14c9696f84f5f627931fa533429c1d14e9e4b90cb0c917ac578230c1be90a"
+        }
+      },
+      {
+        "id": "release-noheat",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\release-noheat.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\release-noheat"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\release-noheat.bin": "0c9f55dfe04d9cf7e226fb9c5d1de6544a4c4378c2d18f148b0fb805390245a4",
+          "runs\\release-noheat.frames.csv": "b68b327792cc486ec322c155caa68ffef295d560658266aa095b156df062fa69",
+          "runs\\release-noheat.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "runs\\release-noheat.mixed.jsonl": "5ba43d40449f55142c03ed91464f0859037a6c26a0454356435e26ec5643d0f1",
+          "runs\\release-noheat.projection.jsonl": "a6c3746acad12f3a93ec2e73ec19dd6e3c4d998fabe063850628b258b32e0386",
+          "runs\\release-noheat.regions.jsonl": "d5d651d01e5cb63c234bc7b29bf99e291d1522694108f53fb0743c4f9cbdb126",
+          "runs\\release-noheat.spray.jsonl": "3129026b13b9845ffacf8e76dc6285fd09d657bc1d64d113095455d975a89a44",
+          "runs\\release-noheat.status.txt": "ea4768c1f5f5e24c9192ae6c1aa43a7d335e31d0b5bddbc968b90d3eb32c67bf",
+          "runs\\release-noheat.steps.csv": "aec15f8567162bb498ed7c6e0083075ce0c1d4a4f2781a52f6b6be66ab092542",
+          "runs\\release-noheat.thermal.jsonl": "9c191be19ecc911f359e5314cb642f703dc206daf0ec790c831d7ca3087c50c0"
+        }
+      }
+    ],
+    "live_source_unchanged": true
+  }
+}

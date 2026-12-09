@@ -1,0 +1,9 @@
+{
+  "analytic_capacity_m3": 0.0054931640625,
+  "numerical_capacity_m3": 0.005493158203125,
+  "relative_integration_error": 1.0666666666578647e-06,
+  "formula": "(flat_length * depth^2 + (2/3) * depth^3) / V_slope",
+  "geometry": "Exact intersection of the V-plane halfspaces and the oblique end plane used by the driver",
+  "correction": "The initial calculation used one third of the full V area times ramp length; this clipped-floor geometry requires two thirds. All simulation inputs, trajectories and above-rim measurements are unchanged.",
+  "previous_capacity_m3": 0.005126953125
+}

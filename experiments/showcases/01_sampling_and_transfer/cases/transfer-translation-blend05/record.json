@@ -1,0 +1,12 @@
+{
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\particle-transfer-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\particle-transfer-characterization\\runs\\transfer-translation-blend05",
+    "8",
+    "0.25",
+    "translation",
+    "1",
+    "0.05",
+    "100"
+  ]
+}

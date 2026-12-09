@@ -1,0 +1,28 @@
+{
+  "id": "split-halfdt",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\split-halfdt.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\split-halfdt"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\split-halfdt.bin": "4a5d2682aa2ca5062d36f2778263b9daa10df85810057931abe4346a427abdb6",
+    "runs\\split-halfdt.brittle.jsonl": "c6e11eed4bad6e886859d1ba3fb2c9bc6b519ce473870ab45414e000651e812e",
+    "runs\\split-halfdt.fragment-0.projection.jsonl": "031cd3457d03946036cc1f948f52e54fc1e562bcf1a8cd7140ef95313b308eeb",
+    "runs\\split-halfdt.fragment-128.projection.jsonl": "3bf78c9e30029930ff57c7098ba91af831ad9537f8253331759929e6de11cad8",
+    "runs\\split-halfdt.fragment-192.projection.jsonl": "031cd3457d03946036cc1f948f52e54fc1e562bcf1a8cd7140ef95313b308eeb",
+    "runs\\split-halfdt.fragment-256.projection.jsonl": "031cd3457d03946036cc1f948f52e54fc1e562bcf1a8cd7140ef95313b308eeb",
+    "runs\\split-halfdt.fragment-320.projection.jsonl": "031cd3457d03946036cc1f948f52e54fc1e562bcf1a8cd7140ef95313b308eeb",
+    "runs\\split-halfdt.fragment-384.projection.jsonl": "3bf78c9e30029930ff57c7098ba91af831ad9537f8253331759929e6de11cad8",
+    "runs\\split-halfdt.fragment_memory.jsonl": "20cb45f856cdab1210788d1e3fb89dce50aa4101f4ec0c9c05f407a2f1bd9049",
+    "runs\\split-halfdt.frames.csv": "3f03c77d0cd4bce7d7c2051b26a7224a29717f464d6d6e03abed4878d5609cb3",
+    "runs\\split-halfdt.labels.bin": "a9241f9b3fae2be2be52267fc05cda441b90fb1df667a7c519d31a1ab0196ca4",
+    "runs\\split-halfdt.log": "5f68e2b44c1aa00ce9cdc0cb7b1c08bf66c27795747cc0fcbe3cbb4d76fbbd55",
+    "runs\\split-halfdt.mixed.jsonl": "d6ada49f6a89f9d918c3c625c4f0649bed07d769082c0a8d763b367fea80362e",
+    "runs\\split-halfdt.projection.jsonl": "e112436e7230184fd09fa57a4c61555ef2ff47697bd56161417d638fec45c55f",
+    "runs\\split-halfdt.spray.jsonl": "eb8e22237c24206f583735dc3c4b839f6c979c93ba70c986c781e92befa2ac3c",
+    "runs\\split-halfdt.status.txt": "5be2ba63d8bdc15eb2e0f3a574484f28063c73244fbf88c5b19fa16f35178dc4",
+    "runs\\split-halfdt.steps.csv": "6b99a4eff18692ffb9feda6017bfd4e346f3e7791070db7ccc82be92b546e543"
+  }
+}

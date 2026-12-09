@@ -1,0 +1,9 @@
+{
+  "name": "bowling-rigid-2s",
+  "result_type": "prescribed rigid knockdown animation, not MPM simulation",
+  "frames_decoded": 81,
+  "video_decoded_without_errors": true,
+  "render_source_hashes_verified": true,
+  "video_sha256": "21b722fb64c9a3a4ec7ec3ec704d4eacec0f77a3f824c32c6e4db7d5b932971b",
+  "animation_duration_s": 2.0
+}

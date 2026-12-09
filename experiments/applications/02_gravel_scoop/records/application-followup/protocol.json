@@ -1,0 +1,87 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\application-followup\\protocol.json",
+  "source_sha256": "85eda3ba2b5a2f86133de094e1c667e5a654873df05b3865c0ccd0bda53f31a6",
+  "selection": [
+    "gravel-mu50-small-dt-retry1",
+    "gravel-mu1000-retry2",
+    "gravel-mu50-retry2"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "cases": [
+      {
+        "id": "gravel-mu50-retry2",
+        "family": 1,
+        "variant": 1,
+        "n": 32,
+        "duration": 3,
+        "dt": 0.0005,
+        "steps": 6000,
+        "stride": 40,
+        "viscosity": 50,
+        "transfer": -1,
+        "beta": 1,
+        "mechanics": 1,
+        "heat": 0,
+        "geometry": 0,
+        "label": "Viscosity 50 Pa s | corrected",
+        "spray_correction": true,
+        "contact_correction": true,
+        "executable": "scene-v6.exe"
+      },
+      {
+        "id": "gravel-mu1000-retry2",
+        "family": 1,
+        "variant": 1,
+        "n": 32,
+        "duration": 3,
+        "dt": 5e-05,
+        "steps": 60000,
+        "stride": 400,
+        "viscosity": 1000,
+        "transfer": -1,
+        "beta": 1,
+        "mechanics": 1,
+        "heat": 0,
+        "geometry": 0,
+        "label": "Viscosity 1000 Pa s | corrected",
+        "spray_correction": true,
+        "contact_correction": true,
+        "executable": "scene-v6.exe"
+      },
+      {
+        "id": "gravel-mu50-small-dt-retry1",
+        "family": 1,
+        "variant": 1,
+        "n": 32,
+        "duration": 3,
+        "dt": 5e-05,
+        "steps": 60000,
+        "stride": 400,
+        "viscosity": 50,
+        "transfer": -1,
+        "beta": 1,
+        "mechanics": 1,
+        "heat": 0,
+        "geometry": 0,
+        "label": "Viscosity 50 Pa s | corrected | small timestep",
+        "spray_correction": true,
+        "contact_correction": true,
+        "executable": "scene-v6.exe"
+      }
+    ],
+    "limits": {
+      "case_seconds": 2700,
+      "batch_seconds": 21600,
+      "corrected_retries": 2
+    },
+    "randomness": "None",
+    "frame_layout": "38 FP64: x3 v3 Fe9 Fp9 C9 mass Vref phase enthalpy spray",
+    "review": [
+      "APIC/PIC controls change the hardcoded liquid velocity return and use PIC advection; baseline remains available. This is an isolated algorithm comparison, not a main-solver repair.",
+      "Thermal beta=0 changes the existing thermal mixing parameter; it is a diagnostic, not a validated heat fix.",
+      "Stress and dissipation are constitutive diagnostics. Piston-layer stress is not integrated actuator reaction force.",
+      "No granular law or separate stone bodies. Viscosity changes rate-dependent continuum response only."
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\bridge-supports\\provenance.json",
+  "source_sha256": "4486781af1e5685c977517b972974ca4d88ee6fb87b31ea66f4aae4d69a9a8a8",
+  "selection": [
+    "unbraced-load300",
+    "braced-load300"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\mould-simple\\src",
+    "source_hashes": {
+      "averaged_bulk.cuh": "08add8edba4dd75a1023fc0733d851c736dcaba12901e207eac42192c8fa3f67",
+      "brittle_check.cu": "efea8f31ad9057bfa134aebd8d33b765c7ac31f235fce72d85eb8950a29772c4",
+      "checkpoint.cuh": "f2108d10b60218366622463d050ce2ab05a6c2239f07addf953b67cf6c126fad",
+      "connect.cuh": "8eda646003ab587af62f7e6cbb3d871c61089c6ab8f2449c2e660e229abd600f",
+      "contact_fallback.hpp": "e803ed6d4fc64fe840735a2d2d69747fc2d0f5fb804df51801a4081a4db9ff70",
+      "contact_precise.cuh": "94a6177420ae7c816065d5e69ce6689350948e2ce099d84df228c0c8ba6f7ec7",
+      "contact_primal.hpp": "6708f933d05b8406d8ed77a5dafd26f9cd4a154f46f72bcbf6c54a43a5045744",
+      "coupled_variational.cuh": "2c858f2a967522df33f62b45efb40cc53b990a5cc9aeda873a8a3d73976ac16a",
+      "course_check.cu": "5c975a42c8ece92cd057607fb63c4f51a02d978fdfeca271974bd6e39cd9663c",
+      "followup_diagnostics.cuh": "e5e116a6cd0011761f6c6b6e6e13351d9d5efa69fcfc49a262cd692977b92822",
+      "followup_diagnostics.inl": "cb576f3749ea625ec4864f15be9058254d67b3e886ef6acea727f2927e97224a",
+      "hybrid_check.cu": "c8a1d8b816e140d6ca86c4ff1fc09bfba6520de2da4dec566caa7d36817b89bc",
+      "integrated_kernels.cuh": "c4307463e454ae83b73d05e0e05da509ee80090c48c4d693f871f5ffab59cf76",
+      "integrated_mixed.cuh": "4410be24ede4c8a292cb969f8b7e4502e51efa512c85f442d822b9d12919369c",
+      "mpm.cu": "c43168e9a834d90695d2df6ef4e1b7a916d64af3f9a251c769e74203443a556e",
+      "mpm_core.cuh": "d93999149a1a325d019ef0ade78b86fd72bee4d0f125520906ebcd0b23f79eac",
+      "objects.cuh": "42f0e1936c4728e655e10f242eff431d98a5cd8ab86cb626b13fcaf569fb069a",
+      "particle_bulk.cuh": "7b1f8212ae53fc30b690dfeb41d421ba25bb364c9845c95c7e703506aa4f72bc",
+      "phase_contact.cuh": "9ac45516e1eef140f066e6b664b9d60f1fbfa531c817575372cf8ce344354875",
+      "pressure_boundary.cuh": "a9b782934d924bff318d1bfa4c2f640f9a1f6f99ef08509a70dee745af13f0a7",
+      "progress.hpp": "1da3a75c1a9c9247a664e1a031734ddf1fdc70f7df49ea35e60eb93e3a909c43",
+      "reference_svd.cuh": "eb342530ffe0ef3e6c56b2266c908a2f5531f40c3b00fcdd614c72169745c897",
+      "region_transfer.cuh": "513c7b7fb7dac85b6dd2b3758fdb9694bde5280ddd7a05d316297a98d60c90ec",
+      "simultaneous_contact.cuh": "93e927fc243d213f357a92f851b53566a9a88b62e0e67788429cb32e2e2fc57d",
+      "solid_wall.cuh": "3c13eda64c655ca9428b8b57194eab6aa50526db3f14990126a22e708ccd7556",
+      "spray.cuh": "e94b3d3e6022c2960fdfc062cb7ec79e77dcb480ffad7c8582ee16e7ced66cd2"
+    },
+    "reports_before": {
+      "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\report-draft\\main.tex": "9d998159d0ca7c87521fa5b25640cb3f65fb2545a8c9f3fba5986bb54a162633",
+      "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\output\\pdf\\capstone-report.pdf": "3447e7e1aebe0901083f799ff934e1da467f9bad541f75f762aacb3dc3d50a9f",
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\docs\\report\\main.tex": "9d998159d0ca7c87521fa5b25640cb3f65fb2545a8c9f3fba5986bb54a162633",
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\docs\\report\\full-report-build\\main.pdf": "3447e7e1aebe0901083f799ff934e1da467f9bad541f75f762aacb3dc3d50a9f"
+    },
+    "software": {
+      "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+      "numpy": "2.3.0",
+      "platform": "Windows-11-10.0.26200-SP0"
+    },
+    "randomness": "None; deterministic lattice sampling",
+    "scope": "Independent local experiment; no report edits"
+  }
+}

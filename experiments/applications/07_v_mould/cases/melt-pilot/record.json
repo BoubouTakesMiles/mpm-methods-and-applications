@@ -1,0 +1,34 @@
+{
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melt-channel\\scene.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melt-channel\\inputs\\block.particles.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melt-channel\\runs\\melt-pilot\\simulation",
+    ".0005",
+    "4800",
+    "40",
+    "0",
+    ".8",
+    "1.2",
+    "5",
+    "1",
+    "300"
+  ],
+  "case": "block",
+  "arguments": [
+    ".0005",
+    "4800",
+    "40",
+    "0",
+    ".8",
+    "1.2",
+    "5",
+    "1",
+    "300"
+  ],
+  "start_utc": "2026-11-26T02:32:37Z",
+  "executable_sha256": "529385a90dbfa0cfb0918570aed10c6fe45b85deed4fab2e5251428770a84958",
+  "driver_sha256": "e86e8e3df3bd0353250aba1cb51145f747939e99a4f4fd32a8bb6a37e75937e2",
+  "input_sha256": "6af715e72be1f19c7d4a6d726ec77ff6b799458785637020ac4287131c28d786",
+  "exit_code": 0,
+  "wall_seconds": 298.81946560000506
+}

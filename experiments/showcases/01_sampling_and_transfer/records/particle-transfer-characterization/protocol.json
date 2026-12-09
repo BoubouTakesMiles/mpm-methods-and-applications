@@ -1,0 +1,301 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\particle-transfer-characterization\\protocol.json",
+  "source_sha256": "fbbe23d26f59352068a243cc1c942e5342529df7f8eb21a577551ca3af62d26c",
+  "selection": [
+    "representation-n4-s0",
+    "representation-n4-s0.25",
+    "representation-n4-s0.5",
+    "representation-n8-s0",
+    "representation-n8-s0.25",
+    "representation-n8-s0.5",
+    "representation-n12-s0",
+    "representation-n12-s0.25",
+    "representation-n12-s0.5",
+    "transfer-translation-PIC",
+    "transfer-translation-FLIP",
+    "transfer-translation-blend05",
+    "transfer-translation-APIC",
+    "transfer-rotation-PIC",
+    "transfer-rotation-FLIP",
+    "transfer-rotation-blend05",
+    "transfer-rotation-APIC",
+    "transfer-shear-PIC",
+    "transfer-shear-FLIP",
+    "transfer-shear-blend05",
+    "transfer-shear-APIC"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "source": "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src",
+    "scope": "Main baseline, solid particles only; actual prepare/raster/normalize/gather kernels. No full mechanics timestep.",
+    "grid_n": 32,
+    "width_m": 0.125,
+    "origin_m": [
+      0.4375,
+      0.4375,
+      0.4375
+    ],
+    "rho": 1000,
+    "dt": 0,
+    "forces": false,
+    "heat": false,
+    "initial_F": "identity",
+    "initial_Fp": "identity",
+    "randomness": "None; deterministic lattices",
+    "transfer_fields": {
+      "translation": [
+        0.2,
+        -0.1,
+        0.05
+      ],
+      "rotation": "omega=(0,0,2) s^-1 about block center",
+      "shear": "vx=2*(y-center_y), vy=vz=0"
+    },
+    "APIC_initial_C": "Exact prescribed affine gradient; other methods start C=0",
+    "samples_saved": [
+      0,
+      1,
+      10,
+      100
+    ],
+    "planned_measurements": [
+      "particle and cell/face mass",
+      "partition of unity and first moment",
+      "cell mass/grid-cell-volume density, COM, occupied support",
+      "particle velocity RMS error, translational kinetic energy, linear momentum",
+      "orbital and APIC generalized angular momentum",
+      "independent B-spline mass deposition reference"
+    ],
+    "interpretation_limits": [
+      "Interior block only, no wall or clipped stencil",
+      "dt=0: projection cycles, not simulated time or advection",
+      "FLIP identity with zero grid increment is a control, not evidence of noisy-flow quality",
+      "No complete solid or liquid dynamics validation",
+      "Density is a deposited representation, not a pressure-derived state"
+    ],
+    "cases": [
+      {
+        "id": "representation-n4-s0",
+        "family": "representation",
+        "nx": 4,
+        "shift": 0,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      {
+        "id": "representation-n4-s0.25",
+        "family": "representation",
+        "nx": 4,
+        "shift": 0.25,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      {
+        "id": "representation-n4-s0.5",
+        "family": "representation",
+        "nx": 4,
+        "shift": 0.5,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      {
+        "id": "representation-n8-s0",
+        "family": "representation",
+        "nx": 8,
+        "shift": 0,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      {
+        "id": "representation-n8-s0.25",
+        "family": "representation",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      {
+        "id": "representation-n8-s0.5",
+        "family": "representation",
+        "nx": 8,
+        "shift": 0.5,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      {
+        "id": "representation-n12-s0",
+        "family": "representation",
+        "nx": 12,
+        "shift": 0,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      {
+        "id": "representation-n12-s0.25",
+        "family": "representation",
+        "nx": 12,
+        "shift": 0.25,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      {
+        "id": "representation-n12-s0.5",
+        "family": "representation",
+        "nx": 12,
+        "shift": 0.5,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      {
+        "id": "transfer-translation-PIC",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "translation",
+        "mode": "PIC",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 100
+      },
+      {
+        "id": "transfer-translation-FLIP",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "translation",
+        "mode": "FLIP",
+        "transfer": 1,
+        "fraction": 0,
+        "cycles": 100
+      },
+      {
+        "id": "transfer-translation-blend05",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "translation",
+        "mode": "blend05",
+        "transfer": 1,
+        "fraction": 0.05,
+        "cycles": 100
+      },
+      {
+        "id": "transfer-translation-APIC",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "translation",
+        "mode": "APIC",
+        "transfer": 0,
+        "fraction": 0,
+        "cycles": 100
+      },
+      {
+        "id": "transfer-rotation-PIC",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "rotation",
+        "mode": "PIC",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 100
+      },
+      {
+        "id": "transfer-rotation-FLIP",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "rotation",
+        "mode": "FLIP",
+        "transfer": 1,
+        "fraction": 0,
+        "cycles": 100
+      },
+      {
+        "id": "transfer-rotation-blend05",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "rotation",
+        "mode": "blend05",
+        "transfer": 1,
+        "fraction": 0.05,
+        "cycles": 100
+      },
+      {
+        "id": "transfer-rotation-APIC",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "rotation",
+        "mode": "APIC",
+        "transfer": 0,
+        "fraction": 0,
+        "cycles": 100
+      },
+      {
+        "id": "transfer-shear-PIC",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "shear",
+        "mode": "PIC",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 100
+      },
+      {
+        "id": "transfer-shear-FLIP",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "shear",
+        "mode": "FLIP",
+        "transfer": 1,
+        "fraction": 0,
+        "cycles": 100
+      },
+      {
+        "id": "transfer-shear-blend05",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "shear",
+        "mode": "blend05",
+        "transfer": 1,
+        "fraction": 0.05,
+        "cycles": 100
+      },
+      {
+        "id": "transfer-shear-APIC",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "shear",
+        "mode": "APIC",
+        "transfer": 0,
+        "fraction": 0,
+        "cycles": 100
+      }
+    ]
+  }
+}

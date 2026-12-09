@@ -1,0 +1,28 @@
+{
+  "id": "split-rotated",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\split-rotated.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\split-rotated"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\split-rotated.bin": "e8df281664f5fca0226ecf4ef59e9c28edc3e10dca9c77a48146737ea7d1a759",
+    "runs\\split-rotated.brittle.jsonl": "bc1688d6f1021adfad1b9a63c302108b4e322564a9bdbcfde1b3522c351e28b0",
+    "runs\\split-rotated.fragment-0.projection.jsonl": "5543bcf2af4c44379154982b099c2feec3582c250ff36894cc6264501f23187b",
+    "runs\\split-rotated.fragment-128.projection.jsonl": "67d6dec50f7fe9a5cc9a1f35bd2213cf394b482a1cd72d54bd94ca19d72a082a",
+    "runs\\split-rotated.fragment-192.projection.jsonl": "42d65da6ef114a82cd37e0642e53eaaa7e13226f812597a034c6cf32c1ec0f53",
+    "runs\\split-rotated.fragment-256.projection.jsonl": "5543bcf2af4c44379154982b099c2feec3582c250ff36894cc6264501f23187b",
+    "runs\\split-rotated.fragment-320.projection.jsonl": "42d65da6ef114a82cd37e0642e53eaaa7e13226f812597a034c6cf32c1ec0f53",
+    "runs\\split-rotated.fragment-384.projection.jsonl": "67d6dec50f7fe9a5cc9a1f35bd2213cf394b482a1cd72d54bd94ca19d72a082a",
+    "runs\\split-rotated.fragment_memory.jsonl": "cc7c163767bdf6b83b1fe4801c40fb7ad2c75cc5e7a58237582fe6076aa47336",
+    "runs\\split-rotated.frames.csv": "a33d494b5e6cdb28dd273e421c2fde4de5e44687860cd3f266d1c87692bb497e",
+    "runs\\split-rotated.labels.bin": "263a874219cc97ca61a3d770180d2852d3340cb6407d218cf2907f58d5556e37",
+    "runs\\split-rotated.log": "023ab4fe2a19253682b2c21c56d18b4f8ad54efa752b7dfd316c77bf0bbe8147",
+    "runs\\split-rotated.mixed.jsonl": "d1899421440e5b05352a178b924dc510b8db89100a9245eeff8547b2c268b96d",
+    "runs\\split-rotated.projection.jsonl": "17a554dc7d1103717c02a7631cc650641106b1d63d0945f707fa93b6ea3dc59c",
+    "runs\\split-rotated.spray.jsonl": "25d186b5c2ec1a0ec0d595e0931e9fd8ff58a3dfa6a0c03ffd86a892e3d57d1a",
+    "runs\\split-rotated.status.txt": "6a5ee6c05e42d1c45b38e3c0c6d65d504eaff7a900779915ea834762b822499f",
+    "runs\\split-rotated.steps.csv": "0aeca3872fb13a4dff513010a94be2ea63a366b8676f0d19793bcff12b293030"
+  }
+}

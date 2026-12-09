@@ -1,0 +1,41 @@
+{
+  "id": "04_heat_transport/1A-pair-r1-dt0.005-k100",
+  "name": "1A-pair-r1-dt0.005-k100",
+  "unit": "04_heat_transport",
+  "path": "experiments/showcases/04_heat_transport/cases/1A-pair-r1-dt0.005-k100",
+  "role": "supporting",
+  "report_locator": "Part II, Heat transport; Appendices B-D thermal references and complete ledger",
+  "inclusion_reason": "All 38 thermal runs in the complete report ledger, including seeded sampling and refinement checks.",
+  "build": "thermal_pair",
+  "command": [
+    "{root}/software/builds/thermal_pair/original.exe",
+    "{root}/experiments/showcases/04_heat_transport/cases/1A-pair-r1-dt0.005-k100/inputs/input.txt",
+    "{output}/simulation",
+    "400",
+    "0.005",
+    "4",
+    "heat",
+    "free-slip"
+  ],
+  "environment": {
+    "EXP2_PARTICLE_HEAT": "1"
+  },
+  "output_prefix": "simulation",
+  "inputs": [
+    "experiments/showcases/04_heat_transport/cases/1A-pair-r1-dt0.005-k100/inputs/input.txt"
+  ],
+  "raw": [
+    "experiments/showcases/04_heat_transport/cases/1A-pair-r1-dt0.005-k100/raw/input.txt",
+    "experiments/showcases/04_heat_transport/cases/1A-pair-r1-dt0.005-k100/raw/run.json",
+    "experiments/showcases/04_heat_transport/cases/1A-pair-r1-dt0.005-k100/raw/simulation.affine.bin",
+    "experiments/showcases/04_heat_transport/cases/1A-pair-r1-dt0.005-k100/raw/simulation.bin",
+    "experiments/showcases/04_heat_transport/cases/1A-pair-r1-dt0.005-k100/raw/simulation.json",
+    "experiments/showcases/04_heat_transport/cases/1A-pair-r1-dt0.005-k100/raw/simulation.particle_heat.jsonl",
+    "experiments/showcases/04_heat_transport/cases/1A-pair-r1-dt0.005-k100/raw/simulation.performance.jsonl",
+    "experiments/showcases/04_heat_transport/cases/1A-pair-r1-dt0.005-k100/raw/simulation.run.lock",
+    "experiments/showcases/04_heat_transport/cases/1A-pair-r1-dt0.005-k100/raw/stdout.txt"
+  ],
+  "fields": 26,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/04_heat_transport/cases/1A-pair-r1-dt0.005-k100/record.json"
+}

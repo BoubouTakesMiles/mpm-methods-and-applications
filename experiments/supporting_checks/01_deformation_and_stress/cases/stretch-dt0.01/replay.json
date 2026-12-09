@@ -1,0 +1,30 @@
+{
+  "id": "01_deformation_and_stress/stretch-dt0.01",
+  "name": "stretch-dt0.01",
+  "unit": "01_deformation_and_stress",
+  "path": "experiments/supporting_checks/01_deformation_and_stress/cases/stretch-dt0.01",
+  "role": "supporting",
+  "report_locator": "Appendix A, Elementary checks and supporting images",
+  "inclusion_reason": "All prescribed-motion, 11-state stress and finite-difference derivative checks cited in Appendix A.",
+  "build": "deformation_check",
+  "command": [
+    "{root}/software/builds/deformation_check/original.exe",
+    "motion",
+    "{root}/experiments/supporting_checks/01_deformation_and_stress/cases/stretch-dt0.01/inputs/stretch-dt0.01.txt",
+    "{output}/stretch-dt0.01"
+  ],
+  "environment": {},
+  "output_prefix": "stretch-dt0.01",
+  "inputs": [
+    "experiments/supporting_checks/01_deformation_and_stress/cases/stretch-dt0.01/inputs/stretch-dt0.01.txt"
+  ],
+  "raw": [
+    "experiments/supporting_checks/01_deformation_and_stress/cases/stretch-dt0.01/raw/stretch-dt0.01-0.csv",
+    "experiments/supporting_checks/01_deformation_and_stress/cases/stretch-dt0.01/raw/stretch-dt0.01-10.csv",
+    "experiments/supporting_checks/01_deformation_and_stress/cases/stretch-dt0.01/raw/stretch-dt0.01-20.csv",
+    "experiments/supporting_checks/01_deformation_and_stress/cases/stretch-dt0.01/raw/stretch-dt0.01.log"
+  ],
+  "fields": null,
+  "recorded_exit_code": null,
+  "original_record": "experiments/supporting_checks/01_deformation_and_stress/cases/stretch-dt0.01/record.json"
+}

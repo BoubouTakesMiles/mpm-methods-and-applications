@@ -1,0 +1,16 @@
+{
+  "view_version": 4,
+  "case": "gravel-mu50-small-dt-retry1",
+  "source_frames": 151,
+  "displayed_frames": 121,
+  "last_time_s": 3.0,
+  "complete": true,
+  "camera_centre": [
+    0.5,
+    0.46140624995000046,
+    0.5
+  ],
+  "camera_span": 0.8799999999999999,
+  "surface": "Rolling slab: shared corners reconstructed from x and Fe Fp. Other cases: occupancy isosurface at voxel h/2, Gaussian sigma .85, isovalue .35. Display only. No granular bodies are drawn.",
+  "time": "About six seconds playback plus final hold. Each frame labels actual simulated time; playback is not real time."
+}

@@ -1,0 +1,21 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\braking-cylinder\\environment.json",
+  "source_sha256": "e37ccfb9ae37fb77b08b9d7247b303ec3e3d271bb61d47b3bb4470d9d32529ba",
+  "selection": [
+    "unbaffled-v3",
+    "disk-baffles-v3"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "numpy": "2.3.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 566.26, 8188 MiB",
+    "cuda": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2024 NVIDIA Corporation\nBuilt on Wed_Oct_30_01:18:48_Pacific_Daylight_Time_2024\nCuda compilation tools, release 12.6, V12.6.85\nBuild cuda_12.6.r12.6/compiler.35059454_0",
+    "matplotlib": "3.10.3",
+    "scipy": "1.15.3",
+    "pillow": "11.2.1",
+    "compiler_flags": "C++17 sm_89 --fmad=false -O2",
+    "msvc": "BuildTools 17.14.37 / MSVC 14.44.35207"
+  }
+}

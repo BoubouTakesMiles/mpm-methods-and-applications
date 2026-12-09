@@ -1,0 +1,40 @@
+{
+  "melt-pilot": {
+    "saved_end_s": 2.4,
+    "steps_end_s": 2.4,
+    "saved_frames": 121,
+    "particles": 1092,
+    "finite": true,
+    "mass_initial_kg": 4.1656494140625,
+    "mass_final_kg": 4.1656494140625,
+    "reference_volume_m3": 0.0041656494140625,
+    "represented_volume_m3": 0.004154611728531944,
+    "minimum_det_F": 0.9484564464519752,
+    "max_liquid_fraction": 1.0,
+    "final_liquid_fraction": 0.0,
+    "final_liquid_phase_fraction": 0.0,
+    "final_above_rim_centre_mass_fraction": 0.23809523809523808,
+    "max_y_m": 0.44748353660832935,
+    "min_y_m": 0.33934880868289136,
+    "final_kinetic_J": 1.0111748525683139e-07
+  },
+  "thin-melt": {
+    "saved_end_s": 2.4,
+    "steps_end_s": 2.4,
+    "saved_frames": 121,
+    "particles": 728,
+    "finite": true,
+    "mass_initial_kg": 2.777099609375,
+    "mass_final_kg": 2.777099609375,
+    "reference_volume_m3": 0.002777099609375,
+    "represented_volume_m3": 0.0027720256119003117,
+    "minimum_det_F": 0.9757233928685808,
+    "max_liquid_fraction": 1.0,
+    "final_liquid_fraction": 0.0,
+    "final_liquid_phase_fraction": 0.0,
+    "final_above_rim_centre_mass_fraction": 0.1510989010989011,
+    "max_y_m": 0.4309059711377095,
+    "min_y_m": 0.33891947756148305,
+    "final_kinetic_J": 3.582960922250863e-07
+  }
+}

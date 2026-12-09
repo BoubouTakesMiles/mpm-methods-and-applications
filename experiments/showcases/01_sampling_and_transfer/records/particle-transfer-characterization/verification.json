@@ -1,0 +1,50 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\particle-transfer-characterization\\verification.json",
+  "source_sha256": "2716edbc71030b2be0de60b2b837f5258d5d324c1f4f747c9dcad722a9688c96",
+  "selection": [
+    "representation-n4-s0",
+    "representation-n4-s0.25",
+    "representation-n4-s0.5",
+    "representation-n8-s0",
+    "representation-n8-s0.25",
+    "representation-n8-s0.5",
+    "representation-n12-s0",
+    "representation-n12-s0.25",
+    "representation-n12-s0.5",
+    "transfer-translation-PIC",
+    "transfer-translation-FLIP",
+    "transfer-translation-blend05",
+    "transfer-translation-APIC",
+    "transfer-rotation-PIC",
+    "transfer-rotation-FLIP",
+    "transfer-rotation-blend05",
+    "transfer-rotation-APIC",
+    "transfer-shear-PIC",
+    "transfer-shear-FLIP",
+    "transfer-shear-blend05",
+    "transfer-shear-APIC"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "pdf_pages": 80,
+    "pdf_sha256": "6e59e9e4a82303dd0d77afd17e366863dc6be4d3169f6858fff5a70bacea4fdb",
+    "source_sha256": "0701bcac85f14fb1714602293e76ec5f9775609b12879dbbe1b5262b1430e344",
+    "cases": 21,
+    "representation_cases": 9,
+    "transfer_cases": 12,
+    "raw_hashes_verified": true,
+    "live_source_unchanged": true,
+    "thermal_results_retained": true,
+    "new_experiment_figures": 6,
+    "individual_case_images": 21,
+    "no_overfull_or_missing_references": true,
+    "visual_review": "80-page contact sheets, direct new-figure inspection and final revised evidence page inspection",
+    "evidence_hashes": {
+      "protocol.json": "fbbe23d26f59352068a243cc1c942e5342529df7f8eb21a577551ca3af62d26c",
+      "provenance.json": "c96d5f94d411c8c33b627992cfb0816be2262a341a833a40caaac4b8d28cc944",
+      "results.json": "ff7085533a5fab746c7583a475d353476f47585f11c103c7e17d5d3f69362fb0",
+      "analyze.py": "a8841ea9c66cf2ed6cd05f6cd7965b988195ea1b07048ad11fb86327129ebbb9",
+      "report_figures.py": "5b5fab6bfb662acd0b6f8f241b2811abfcdfd0590d16f6ef7cbecc68b810c252"
+    }
+  }
+}

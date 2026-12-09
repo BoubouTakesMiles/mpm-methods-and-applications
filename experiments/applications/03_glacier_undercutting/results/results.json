@@ -1,0 +1,112 @@
+{
+  "fine-water-control": {
+    "status": "completed",
+    "exit_code": 0,
+    "wall_seconds": 298.49932409999747,
+    "saved_time_s": 1.2,
+    "completed_time_s": 1.2,
+    "finite": true,
+    "mass_unchanged": true,
+    "initial_ice_particles": 432,
+    "final_solid_ice_particles": 432,
+    "final_melted_ice_particles": 0,
+    "first_tensile_bond_loss_s": 0.03,
+    "first_melt_bond_loss_s": null,
+    "first_two_substantial_solid_components": null,
+    "max_second_component_particles": 0,
+    "final_component_sizes": [
+      432
+    ],
+    "last_bond_record": {
+      "time": 1.1995,
+      "links": 1092,
+      "broken": 236,
+      "new_broken": 0,
+      "melt_broken": 0,
+      "tension_broken": 236,
+      "liquid_particles": 1440,
+      "solid_fragments": 1,
+      "sizes": [
+        1440,
+        432
+      ]
+    },
+    "maximum_undercut_m": 0.0,
+    "final_undercut_m": 0.0,
+    "max_nonlinear_residual_ratio": 0.9943371545726846,
+    "max_contact_residual": 1.999910887937051e-09,
+    "max_heat_energy_residual_ratio": 0.0,
+    "thermal_energy_change_J": 0.0,
+    "stdout_tail": [
+      "MPM | heating | step 2300/2400 | time 1.150/1.200 s | 95.8%",
+      "MPM | heating | step 2400/2400 | time 1.200/1.200 s | 100.0%"
+    ]
+  },
+  "fine-water-warm": {
+    "status": "completed",
+    "exit_code": 0,
+    "wall_seconds": 2755.4043262999985,
+    "saved_time_s": 1.2,
+    "completed_time_s": 1.2,
+    "finite": true,
+    "mass_unchanged": true,
+    "initial_ice_particles": 432,
+    "final_solid_ice_particles": 166,
+    "final_melted_ice_particles": 266,
+    "first_tensile_bond_loss_s": 0.0305,
+    "first_melt_bond_loss_s": 0.029,
+    "first_two_substantial_solid_components": {
+      "time": 0.4465,
+      "links": 1092,
+      "broken": 616,
+      "new_broken": 4,
+      "melt_broken": 362,
+      "tension_broken": 254,
+      "liquid_particles": 1594,
+      "solid_fragments": 2,
+      "sizes": [
+        1594,
+        144,
+        134
+      ]
+    },
+    "max_second_component_particles": 134,
+    "final_component_sizes": [
+      76,
+      32,
+      32,
+      24,
+      1,
+      1
+    ],
+    "last_bond_record": {
+      "time": 1.1995,
+      "links": 1092,
+      "broken": 831,
+      "new_broken": 0,
+      "melt_broken": 513,
+      "tension_broken": 318,
+      "liquid_particles": 1706,
+      "solid_fragments": 6,
+      "sizes": [
+        1706,
+        32,
+        32,
+        24,
+        1,
+        1,
+        76
+      ]
+    },
+    "maximum_undercut_m": 0.125,
+    "final_undercut_m": 0.125,
+    "max_nonlinear_residual_ratio": 0.9827335837776021,
+    "max_contact_residual": 1.999988542399772e-09,
+    "max_heat_energy_residual_ratio": 0.008799229798114514,
+    "thermal_energy_change_J": 7.275957614183426e-12,
+    "stdout_tail": [
+      "MPM | heating | step 2300/2400 | time 1.150/1.200 s | 95.8%",
+      "MPM | heating | step 2400/2400 | time 1.200/1.200 s | 100.0%"
+    ]
+  }
+}

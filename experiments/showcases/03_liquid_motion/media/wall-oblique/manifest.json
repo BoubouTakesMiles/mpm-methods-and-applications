@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "case": "wall-oblique",
+  "frames": 61,
+  "source_frames": 61,
+  "time_start": 0.0,
+  "time_end": 0.12,
+  "colour": "phase",
+  "range": [
+    0,
+    1
+  ],
+  "camera_centre": [
+    0.55152720522994,
+    0.3382827165495686,
+    0.5000000000000001
+  ],
+  "camera_span": 0.24592593370077948,
+  "surface": "Shared reconstructed corners from x and F for intact structured solids/heat slabs; Gaussian occupancy isosurface for fluids; spheres for two-particle illustration. Display only, not a measured interface.",
+  "smoothing": "Fluid voxel h/2; Gaussian sigma0.85 voxels; occupancy isovalue0.35. Same settings for all viscosity cases."
+}

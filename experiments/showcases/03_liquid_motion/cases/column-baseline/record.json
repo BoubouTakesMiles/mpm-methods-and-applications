@@ -1,0 +1,20 @@
+{
+  "id": "column-baseline",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\column-baseline.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\column-baseline"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\column-baseline.bin": "c9c9c14c7a877304deba85a662411f6b8528ebbc86e92a70498402495f677629",
+    "runs\\column-baseline.connection.jsonl": "df38a75c91beb9848a7aa4e9ab39b334e0fb3bbccb0002f2112a2066a40acb66",
+    "runs\\column-baseline.frames.csv": "e76fdb4205edcf279c7567066dfe95cc98b8179ea595cc25316c07d63280fb8e",
+    "runs\\column-baseline.log": "03034285f182f0abc9c64b2fb66a6086fb3e689af9ce313dcf3a03f1c06f5aa5",
+    "runs\\column-baseline.projection.jsonl": "34cf31a17efa82561d3d0145ba91a545d2e32b4e45144c37b610a1b63c9eecf0",
+    "runs\\column-baseline.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+    "runs\\column-baseline.spray.jsonl": "dc6eb6c17a5aeaa3eb87243377bf09c0186f9f16b8cf30827ecbe30969cb356e",
+    "runs\\column-baseline.status.txt": "c8e4e1c1f6d2ab09d6d427bef1e66864f5d9c6b2a63afca2fd7aa933cd3eff07",
+    "runs\\column-baseline.steps.csv": "52b966ea50e35008a3face263f3d25b2fec616defcf801f72ba899302185a344"
+  }
+}

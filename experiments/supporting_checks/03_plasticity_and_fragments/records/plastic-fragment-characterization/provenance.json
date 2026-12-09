@@ -1,0 +1,304 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\provenance.json",
+  "source_sha256": "a21b48b01c8b5818eab66848cfbdc5eaa2020b8edaa24521197f21b71fcc14db",
+  "selection": [
+    "plastic-1.19",
+    "plastic-1.21",
+    "plastic-0.81",
+    "plastic-0.79",
+    "plastic-1.35-halfdt",
+    "plastic-0.65-halfdt",
+    "split-disabled",
+    "split-rotated",
+    "split-threshold03",
+    "split-halfdt",
+    "separated-translation"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "source_hashes": {
+      "averaged_bulk.cuh": "08add8edba4dd75a1023fc0733d851c736dcaba12901e207eac42192c8fa3f67",
+      "brittle_check.cu": "efea8f31ad9057bfa134aebd8d33b765c7ac31f235fce72d85eb8950a29772c4",
+      "checkpoint.cuh": "f2108d10b60218366622463d050ce2ab05a6c2239f07addf953b67cf6c126fad",
+      "connect.cuh": "8eda646003ab587af62f7e6cbb3d871c61089c6ab8f2449c2e660e229abd600f",
+      "contact_fallback.hpp": "e803ed6d4fc64fe840735a2d2d69747fc2d0f5fb804df51801a4081a4db9ff70",
+      "contact_precise.cuh": "94a6177420ae7c816065d5e69ce6689350948e2ce099d84df228c0c8ba6f7ec7",
+      "contact_primal.hpp": "6708f933d05b8406d8ed77a5dafd26f9cd4a154f46f72bcbf6c54a43a5045744",
+      "coupled_variational.cuh": "2c858f2a967522df33f62b45efb40cc53b990a5cc9aeda873a8a3d73976ac16a",
+      "course_check.cu": "5c975a42c8ece92cd057607fb63c4f51a02d978fdfeca271974bd6e39cd9663c",
+      "hybrid_check.cu": "c8a1d8b816e140d6ca86c4ff1fc09bfba6520de2da4dec566caa7d36817b89bc",
+      "integrated_kernels.cuh": "c4307463e454ae83b73d05e0e05da509ee80090c48c4d693f871f5ffab59cf76",
+      "integrated_mixed.cuh": "dd2a36608d8a11640ba9544ae02558d2c6a01a5e2852329068873ebdd3e2d1fd",
+      "mpm.cu": "c43168e9a834d90695d2df6ef4e1b7a916d64af3f9a251c769e74203443a556e",
+      "mpm_core.cuh": "bb95fde7d22a8e5e4d06e9873a3165e73c3cf5d70731b2ca66f4f8486e2cca7f",
+      "objects.cuh": "5f08df85b63fb2334ef20b572f1e498ce21600f2aa6bcf2a00eca7b8bf50c3a5",
+      "particle_bulk.cuh": "7b1f8212ae53fc30b690dfeb41d421ba25bb364c9845c95c7e703506aa4f72bc",
+      "phase_contact.cuh": "9ac45516e1eef140f066e6b664b9d60f1fbfa531c817575372cf8ce344354875",
+      "pressure_boundary.cuh": "b21e12bfb27930fe5248b0839a3b1c740d49cbc5392aad91d04f88da8a59af7f",
+      "progress.hpp": "1da3a75c1a9c9247a664e1a031734ddf1fdc70f7df49ea35e60eb93e3a909c43",
+      "reference_svd.cuh": "eb342530ffe0ef3e6c56b2266c908a2f5531f40c3b00fcdd614c72169745c897",
+      "region_transfer.cuh": "513c7b7fb7dac85b6dd2b3758fdb9694bde5280ddd7a05d316297a98d60c90ec",
+      "simultaneous_contact.cuh": "93e927fc243d213f357a92f851b53566a9a88b62e0e67788429cb32e2e2fc57d",
+      "solid_wall.cuh": "3c13eda64c655ca9428b8b57194eab6aa50526db3f14990126a22e708ccd7556",
+      "spray.cuh": "e94b3d3e6022c2960fdfc062cb7ec79e77dcb480ffad7c8582ee16e7ced66cd2"
+    },
+    "harness_sha256": "c34e940a0dbc53332052eb565620089c705ecf32798dd57642d871af2f0c4684",
+    "driver_sha256": "dcb4b3df61b1f1c6ba46bafc254a3216c808cab41999388fa22b17795060d33e",
+    "executable_sha256": "861778671309a905552fb29d0ebd65f27bcd27ef8f0652f2cf36da7c7c9099e0",
+    "protocol_sha256": "f62854d8bbf12dc81ecfba9d1b4f10dde00769c4d5279790059b500dddf79509",
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2024 NVIDIA Corporation\nBuilt on Wed_Oct_30_01:18:48_Pacific_Daylight_Time_2024\nCuda compilation tools, release 12.6, V12.6.85\nBuild cuda_12.6.r12.6/compiler.35059454_0\n",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 566.26\n",
+    "cases": [
+      {
+        "id": "plastic-1.19",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\plastic-1.19.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\plastic-1.19"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\plastic-1.19.bin": "53f6b2e46e5bfa16c7e8538c73b618456d7f0036333854033331f83ada41526d",
+          "runs\\plastic-1.19.frames.csv": "cf1eb6f04e606cf5b7d51ea35ceb90882944ad945769fc55a4b0f217d79f376c",
+          "runs\\plastic-1.19.labels.bin": "8a77aa12367c7154eaad2fdb9f2c6c915ee8449f7e9ec4febaeaa5f30c1afd30",
+          "runs\\plastic-1.19.log": "08372807f4f0d1e41728c0177b51bdd3f2ad653cd70cb678206d84ac47c93aa6",
+          "runs\\plastic-1.19.mixed.jsonl": "ef541012a0b75691449984189777036aeab7580ff41a4d593dbb1d34845ed66e",
+          "runs\\plastic-1.19.projection.jsonl": "34b3aadf022bb4f39af81e44b9663c12763805237c7e37320080c8d95368b247",
+          "runs\\plastic-1.19.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\plastic-1.19.spray.jsonl": "45a087cb000f824817b7361e94ee38f25228cd1e1cd4dd4ee0294e89a07d713f",
+          "runs\\plastic-1.19.status.txt": "eaa70a625f277beef462b531892a56665880ebe0a6d9d99be5e093e8158c2906",
+          "runs\\plastic-1.19.steps.csv": "24fc977d691ad7e4a2cdb85e6232a64cd66ebe694772aca76d7c58605e3b0f58"
+        }
+      },
+      {
+        "id": "plastic-1.21",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\plastic-1.21.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\plastic-1.21"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\plastic-1.21.bin": "448f09df2c20898695f3e3324219b3351a57812810edf39162a775c32ed4b225",
+          "runs\\plastic-1.21.frames.csv": "8035f274c1c31502020533da7c83252c1138db0bd97d583ddb5b978428c7c914",
+          "runs\\plastic-1.21.labels.bin": "8a77aa12367c7154eaad2fdb9f2c6c915ee8449f7e9ec4febaeaa5f30c1afd30",
+          "runs\\plastic-1.21.log": "08372807f4f0d1e41728c0177b51bdd3f2ad653cd70cb678206d84ac47c93aa6",
+          "runs\\plastic-1.21.mixed.jsonl": "d4a1bc7bed12ca4d3004c6ad8903fada442535f4c9985c7fbf9484189a61f3ba",
+          "runs\\plastic-1.21.projection.jsonl": "34b3aadf022bb4f39af81e44b9663c12763805237c7e37320080c8d95368b247",
+          "runs\\plastic-1.21.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\plastic-1.21.spray.jsonl": "45a087cb000f824817b7361e94ee38f25228cd1e1cd4dd4ee0294e89a07d713f",
+          "runs\\plastic-1.21.status.txt": "eaa70a625f277beef462b531892a56665880ebe0a6d9d99be5e093e8158c2906",
+          "runs\\plastic-1.21.steps.csv": "9d88abc33c49319c860d09113bb76bff3f50a458714f224e7454fc3dc07321fc"
+        }
+      },
+      {
+        "id": "plastic-0.81",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\plastic-0.81.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\plastic-0.81"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\plastic-0.81.bin": "e2aa1ce7a436b4ca3884169e68558488502a5e0745a471557a2ea849fa52589e",
+          "runs\\plastic-0.81.frames.csv": "86b36aec314274b2c83a1a85f2355ee6c5a617162f6d34046cbcb626e54f6fc4",
+          "runs\\plastic-0.81.labels.bin": "8a77aa12367c7154eaad2fdb9f2c6c915ee8449f7e9ec4febaeaa5f30c1afd30",
+          "runs\\plastic-0.81.log": "08372807f4f0d1e41728c0177b51bdd3f2ad653cd70cb678206d84ac47c93aa6",
+          "runs\\plastic-0.81.mixed.jsonl": "b07257bae68598af5bf2647f928dabfb838549ffec89aa29cf26c53113266ea6",
+          "runs\\plastic-0.81.projection.jsonl": "34b3aadf022bb4f39af81e44b9663c12763805237c7e37320080c8d95368b247",
+          "runs\\plastic-0.81.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\plastic-0.81.spray.jsonl": "45a087cb000f824817b7361e94ee38f25228cd1e1cd4dd4ee0294e89a07d713f",
+          "runs\\plastic-0.81.status.txt": "eaa70a625f277beef462b531892a56665880ebe0a6d9d99be5e093e8158c2906",
+          "runs\\plastic-0.81.steps.csv": "a93856a5e63c3f87a07a4da42e7fd8690ebb914106a799a6195b02eb4d6e9d0f"
+        }
+      },
+      {
+        "id": "plastic-0.79",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\plastic-0.79.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\plastic-0.79"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\plastic-0.79.bin": "f8d03e2105bf3864a9e7329715f3dbac7e1d0a948b636004c243f8a7cbafbaa1",
+          "runs\\plastic-0.79.frames.csv": "72717eb233e12aec91902e0b430cfb11f9fb4ce5021dca9d20d13e19fc6cd650",
+          "runs\\plastic-0.79.labels.bin": "8a77aa12367c7154eaad2fdb9f2c6c915ee8449f7e9ec4febaeaa5f30c1afd30",
+          "runs\\plastic-0.79.log": "08372807f4f0d1e41728c0177b51bdd3f2ad653cd70cb678206d84ac47c93aa6",
+          "runs\\plastic-0.79.mixed.jsonl": "2f7c989565a528887823d407430c96a6946a334b25453299ce8848b0960d8ad5",
+          "runs\\plastic-0.79.projection.jsonl": "34b3aadf022bb4f39af81e44b9663c12763805237c7e37320080c8d95368b247",
+          "runs\\plastic-0.79.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\plastic-0.79.spray.jsonl": "45a087cb000f824817b7361e94ee38f25228cd1e1cd4dd4ee0294e89a07d713f",
+          "runs\\plastic-0.79.status.txt": "eaa70a625f277beef462b531892a56665880ebe0a6d9d99be5e093e8158c2906",
+          "runs\\plastic-0.79.steps.csv": "0028d579f7e07615b15cdfb3cab453523046792048e46af0c32249df70f3769c"
+        }
+      },
+      {
+        "id": "plastic-1.35-halfdt",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\plastic-1.35-halfdt.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\plastic-1.35-halfdt"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\plastic-1.35-halfdt.bin": "d12152e8bb8e8c03be3244aa236b10d28e4286dfc95c7129a62d932263757bae",
+          "runs\\plastic-1.35-halfdt.frames.csv": "f12e544cbcb518052d0010a405df954160ea6ea3bd570cceff58b32397640250",
+          "runs\\plastic-1.35-halfdt.labels.bin": "8a77aa12367c7154eaad2fdb9f2c6c915ee8449f7e9ec4febaeaa5f30c1afd30",
+          "runs\\plastic-1.35-halfdt.log": "b204492376b13aa2b0a7aae4cece4cafc9717636c07da00b75e64e68b65a04c4",
+          "runs\\plastic-1.35-halfdt.mixed.jsonl": "851da65c15759ec2df91ec5759bbb368fd940b09cc9928bda7e52abd6280ddd4",
+          "runs\\plastic-1.35-halfdt.projection.jsonl": "47f8760e235f26850d9dd76a6c2fdc123637dd8c567277f10adc4dccc8abd075",
+          "runs\\plastic-1.35-halfdt.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\plastic-1.35-halfdt.spray.jsonl": "21afeb8ea0a46bae8bdae7b9feb56e107136a78ce068ba4dbf2cd02900fc2850",
+          "runs\\plastic-1.35-halfdt.status.txt": "9dd6b3185505f0d4ff3705be734326f5be6fcce4601b174633b2a16e111dade6",
+          "runs\\plastic-1.35-halfdt.steps.csv": "3404efdaf292094dabf931616ac209a091b0b2dc738dd023e57827695b193bbf"
+        }
+      },
+      {
+        "id": "plastic-0.65-halfdt",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\plastic-0.65-halfdt.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\plastic-0.65-halfdt"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\plastic-0.65-halfdt.bin": "f0e394c49f5378d63a1fc1b7903e9493c02bf221af7774b659e46fb083f6c9b3",
+          "runs\\plastic-0.65-halfdt.frames.csv": "1a9bf0ee98f1b11604cd39ab8c90f02942cf8180af7a058b44e8a59d8be80b0c",
+          "runs\\plastic-0.65-halfdt.labels.bin": "8a77aa12367c7154eaad2fdb9f2c6c915ee8449f7e9ec4febaeaa5f30c1afd30",
+          "runs\\plastic-0.65-halfdt.log": "b204492376b13aa2b0a7aae4cece4cafc9717636c07da00b75e64e68b65a04c4",
+          "runs\\plastic-0.65-halfdt.mixed.jsonl": "8e7f49f0abfacd3b005bc3cc8b5f5147f3d5689e85105427c4d6dc908fe0507e",
+          "runs\\plastic-0.65-halfdt.projection.jsonl": "47f8760e235f26850d9dd76a6c2fdc123637dd8c567277f10adc4dccc8abd075",
+          "runs\\plastic-0.65-halfdt.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\plastic-0.65-halfdt.spray.jsonl": "21afeb8ea0a46bae8bdae7b9feb56e107136a78ce068ba4dbf2cd02900fc2850",
+          "runs\\plastic-0.65-halfdt.status.txt": "9dd6b3185505f0d4ff3705be734326f5be6fcce4601b174633b2a16e111dade6",
+          "runs\\plastic-0.65-halfdt.steps.csv": "291e997be02bde9f38fb8d55a86b9a9137aeb15c8f1abf4a936e87c3c0d800c5"
+        }
+      },
+      {
+        "id": "split-disabled",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\split-disabled.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\split-disabled"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\split-disabled.bin": "dba1a05bd8fb8fe387d5b830e1b5f14f636d0943ed00cdcc0c3bd11ff8e56319",
+          "runs\\split-disabled.frames.csv": "a33d494b5e6cdb28dd273e421c2fde4de5e44687860cd3f266d1c87692bb497e",
+          "runs\\split-disabled.labels.bin": "f4c7baf51386c26eef006afc1751f795d42e82e6a600792c4352126a3197f26c",
+          "runs\\split-disabled.log": "023ab4fe2a19253682b2c21c56d18b4f8ad54efa752b7dfd316c77bf0bbe8147",
+          "runs\\split-disabled.mixed.jsonl": "18acc0bbf732c746af25d81880082656ceb174ccb122455aa4f2c922e22f3593",
+          "runs\\split-disabled.projection.jsonl": "9d2824bea258c1a3714f3da12e5d19fa3763ffac90d70ee7813b81c3df79dc0c",
+          "runs\\split-disabled.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\split-disabled.spray.jsonl": "25d186b5c2ec1a0ec0d595e0931e9fd8ff58a3dfa6a0c03ffd86a892e3d57d1a",
+          "runs\\split-disabled.status.txt": "6a5ee6c05e42d1c45b38e3c0c6d65d504eaff7a900779915ea834762b822499f",
+          "runs\\split-disabled.steps.csv": "21929eb66c2f8030909d99766b0702ed1c29524fd446fc566a541c4f39a52a6a"
+        }
+      },
+      {
+        "id": "split-rotated",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\split-rotated.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\split-rotated"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\split-rotated.bin": "e8df281664f5fca0226ecf4ef59e9c28edc3e10dca9c77a48146737ea7d1a759",
+          "runs\\split-rotated.brittle.jsonl": "bc1688d6f1021adfad1b9a63c302108b4e322564a9bdbcfde1b3522c351e28b0",
+          "runs\\split-rotated.fragment-0.projection.jsonl": "5543bcf2af4c44379154982b099c2feec3582c250ff36894cc6264501f23187b",
+          "runs\\split-rotated.fragment-128.projection.jsonl": "67d6dec50f7fe9a5cc9a1f35bd2213cf394b482a1cd72d54bd94ca19d72a082a",
+          "runs\\split-rotated.fragment-192.projection.jsonl": "42d65da6ef114a82cd37e0642e53eaaa7e13226f812597a034c6cf32c1ec0f53",
+          "runs\\split-rotated.fragment-256.projection.jsonl": "5543bcf2af4c44379154982b099c2feec3582c250ff36894cc6264501f23187b",
+          "runs\\split-rotated.fragment-320.projection.jsonl": "42d65da6ef114a82cd37e0642e53eaaa7e13226f812597a034c6cf32c1ec0f53",
+          "runs\\split-rotated.fragment-384.projection.jsonl": "67d6dec50f7fe9a5cc9a1f35bd2213cf394b482a1cd72d54bd94ca19d72a082a",
+          "runs\\split-rotated.fragment_memory.jsonl": "cc7c163767bdf6b83b1fe4801c40fb7ad2c75cc5e7a58237582fe6076aa47336",
+          "runs\\split-rotated.frames.csv": "a33d494b5e6cdb28dd273e421c2fde4de5e44687860cd3f266d1c87692bb497e",
+          "runs\\split-rotated.labels.bin": "263a874219cc97ca61a3d770180d2852d3340cb6407d218cf2907f58d5556e37",
+          "runs\\split-rotated.log": "023ab4fe2a19253682b2c21c56d18b4f8ad54efa752b7dfd316c77bf0bbe8147",
+          "runs\\split-rotated.mixed.jsonl": "d1899421440e5b05352a178b924dc510b8db89100a9245eeff8547b2c268b96d",
+          "runs\\split-rotated.projection.jsonl": "17a554dc7d1103717c02a7631cc650641106b1d63d0945f707fa93b6ea3dc59c",
+          "runs\\split-rotated.spray.jsonl": "25d186b5c2ec1a0ec0d595e0931e9fd8ff58a3dfa6a0c03ffd86a892e3d57d1a",
+          "runs\\split-rotated.status.txt": "6a5ee6c05e42d1c45b38e3c0c6d65d504eaff7a900779915ea834762b822499f",
+          "runs\\split-rotated.steps.csv": "0aeca3872fb13a4dff513010a94be2ea63a366b8676f0d19793bcff12b293030"
+        }
+      },
+      {
+        "id": "split-threshold03",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\split-threshold03.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\split-threshold03"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\split-threshold03.bin": "4fb4efa15a1e96cfa69c399e988aee68f360cdec9dc714362272745c42a13bf9",
+          "runs\\split-threshold03.brittle.jsonl": "c0e73ddb1ef4aee41b8867c61243b459d2a58bdc83b60de699e5793fede2a714",
+          "runs\\split-threshold03.fragment_memory.jsonl": "40a5f673b96a8e5d5280cc8f6d78459928fae5c36befc2a12e40fdf19ff2b43c",
+          "runs\\split-threshold03.frames.csv": "a33d494b5e6cdb28dd273e421c2fde4de5e44687860cd3f266d1c87692bb497e",
+          "runs\\split-threshold03.labels.bin": "f4c7baf51386c26eef006afc1751f795d42e82e6a600792c4352126a3197f26c",
+          "runs\\split-threshold03.log": "023ab4fe2a19253682b2c21c56d18b4f8ad54efa752b7dfd316c77bf0bbe8147",
+          "runs\\split-threshold03.mixed.jsonl": "07daa9991e00d334a1227a292a8fe889c2bbad1b8b90dcb0271870976f0bf6a7",
+          "runs\\split-threshold03.projection.jsonl": "9d2824bea258c1a3714f3da12e5d19fa3763ffac90d70ee7813b81c3df79dc0c",
+          "runs\\split-threshold03.spray.jsonl": "25d186b5c2ec1a0ec0d595e0931e9fd8ff58a3dfa6a0c03ffd86a892e3d57d1a",
+          "runs\\split-threshold03.status.txt": "6a5ee6c05e42d1c45b38e3c0c6d65d504eaff7a900779915ea834762b822499f",
+          "runs\\split-threshold03.steps.csv": "7851e38d46860fb2c252c5f17c88cfe84aac3364b3a49af0ff6b854e11baed73"
+        }
+      },
+      {
+        "id": "split-halfdt",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\split-halfdt.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\split-halfdt"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\split-halfdt.bin": "4a5d2682aa2ca5062d36f2778263b9daa10df85810057931abe4346a427abdb6",
+          "runs\\split-halfdt.brittle.jsonl": "c6e11eed4bad6e886859d1ba3fb2c9bc6b519ce473870ab45414e000651e812e",
+          "runs\\split-halfdt.fragment-0.projection.jsonl": "031cd3457d03946036cc1f948f52e54fc1e562bcf1a8cd7140ef95313b308eeb",
+          "runs\\split-halfdt.fragment-128.projection.jsonl": "3bf78c9e30029930ff57c7098ba91af831ad9537f8253331759929e6de11cad8",
+          "runs\\split-halfdt.fragment-192.projection.jsonl": "031cd3457d03946036cc1f948f52e54fc1e562bcf1a8cd7140ef95313b308eeb",
+          "runs\\split-halfdt.fragment-256.projection.jsonl": "031cd3457d03946036cc1f948f52e54fc1e562bcf1a8cd7140ef95313b308eeb",
+          "runs\\split-halfdt.fragment-320.projection.jsonl": "031cd3457d03946036cc1f948f52e54fc1e562bcf1a8cd7140ef95313b308eeb",
+          "runs\\split-halfdt.fragment-384.projection.jsonl": "3bf78c9e30029930ff57c7098ba91af831ad9537f8253331759929e6de11cad8",
+          "runs\\split-halfdt.fragment_memory.jsonl": "20cb45f856cdab1210788d1e3fb89dce50aa4101f4ec0c9c05f407a2f1bd9049",
+          "runs\\split-halfdt.frames.csv": "3f03c77d0cd4bce7d7c2051b26a7224a29717f464d6d6e03abed4878d5609cb3",
+          "runs\\split-halfdt.labels.bin": "a9241f9b3fae2be2be52267fc05cda441b90fb1df667a7c519d31a1ab0196ca4",
+          "runs\\split-halfdt.log": "5f68e2b44c1aa00ce9cdc0cb7b1c08bf66c27795747cc0fcbe3cbb4d76fbbd55",
+          "runs\\split-halfdt.mixed.jsonl": "d6ada49f6a89f9d918c3c625c4f0649bed07d769082c0a8d763b367fea80362e",
+          "runs\\split-halfdt.projection.jsonl": "e112436e7230184fd09fa57a4c61555ef2ff47697bd56161417d638fec45c55f",
+          "runs\\split-halfdt.spray.jsonl": "eb8e22237c24206f583735dc3c4b839f6c979c93ba70c986c781e92befa2ac3c",
+          "runs\\split-halfdt.status.txt": "5be2ba63d8bdc15eb2e0f3a574484f28063c73244fbf88c5b19fa16f35178dc4",
+          "runs\\split-halfdt.steps.csv": "6b99a4eff18692ffb9feda6017bfd4e346f3e7791070db7ccc82be92b546e543"
+        }
+      },
+      {
+        "id": "separated-translation",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\separated-translation.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\separated-translation"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\separated-translation.bin": "c27bfab57d1187b5b61f943de68e25b2d0d7f035635303461909e75ba9c00887",
+          "runs\\separated-translation.frames.csv": "a33d494b5e6cdb28dd273e421c2fde4de5e44687860cd3f266d1c87692bb497e",
+          "runs\\separated-translation.labels.bin": "8e4558b726d56f72771ebef3f9469d8ff188ae2d41a5624df77e43008b0826ea",
+          "runs\\separated-translation.log": "023ab4fe2a19253682b2c21c56d18b4f8ad54efa752b7dfd316c77bf0bbe8147",
+          "runs\\separated-translation.mixed.jsonl": "f35b435f210a7431f0b7516f83f3b00d6600a8cb919dcff4e84cc9e76b0312be",
+          "runs\\separated-translation.region-0.projection.jsonl": "9d2824bea258c1a3714f3da12e5d19fa3763ffac90d70ee7813b81c3df79dc0c",
+          "runs\\separated-translation.region-256.projection.jsonl": "9d2824bea258c1a3714f3da12e5d19fa3763ffac90d70ee7813b81c3df79dc0c",
+          "runs\\separated-translation.regions.jsonl": "6acc4ebed7a8dc87cd3b852228cb481dcf9495ab9cf5199d92af27af8491e2c2",
+          "runs\\separated-translation.spray.jsonl": "25d186b5c2ec1a0ec0d595e0931e9fd8ff58a3dfa6a0c03ffd86a892e3d57d1a",
+          "runs\\separated-translation.status.txt": "6a5ee6c05e42d1c45b38e3c0c6d65d504eaff7a900779915ea834762b822499f",
+          "runs\\separated-translation.steps.csv": "15753c90fc6677b9edf8177c79eab0679228c295a4f48ee096597dd6af973e5c"
+        }
+      }
+    ],
+    "live_source_unchanged": true
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\provenance.json",
+  "source_sha256": "42ff6ec6eceae346b65a190fa31aaf90bc67ae5de4920e615622b0d8fcfaa0ae",
+  "selection": [
+    "translation-dt0.01",
+    "translation-dt0.005",
+    "translation-dt0.0025",
+    "rotation-dt0.01",
+    "rotation-dt0.005",
+    "rotation-dt0.0025",
+    "stretch-dt0.01",
+    "stretch-dt0.005",
+    "stretch-dt0.0025",
+    "shear-dt0.01",
+    "shear-dt0.005",
+    "shear-dt0.0025",
+    "stress"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "source_hashes": {
+      "averaged_bulk.cuh": "08add8edba4dd75a1023fc0733d851c736dcaba12901e207eac42192c8fa3f67",
+      "brittle_check.cu": "efea8f31ad9057bfa134aebd8d33b765c7ac31f235fce72d85eb8950a29772c4",
+      "checkpoint.cuh": "f2108d10b60218366622463d050ce2ab05a6c2239f07addf953b67cf6c126fad",
+      "connect.cuh": "8eda646003ab587af62f7e6cbb3d871c61089c6ab8f2449c2e660e229abd600f",
+      "contact_fallback.hpp": "e803ed6d4fc64fe840735a2d2d69747fc2d0f5fb804df51801a4081a4db9ff70",
+      "contact_precise.cuh": "94a6177420ae7c816065d5e69ce6689350948e2ce099d84df228c0c8ba6f7ec7",
+      "contact_primal.hpp": "6708f933d05b8406d8ed77a5dafd26f9cd4a154f46f72bcbf6c54a43a5045744",
+      "coupled_variational.cuh": "2c858f2a967522df33f62b45efb40cc53b990a5cc9aeda873a8a3d73976ac16a",
+      "course_check.cu": "5c975a42c8ece92cd057607fb63c4f51a02d978fdfeca271974bd6e39cd9663c",
+      "hybrid_check.cu": "c8a1d8b816e140d6ca86c4ff1fc09bfba6520de2da4dec566caa7d36817b89bc",
+      "integrated_kernels.cuh": "c4307463e454ae83b73d05e0e05da509ee80090c48c4d693f871f5ffab59cf76",
+      "integrated_mixed.cuh": "dd2a36608d8a11640ba9544ae02558d2c6a01a5e2852329068873ebdd3e2d1fd",
+      "mpm.cu": "c43168e9a834d90695d2df6ef4e1b7a916d64af3f9a251c769e74203443a556e",
+      "mpm_core.cuh": "bb95fde7d22a8e5e4d06e9873a3165e73c3cf5d70731b2ca66f4f8486e2cca7f",
+      "objects.cuh": "5f08df85b63fb2334ef20b572f1e498ce21600f2aa6bcf2a00eca7b8bf50c3a5",
+      "particle_bulk.cuh": "7b1f8212ae53fc30b690dfeb41d421ba25bb364c9845c95c7e703506aa4f72bc",
+      "phase_contact.cuh": "9ac45516e1eef140f066e6b664b9d60f1fbfa531c817575372cf8ce344354875",
+      "pressure_boundary.cuh": "b21e12bfb27930fe5248b0839a3b1c740d49cbc5392aad91d04f88da8a59af7f",
+      "progress.hpp": "1da3a75c1a9c9247a664e1a031734ddf1fdc70f7df49ea35e60eb93e3a909c43",
+      "reference_svd.cuh": "eb342530ffe0ef3e6c56b2266c908a2f5531f40c3b00fcdd614c72169745c897",
+      "region_transfer.cuh": "513c7b7fb7dac85b6dd2b3758fdb9694bde5280ddd7a05d316297a98d60c90ec",
+      "simultaneous_contact.cuh": "93e927fc243d213f357a92f851b53566a9a88b62e0e67788429cb32e2e2fc57d",
+      "solid_wall.cuh": "3c13eda64c655ca9428b8b57194eab6aa50526db3f14990126a22e708ccd7556",
+      "spray.cuh": "e94b3d3e6022c2960fdfc062cb7ec79e77dcb480ffad7c8582ee16e7ced66cd2"
+    },
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2024 NVIDIA Corporation\nBuilt on Wed_Oct_30_01:18:48_Pacific_Daylight_Time_2024\nCuda compilation tools, release 12.6, V12.6.85\nBuild cuda_12.6.r12.6/compiler.35059454_0\n",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 566.26\n",
+    "harness_sha256": "f5120e635643c71ef33906f6f308ce98dc6316dfdc139fc0ca59567a8164def4",
+    "driver_sha256": "2a640ea8ad9d5ee54478d34b8262bcfdf992d5ef1624e194e18ce32049a33e00",
+    "executable_sha256": "ae2d5068eb1e51ebacccf76e265df0f972e58bec18e66f0d44579a79ec6128f9",
+    "commands": [
+      [
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\check.exe",
+        "motion",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\inputs\\translation-dt0.01.txt",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\runs\\translation-dt0.01"
+      ],
+      [
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\check.exe",
+        "motion",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\inputs\\translation-dt0.005.txt",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\runs\\translation-dt0.005"
+      ],
+      [
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\check.exe",
+        "motion",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\inputs\\translation-dt0.0025.txt",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\runs\\translation-dt0.0025"
+      ],
+      [
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\check.exe",
+        "motion",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\inputs\\rotation-dt0.01.txt",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\runs\\rotation-dt0.01"
+      ],
+      [
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\check.exe",
+        "motion",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\inputs\\rotation-dt0.005.txt",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\runs\\rotation-dt0.005"
+      ],
+      [
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\check.exe",
+        "motion",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\inputs\\rotation-dt0.0025.txt",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\runs\\rotation-dt0.0025"
+      ],
+      [
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\check.exe",
+        "motion",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\inputs\\stretch-dt0.01.txt",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\runs\\stretch-dt0.01"
+      ],
+      [
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\check.exe",
+        "motion",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\inputs\\stretch-dt0.005.txt",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\runs\\stretch-dt0.005"
+      ],
+      [
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\check.exe",
+        "motion",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\inputs\\stretch-dt0.0025.txt",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\runs\\stretch-dt0.0025"
+      ],
+      [
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\check.exe",
+        "motion",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\inputs\\shear-dt0.01.txt",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\runs\\shear-dt0.01"
+      ],
+      [
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\check.exe",
+        "motion",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\inputs\\shear-dt0.005.txt",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\runs\\shear-dt0.005"
+      ],
+      [
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\check.exe",
+        "motion",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\inputs\\shear-dt0.0025.txt",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\runs\\shear-dt0.0025"
+      ],
+      [
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\check.exe",
+        "stress",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\inputs\\stress.txt",
+        "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\runs\\stress"
+      ]
+    ],
+    "live_source_unchanged": true,
+    "raw_hashes": {
+      "inputs\\rotation-dt0.0025.txt": "0e75b2be4034ff5287b1c78c1ce84630ca650182adae1c077a53802d43b423cc",
+      "inputs\\rotation-dt0.005.txt": "d80f0273267e846c0a38e476572b532616dadf096b995852cf20f2cb00bb1619",
+      "inputs\\rotation-dt0.01.txt": "b6807554d5cec57655ba904d8d8341fede20ce39ce669f634ba0d593661fd975",
+      "inputs\\shear-dt0.0025.txt": "761d9154cdb7eb719c939fd1210a8b687d7204a6769a3acf9d8371fd0b65a8cb",
+      "inputs\\shear-dt0.005.txt": "1721a357671abe13760c61aea0cf5cf66e864dce824b65cc89a682ec8c8725b0",
+      "inputs\\shear-dt0.01.txt": "25beab69a5af5d38c0bb2679a3feeb9717fc045c1ef859418cbfaf57d6ffdacc",
+      "inputs\\stress.txt": "0f371ac61fdca1df841e15c9a0dbcf7322c6a286b4b7011f250538507d1c6dab",
+      "inputs\\stretch-dt0.0025.txt": "9b72c4a44e9a48ae1bc32fd3dc2b7cfeebec778c65a8a6db0e7f0d79d3b12cbc",
+      "inputs\\stretch-dt0.005.txt": "aeb8ea6a2f5a966f78a6b0a8493c8a6bf63874399bba9d09472bda47f6a26986",
+      "inputs\\stretch-dt0.01.txt": "a80a1941e738c529478575c7329858eafbca3ae34bd9bebcbf7773171273edb6",
+      "inputs\\translation-dt0.0025.txt": "269ad8344a2df80cf10299c313099a14c01acdfb1c595fca34523c4c23d8e8c3",
+      "inputs\\translation-dt0.005.txt": "aae15ee823b7cef1e8fc6146f00e48affcccd9f3186b012f41ea33fc286fcd1f",
+      "inputs\\translation-dt0.01.txt": "e52c9e78dcc391f0040a21a10f69dd2ed1c567837ae22ae02c6069697fd5ee68",
+      "runs\\rotation-dt0.0025-0.csv": "fc5be2e3f49558538f7a76c19f871bfcc37e53b8b3815cf5f9039a3f3a8e4c88",
+      "runs\\rotation-dt0.0025-40.csv": "794fe6c40bb7275043bb781598c38fe3cc63f034e6111f0427995099b94a9fff",
+      "runs\\rotation-dt0.0025-80.csv": "284853b29fdf91715b94b5f1e3723813120425640721b515a78355d0651ab28d",
+      "runs\\rotation-dt0.0025.log": "07de3c8d2136497b5197787c1fb52a913d0517aab1181d6e47a8f9edb04097ca",
+      "runs\\rotation-dt0.005-0.csv": "fc5be2e3f49558538f7a76c19f871bfcc37e53b8b3815cf5f9039a3f3a8e4c88",
+      "runs\\rotation-dt0.005-20.csv": "c7562cbec6ad8510e140c5348b500477b93e4ae3be5c9a78d6e61f17a2227ec1",
+      "runs\\rotation-dt0.005-40.csv": "dd33119380a2650ee72b75fb8d78ad3727eb310c20706b76e9593b282268d9d9",
+      "runs\\rotation-dt0.005.log": "040133f26815cc8cd0633ab69b505e5274edc13de6d43942a018f3bb79d7346e",
+      "runs\\rotation-dt0.01-0.csv": "fc5be2e3f49558538f7a76c19f871bfcc37e53b8b3815cf5f9039a3f3a8e4c88",
+      "runs\\rotation-dt0.01-10.csv": "b643b2009e48a0c3a6523681bac0df4d2d6810a04b835a7ada8b763fb5ea4105",
+      "runs\\rotation-dt0.01-20.csv": "51b55f15de524c61938430f18d30149bddd4aa06575e2511c276575e396ab67f",
+      "runs\\rotation-dt0.01.log": "d62d062aaf1c15dda1fb6678fe3bb6bb9e0bcdedf9941888f832c6d353c8185b",
+      "runs\\shear-dt0.0025-0.csv": "dc81df12ac82e20b06099b5b46087b629f5ce324e84380f13e33c66a8c91b62d",
+      "runs\\shear-dt0.0025-40.csv": "d7dea2155af7dc4eebec20f165a244a5eecbcf07f8ab5acaa477e3aed798199a",
+      "runs\\shear-dt0.0025-80.csv": "2a159c2f29a4994bba92b6f888b23c0a37826a6d1303b967a8ba4d7445d37de6",
+      "runs\\shear-dt0.0025.log": "49bb8b82f84808192dfda52715405a1b7191471125a094d26dd3087c56091378",
+      "runs\\shear-dt0.005-0.csv": "dc81df12ac82e20b06099b5b46087b629f5ce324e84380f13e33c66a8c91b62d",
+      "runs\\shear-dt0.005-20.csv": "afc21bd28e7d984c181b7b31f47c0653f0cf28398f295fb7be9ce8822a233d1b",
+      "runs\\shear-dt0.005-40.csv": "e4c0ddb988b2d29e889ac0d0050aa08df514d45b74e28f92cb97c7290532b9cf",
+      "runs\\shear-dt0.005.log": "697b72fa36a692d65b9c684fa5f379ecc00974099450e7ec2ee7f210c1b540a8",
+      "runs\\shear-dt0.01-0.csv": "dc81df12ac82e20b06099b5b46087b629f5ce324e84380f13e33c66a8c91b62d",
+      "runs\\shear-dt0.01-10.csv": "6cea79eb92f514a1e6670d8024b8ff59d01d9f10fab688503490b0c833c2950b",
+      "runs\\shear-dt0.01-20.csv": "2590ec4222f0555d8d7956574c2b616587c346c4594e0f33decce966de480790",
+      "runs\\shear-dt0.01.log": "f3ea8c3b13fc183eb9f0a51091fb9a840de865e89b4f72fbc66906c2a135f6af",
+      "runs\\stress-0.csv": "395acd318ec9c40e4c59fc1aaf3f758e36fedf087a73876f2cd0f6f4db0c4d5c",
+      "runs\\stress-tangent.bin": "373a2ed7feee3f2f5aa374e5675f4f1da95a368c685e692aa8b8dac396d860fe",
+      "runs\\stress.log": "b717ce2b4910c2b21737b8fa0d322f8f668e4b77daf6f7c74e16d27cfe180417",
+      "runs\\stretch-dt0.0025-0.csv": "901f0f246261543ff3d5cab2c518a4de154548fae778142cf7050d76134b393f",
+      "runs\\stretch-dt0.0025-40.csv": "552c9d73de80d144b9ad7ffa9cc576418706819dab0cf1761de24100f8d8f32c",
+      "runs\\stretch-dt0.0025-80.csv": "d78a03cd918932ad5b8a2adce9a69144794f172e80e1ad283c02a0a22efe4bc8",
+      "runs\\stretch-dt0.0025.log": "9083cf6f05d4dba9dac710cd34600aa0a2a02f6271b39b041a07936914ebc1ce",
+      "runs\\stretch-dt0.005-0.csv": "901f0f246261543ff3d5cab2c518a4de154548fae778142cf7050d76134b393f",
+      "runs\\stretch-dt0.005-20.csv": "3cb0d7e1c6b65bf0d91f1d18f8e87edecffa12acd054247612867ebfc1d497e8",
+      "runs\\stretch-dt0.005-40.csv": "6fed1acd48b29aedf7bd8aae7428862721c3588aa728a06b0ad3a3132601ab4f",
+      "runs\\stretch-dt0.005.log": "cd68bb6a39eedf96995db99e827a59b3904fd1089acb5c99903ba15fc01e7b0e",
+      "runs\\stretch-dt0.01-0.csv": "901f0f246261543ff3d5cab2c518a4de154548fae778142cf7050d76134b393f",
+      "runs\\stretch-dt0.01-10.csv": "c1576dd1ea021d7b9485e3d0cbabc2aab2564c8920fb796c7bf76dbe56a78383",
+      "runs\\stretch-dt0.01-20.csv": "fa89a5d1a79ceef92e81129fe1af2525865187c93ceafa4bb383a8e66af0d15e",
+      "runs\\stretch-dt0.01.log": "e2509ec65b025efe4101477b32c239ebf3b23fc2b770cd38834f3a5abfe52af9",
+      "runs\\translation-dt0.0025-0.csv": "0a55479b414ae76ba6fd7c639c665814bb49881ed382bf7ccbaaa19f3c164e91",
+      "runs\\translation-dt0.0025-40.csv": "458d07ad862041b4a551009cd17ce7101c77e9e112be06fe02075cb0a98588b6",
+      "runs\\translation-dt0.0025-80.csv": "e5d13e420f39a4bf2747443adf8b354467f2b927a8870faed15e3de457a03752",
+      "runs\\translation-dt0.0025.log": "4a016f4d5cae986d8498e547694161dac8955d306341fa821c95bc77ca26d786",
+      "runs\\translation-dt0.005-0.csv": "0a55479b414ae76ba6fd7c639c665814bb49881ed382bf7ccbaaa19f3c164e91",
+      "runs\\translation-dt0.005-20.csv": "7f24dae3697ffa0165a7aa18ab337b9f883fcfd7520c00f9413a8cfb8f4e80c3",
+      "runs\\translation-dt0.005-40.csv": "9edbb91ace7243a2618b935ca063234877b35bcc89e70832623e8b0ba6616d47",
+      "runs\\translation-dt0.005.log": "0a2b6144c6eb0e8fd4f9cbdecf529f93fa8d19a87d5bbcc7809914133f7fd341",
+      "runs\\translation-dt0.01-0.csv": "0a55479b414ae76ba6fd7c639c665814bb49881ed382bf7ccbaaa19f3c164e91",
+      "runs\\translation-dt0.01-10.csv": "3d0adbf87618d4148f521694f31f1e67633981ab01c179db4a1e71372ea0a8ca",
+      "runs\\translation-dt0.01-20.csv": "98c4754c1ddbd1de1142c83eed28c83f535d1fc3bdd0b1b59c0e4d438b3bb488",
+      "runs\\translation-dt0.01.log": "80cdaa2b7f484bd99779635caeaa5ce27ecfd06e85f3372863761cab33627d32"
+    }
+  }
+}

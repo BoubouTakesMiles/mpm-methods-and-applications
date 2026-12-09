@@ -1,0 +1,21 @@
+{
+  "id": "release-noheat",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\release-noheat.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\release-noheat"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\release-noheat.bin": "0c9f55dfe04d9cf7e226fb9c5d1de6544a4c4378c2d18f148b0fb805390245a4",
+    "runs\\release-noheat.frames.csv": "b68b327792cc486ec322c155caa68ffef295d560658266aa095b156df062fa69",
+    "runs\\release-noheat.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs\\release-noheat.mixed.jsonl": "5ba43d40449f55142c03ed91464f0859037a6c26a0454356435e26ec5643d0f1",
+    "runs\\release-noheat.projection.jsonl": "a6c3746acad12f3a93ec2e73ec19dd6e3c4d998fabe063850628b258b32e0386",
+    "runs\\release-noheat.regions.jsonl": "d5d651d01e5cb63c234bc7b29bf99e291d1522694108f53fb0743c4f9cbdb126",
+    "runs\\release-noheat.spray.jsonl": "3129026b13b9845ffacf8e76dc6285fd09d657bc1d64d113095455d975a89a44",
+    "runs\\release-noheat.status.txt": "ea4768c1f5f5e24c9192ae6c1aa43a7d335e31d0b5bddbc968b90d3eb32c67bf",
+    "runs\\release-noheat.steps.csv": "aec15f8567162bb498ed7c6e0083075ce0c1d4a4f2781a52f6b6be66ab092542",
+    "runs\\release-noheat.thermal.jsonl": "9c191be19ecc911f359e5314cb642f703dc206daf0ec790c831d7ca3087c50c0"
+  }
+}

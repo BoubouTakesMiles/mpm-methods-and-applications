@@ -1,0 +1,116 @@
+{
+  "result_type": "prescribed rigid animation, not MPM simulation",
+  "input_case": "boubou-intro\\playful-20261207\\cases\\rolling-clear-lane-1p25s",
+  "command": [
+    "boubou-intro/playful-20261207/animate_rolling.py",
+    "boubou-intro/playful-20261207/animations/rolling-rigid-1p25s",
+    "--input-case",
+    "boubou-intro/playful-20261207/cases/rolling-clear-lane-1p25s"
+  ],
+  "source_sha256": "93f18d1753ad9e1890a9b3500e0c0bd1403f5fe96516253b78ceb36431b16e15",
+  "status": "completed",
+  "parameters": {
+    "kind": "rolling",
+    "word": "BOUBOU",
+    "particle_count": 9950,
+    "particle_spacing_m": 0.005405405405405406,
+    "duration_s": 1.25,
+    "floor_y_m": 0.1875,
+    "heat_transfer": false,
+    "purely_elastic": true,
+    "density_kg_m3": 1000,
+    "shear_modulus_Pa": 50000,
+    "bulk_modulus_Pa": 250000,
+    "mechanical_grid": 64,
+    "transfer": "99.5% FLIP / 0.5% PIC",
+    "dt_cap_s": 0.0025,
+    "output_interval_s": 0.025,
+    "retaining_planes": {
+      "x": [
+        0.05,
+        0.95
+      ],
+      "z": [
+        0.07,
+        0.94
+      ]
+    },
+    "walls_visible": false,
+    "random_seed": "Not applicable: deterministic rigid transforms",
+    "O_initial_conditions": [
+      {
+        "label": 1,
+        "center_m": [
+          0.31081081081081086,
+          0.24695945945945946,
+          0.38000000000000006
+        ],
+        "rolling_radius_m": 0.05945945945945948,
+        "initial_translation_m_s": [
+          0.14,
+          0.0,
+          0.0
+        ],
+        "initial_angular_velocity_rad_s": [
+          0.0,
+          0.0,
+          -2.354545454545454
+        ]
+      },
+      {
+        "label": 4,
+        "center_m": [
+          0.6864864864864865,
+          0.24695945945945946,
+          0.38000000000000006
+        ],
+        "rolling_radius_m": 0.05945945945945948,
+        "initial_translation_m_s": [
+          0.14,
+          0.0,
+          0.0
+        ],
+        "initial_angular_velocity_rad_s": [
+          0.0,
+          0.0,
+          -2.354545454545454
+        ]
+      }
+    ],
+    "O_backward_offset_m": 0.12,
+    "motion": "Non-O letters remain fixed. Each O rotates clockwise and translates right at 0.14 m/s. Its centre height follows its rotating sampled outline to remain above the floor.",
+    "camera": {
+      "position": [
+        0.68,
+        0.52,
+        1.8
+      ],
+      "focal": [
+        0.5,
+        0.265,
+        0.47
+      ],
+      "parallel_scale": 0.29
+    },
+    "input_columns": [
+      "x",
+      "y",
+      "z",
+      "reference_volume",
+      "mass",
+      "letter_label",
+      "vx",
+      "vy",
+      "vz",
+      "omega_x",
+      "omega_y",
+      "omega_z"
+    ],
+    "duration_reason": "Short rolling shot; initial speed 0.14 m/s and 1.25 s target keep the right O within the existing unit simulation domain.",
+    "lane_clearance_reason": "Depth gap exceeds four mechanical grid cells, keeping initially separate letters outside each other's cubic interpolation support.",
+    "state_prefix": "animation",
+    "result_type": "prescribed rigid animation, not MPM simulation",
+    "approval": "User approved prescribed rigid rolling after elastic setup tests reversed the motion.",
+    "mechanical_parameters_note": "Inherited elastic parameters describe setup history only; no material equation or mechanical solver is evaluated in this animation."
+  }
+}

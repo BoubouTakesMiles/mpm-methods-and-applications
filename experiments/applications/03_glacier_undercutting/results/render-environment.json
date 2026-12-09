@@ -1,0 +1,9 @@
+{
+  "vtk": "9.5.2",
+  "numpy": "1.26.4",
+  "scene_source": "Saved simulation states",
+  "styles": [
+    "Particle centres",
+    "Deformed solid particle domains and reconstructed liquid surface"
+  ]
+}

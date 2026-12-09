@@ -1,0 +1,27 @@
+step=100 time=0.05 deck_y=0.655847 broken=0 regions=1 wall=15.617
+step=200 time=0.1 deck_y=0.654011 broken=0 regions=1 wall=49.83
+step=300 time=0.15 deck_y=0.651032 broken=0 regions=1 wall=90.4574
+step=400 time=0.2 deck_y=0.651383 broken=0 regions=1 wall=135.183
+step=500 time=0.25 deck_y=0.651947 broken=0 regions=1 wall=180.601
+step=600 time=0.3 deck_y=0.649465 broken=0 regions=1 wall=223.078
+step=700 time=0.35 deck_y=0.649222 broken=0 regions=1 wall=268.455
+step=800 time=0.4 deck_y=0.649763 broken=4 regions=1 wall=314.602
+step=900 time=0.45 deck_y=0.648272 broken=58 regions=1 wall=357.525
+step=1000 time=0.5 deck_y=0.646864 broken=84 regions=1 wall=403.688
+step=1100 time=0.55 deck_y=0.64538 broken=118 regions=1 wall=446.011
+step=1200 time=0.6 deck_y=0.64432 broken=148 regions=1 wall=492.691
+step=1300 time=0.65 deck_y=0.64041 broken=216 regions=1 wall=537.682
+step=1400 time=0.7 deck_y=0.634297 broken=408 regions=1 wall=583.199
+step=1500 time=0.75 deck_y=0.63792 broken=500 regions=1 wall=631.313
+step=1600 time=0.8 deck_y=0.638255 broken=528 regions=1 wall=677.563
+step=1700 time=0.85 deck_y=0.633951 broken=564 regions=1 wall=722.226
+step=1800 time=0.9 deck_y=0.633277 broken=656 regions=1 wall=770.042
+step=1900 time=0.95 deck_y=0.630673 broken=678 regions=1 wall=816.618
+step=2000 time=1 deck_y=0.630248 broken=726 regions=1 wall=865.593
+step=2100 time=1.05 deck_y=0.629688 broken=764 regions=3 wall=914.358
+step=2200 time=1.1 deck_y=0.626439 broken=836 regions=7 wall=1015.86
+step=2300 time=1.15 deck_y=0.623044 broken=958 regions=13 wall=1199.06
+step=2400 time=1.2 deck_y=0.615887 broken=1116 regions=17 wall=1412.49
+step=2500 time=1.25 deck_y=0.604968 broken=1388 regions=53 wall=1831.98
+step=2600 time=1.3 deck_y=0.586304 broken=1632 regions=87 wall=2243.89
+GPU state/stencil validation failed: 1

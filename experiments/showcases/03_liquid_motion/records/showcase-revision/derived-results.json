@@ -1,0 +1,185 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\showcase-revision\\derived\\results.json",
+  "source_sha256": "6eb5cc6a61d96f79c62a1aa8c6119e5a078c6fbbae8812f5067698b792337ace",
+  "selection": [
+    "viscosity-0",
+    "viscosity-5",
+    "viscosity-50",
+    "viscosity-200"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": [
+    {
+      "id": "viscosity-0",
+      "family": "viscosity",
+      "completed_steps": 4000,
+      "requested_steps": 4000,
+      "error": "",
+      "final_time": 1.0,
+      "final_KE_ratio": null,
+      "final_angle_deg": -1.000538212467973e-14,
+      "final_rms_speed": 0.013510505902151958,
+      "final_extents": [
+        0.36872908941102583,
+        0.02288923214067079,
+        0.3687290894110343
+      ],
+      "volume_ratio_range": [
+        0.9996585819694299,
+        1.0
+      ],
+      "max_Fp_change": 0.0,
+      "max_COM_error": 0.10067497845759676,
+      "first_rebound_strain": null,
+      "snapshots": {
+        "0.1": {
+          "time": 0.1,
+          "height": 0.2045867238132562,
+          "width": 0.16332937861303148,
+          "rms_speed": 0.6475639127515921
+        },
+        "0.3": {
+          "time": 0.3,
+          "height": 0.06570300660314199,
+          "width": 0.3149682615779717,
+          "rms_speed": 0.18114722721430726
+        },
+        "1": {
+          "time": 1.0,
+          "height": 0.03409092121029722,
+          "width": 0.36872908941102583,
+          "rms_speed": 0.013510505902151958
+        }
+      }
+    },
+    {
+      "id": "viscosity-5",
+      "family": "viscosity",
+      "completed_steps": 4000,
+      "requested_steps": 4000,
+      "error": "",
+      "final_time": 1.0,
+      "final_KE_ratio": null,
+      "final_angle_deg": 9.392287258208006e-15,
+      "final_rms_speed": 0.01355037302446954,
+      "final_extents": [
+        0.35897890011243755,
+        0.02280817357635595,
+        0.3589789001124424
+      ],
+      "volume_ratio_range": [
+        0.9996662076710984,
+        1.0
+      ],
+      "max_Fp_change": 0.0,
+      "max_COM_error": 0.10066166969043316,
+      "first_rebound_strain": null,
+      "snapshots": {
+        "0.1": {
+          "time": 0.1,
+          "height": 0.205380419553017,
+          "width": 0.16161730883826425,
+          "rms_speed": 0.6266457478777367
+        },
+        "0.3": {
+          "time": 0.3,
+          "height": 0.07411940550965757,
+          "width": 0.30195898642003316,
+          "rms_speed": 0.18950321312196342
+        },
+        "1": {
+          "time": 1.0,
+          "height": 0.034223361598726465,
+          "width": 0.35897890011243755,
+          "rms_speed": 0.01355037302446954
+        }
+      }
+    },
+    {
+      "id": "viscosity-50",
+      "family": "viscosity",
+      "completed_steps": 4000,
+      "requested_steps": 4000,
+      "error": "",
+      "final_time": 1.0,
+      "final_KE_ratio": null,
+      "final_angle_deg": -7.553712897369408e-15,
+      "final_rms_speed": 0.029181086860698074,
+      "final_extents": [
+        0.3147100483456277,
+        0.051234344086794836,
+        0.31471004834562594
+      ],
+      "volume_ratio_range": [
+        0.999727751984394,
+        1.0
+      ],
+      "max_Fp_change": 0.0,
+      "max_COM_error": 0.0987767635989576,
+      "first_rebound_strain": null,
+      "snapshots": {
+        "0.1": {
+          "time": 0.1,
+          "height": 0.21193015207883042,
+          "width": 0.15103145260960738,
+          "rms_speed": 0.47943303165472273
+        },
+        "0.3": {
+          "time": 0.3,
+          "height": 0.12492362524206319,
+          "width": 0.2343862277537524,
+          "rms_speed": 0.17387121469752054
+        },
+        "1": {
+          "time": 1.0,
+          "height": 0.06247284113957735,
+          "width": 0.3147100483456277,
+          "rms_speed": 0.029181086860698074
+        }
+      }
+    },
+    {
+      "id": "viscosity-200",
+      "family": "viscosity",
+      "completed_steps": 4000,
+      "requested_steps": 4000,
+      "error": "",
+      "final_time": 1.0,
+      "final_KE_ratio": null,
+      "final_angle_deg": 2.9470165406056516e-14,
+      "final_rms_speed": 0.0472810483284797,
+      "final_extents": [
+        0.2682038032459738,
+        0.10591127655776916,
+        0.2682038032459737
+      ],
+      "volume_ratio_range": [
+        0.9996816743493475,
+        1.0
+      ],
+      "max_Fp_change": 0.0,
+      "max_COM_error": 0.08248044835660201,
+      "first_rebound_strain": null,
+      "snapshots": {
+        "0.1": {
+          "time": 0.1,
+          "height": 0.22542981296051529,
+          "width": 0.14152903250941645,
+          "rms_speed": 0.24794198271217052
+        },
+        "0.3": {
+          "time": 0.3,
+          "height": 0.17767895310555404,
+          "width": 0.18983174951220644,
+          "rms_speed": 0.13443757906439266
+        },
+        "1": {
+          "time": 1.0,
+          "height": 0.11578436627550126,
+          "width": 0.2682038032459738,
+          "rms_speed": 0.0472810483284797
+        }
+      }
+    }
+  ]
+}

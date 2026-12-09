@@ -1,0 +1,35 @@
+{
+  "id": "03_plasticity_and_fragments/plastic-0.65-halfdt",
+  "name": "plastic-0.65-halfdt",
+  "unit": "03_plasticity_and_fragments",
+  "path": "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-0.65-halfdt",
+  "role": "supporting",
+  "report_locator": "Appendix A, Plasticity and fragment comparison images",
+  "inclusion_reason": "Only the eleven cases illustrated in Appendix A. Other trials are excluded.",
+  "build": "plastic_fragment",
+  "command": [
+    "{root}/software/builds/plastic_fragment/original.exe",
+    "{root}/experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-0.65-halfdt/inputs/plastic-0.65-halfdt.txt",
+    "{output}/plastic-0.65-halfdt"
+  ],
+  "environment": {},
+  "output_prefix": "plastic-0.65-halfdt",
+  "inputs": [
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-0.65-halfdt/inputs/plastic-0.65-halfdt.txt"
+  ],
+  "raw": [
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-0.65-halfdt/raw/plastic-0.65-halfdt.bin",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-0.65-halfdt/raw/plastic-0.65-halfdt.frames.csv",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-0.65-halfdt/raw/plastic-0.65-halfdt.labels.bin",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-0.65-halfdt/raw/plastic-0.65-halfdt.log",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-0.65-halfdt/raw/plastic-0.65-halfdt.mixed.jsonl",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-0.65-halfdt/raw/plastic-0.65-halfdt.projection.jsonl",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-0.65-halfdt/raw/plastic-0.65-halfdt.regions.jsonl",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-0.65-halfdt/raw/plastic-0.65-halfdt.spray.jsonl",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-0.65-halfdt/raw/plastic-0.65-halfdt.status.txt",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-0.65-halfdt/raw/plastic-0.65-halfdt.steps.csv"
+  ],
+  "fields": 37,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-0.65-halfdt/record.json"
+}

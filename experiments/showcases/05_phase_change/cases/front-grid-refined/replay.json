@@ -1,0 +1,31 @@
+{
+  "id": "05_phase_change/front-grid-refined",
+  "name": "front-grid-refined",
+  "unit": "05_phase_change",
+  "path": "experiments/showcases/05_phase_change/cases/front-grid-refined",
+  "role": "supporting",
+  "report_locator": "Part II, Heat transport and phase change; Appendix A melting comparison images",
+  "inclusion_reason": "Stationary fronts, mechanical release and thermal-cycle/refinement checks explicitly cited.",
+  "build": "melting_check",
+  "command": [
+    "{root}/software/builds/melting_check/original.exe",
+    "{root}/experiments/showcases/05_phase_change/cases/front-grid-refined/inputs/front-grid-refined.txt",
+    "{output}/front-grid-refined"
+  ],
+  "environment": {},
+  "output_prefix": "front-grid-refined",
+  "inputs": [
+    "experiments/showcases/05_phase_change/cases/front-grid-refined/inputs/front-grid-refined.txt"
+  ],
+  "raw": [
+    "experiments/showcases/05_phase_change/cases/front-grid-refined/raw/front-grid-refined.bin",
+    "experiments/showcases/05_phase_change/cases/front-grid-refined/raw/front-grid-refined.frames.csv",
+    "experiments/showcases/05_phase_change/cases/front-grid-refined/raw/front-grid-refined.log",
+    "experiments/showcases/05_phase_change/cases/front-grid-refined/raw/front-grid-refined.status.txt",
+    "experiments/showcases/05_phase_change/cases/front-grid-refined/raw/front-grid-refined.steps.csv",
+    "experiments/showcases/05_phase_change/cases/front-grid-refined/raw/front-grid-refined.thermal.jsonl"
+  ],
+  "fields": 38,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/05_phase_change/cases/front-grid-refined/record.json"
+}

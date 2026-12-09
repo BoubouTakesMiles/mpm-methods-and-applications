@@ -1,0 +1,9 @@
+completed_steps=0
+simulated_seconds=0
+requested_seconds=2
+saved_frames=1
+particles=9950
+wall_seconds=0
+rejected_attempts=0
+heat_transfer=disabled
+error=

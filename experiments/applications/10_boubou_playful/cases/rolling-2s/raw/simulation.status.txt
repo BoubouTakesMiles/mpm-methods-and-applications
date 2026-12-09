@@ -1,0 +1,9 @@
+completed_steps=171
+simulated_seconds=0.42500000000000004
+requested_seconds=2
+saved_frames=18
+particles=9950
+wall_seconds=75.841713599999991
+rejected_attempts=0
+heat_transfer=disabled
+error=Stopped by request

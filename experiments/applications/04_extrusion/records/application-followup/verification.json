@@ -1,0 +1,105 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\application-followup\\verification.json",
+  "source_sha256": "db0b52c053d5f25a0f4c577e46fe5d9ea74923ba107f34d3dc06c87f6ae35dbc",
+  "selection": [
+    "extrusion-full-mu5",
+    "extrusion-full-mu200"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "cases": [
+      {
+        "id": "extrusion-full-mu5",
+        "complete": true,
+        "finite": true,
+        "raw_frames": 151,
+        "strictly_increasing_times": true,
+        "mass_max_change": 0.0,
+        "outside_grid_non_spray": 0,
+        "gifs": {
+          "points": {
+            "frames": 121,
+            "size": [
+              760,
+              520
+            ],
+            "duration_ms": 7000,
+            "valid": true
+          },
+          "surface": {
+            "frames": 121,
+            "size": [
+              760,
+              520
+            ],
+            "duration_ms": 7000,
+            "valid": true
+          }
+        }
+      },
+      {
+        "id": "extrusion-full-mu200",
+        "complete": true,
+        "finite": true,
+        "raw_frames": 151,
+        "strictly_increasing_times": true,
+        "mass_max_change": 0.0,
+        "outside_grid_non_spray": 0,
+        "gifs": {
+          "points": {
+            "frames": 121,
+            "size": [
+              760,
+              520
+            ],
+            "duration_ms": 7000,
+            "valid": true
+          },
+          "surface": {
+            "frames": 121,
+            "size": [
+              760,
+              520
+            ],
+            "duration_ms": 7000,
+            "valid": true
+          }
+        }
+      }
+    ],
+    "baseline_unchanged": {
+      "report-draft\\main.tex": true,
+      "application-showcase\\src\\mpm_core.cuh": true,
+      "application-showcase\\scene.exe": true,
+      "application-showcase\\scene-v4.exe": true,
+      "application-showcase\\scene-compact.exe": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\averaged_bulk.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\brittle_check.cu": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\checkpoint.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\connect.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\contact_fallback.hpp": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\contact_precise.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\contact_primal.hpp": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\coupled_variational.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\course_check.cu": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\hybrid_check.cu": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\integrated_kernels.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\integrated_mixed.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\mpm.cu": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\mpm_core.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\objects.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\particle_bulk.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\phase_contact.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\pressure_boundary.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\progress.hpp": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\reference_svd.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\region_transfer.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\simultaneous_contact.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\solid_wall.cuh": true,
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\mpm\\src\\spray.cuh": true
+    },
+    "executions": 32,
+    "completed": 27,
+    "case_count": 32
+  }
+}

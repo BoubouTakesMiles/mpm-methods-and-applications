@@ -1,0 +1,17 @@
+{
+  "id": "front-grid",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\front-grid.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\front-grid"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\front-grid.bin": "fe87744461fdae5e7f48110692fde6ba20773bd54628afc7e4490114ae8e6881",
+    "runs\\front-grid.frames.csv": "88401fe70276195a0a8e509fc38983c4c5cc3a48eb160999f18bb022abd3943b",
+    "runs\\front-grid.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs\\front-grid.status.txt": "c72e46f1a1247bda50de10986cf2c4594db2e7aadd1f694f3448e43b6eb72aed",
+    "runs\\front-grid.steps.csv": "7a91d97f5f0279a16af2cb5eddb4c7e73d036ea215be9ed1b8f5e63f92ade15a",
+    "runs\\front-grid.thermal.jsonl": "dcf35c0e0c371cd6680128eafa531908d1c3642c078a80c208f0ffdc70264595"
+  }
+}

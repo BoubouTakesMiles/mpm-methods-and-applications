@@ -1,0 +1,35 @@
+{
+  "id": "05_phase_change/release-noheat",
+  "name": "release-noheat",
+  "unit": "05_phase_change",
+  "path": "experiments/showcases/05_phase_change/cases/release-noheat",
+  "role": "supporting",
+  "report_locator": "Part II, Heat transport and phase change; Appendix A melting comparison images",
+  "inclusion_reason": "Stationary fronts, mechanical release and thermal-cycle/refinement checks explicitly cited.",
+  "build": "melting_check",
+  "command": [
+    "{root}/software/builds/melting_check/original.exe",
+    "{root}/experiments/showcases/05_phase_change/cases/release-noheat/inputs/release-noheat.txt",
+    "{output}/release-noheat"
+  ],
+  "environment": {},
+  "output_prefix": "release-noheat",
+  "inputs": [
+    "experiments/showcases/05_phase_change/cases/release-noheat/inputs/release-noheat.txt"
+  ],
+  "raw": [
+    "experiments/showcases/05_phase_change/cases/release-noheat/raw/release-noheat.bin",
+    "experiments/showcases/05_phase_change/cases/release-noheat/raw/release-noheat.frames.csv",
+    "experiments/showcases/05_phase_change/cases/release-noheat/raw/release-noheat.log",
+    "experiments/showcases/05_phase_change/cases/release-noheat/raw/release-noheat.mixed.jsonl",
+    "experiments/showcases/05_phase_change/cases/release-noheat/raw/release-noheat.projection.jsonl",
+    "experiments/showcases/05_phase_change/cases/release-noheat/raw/release-noheat.regions.jsonl",
+    "experiments/showcases/05_phase_change/cases/release-noheat/raw/release-noheat.spray.jsonl",
+    "experiments/showcases/05_phase_change/cases/release-noheat/raw/release-noheat.status.txt",
+    "experiments/showcases/05_phase_change/cases/release-noheat/raw/release-noheat.steps.csv",
+    "experiments/showcases/05_phase_change/cases/release-noheat/raw/release-noheat.thermal.jsonl"
+  ],
+  "fields": 38,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/05_phase_change/cases/release-noheat/record.json"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "gravel-mu1000-retry2",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\application-followup\\scene-v6.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\application-followup\\inputs\\gravel-mu1000-retry2.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\application-followup\\runs\\gravel-mu1000-retry2"
+  ],
+  "exit_code": 0,
+  "timeout": false,
+  "wall_seconds": 1403.2822125999992,
+  "executable_sha256": "bbaae7baaa292660cf51332a438cba31169ed8daaea33aab7e965705db795e98",
+  "input_values": "1 1 32 5e-05 60000 400 1000 -1 1 1 0 0"
+}

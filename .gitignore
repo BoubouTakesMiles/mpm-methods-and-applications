@@ -1,0 +1,6 @@
+/report/
+/references/
+/reruns/
+/rebuilt/
+__pycache__/
+*.pyc

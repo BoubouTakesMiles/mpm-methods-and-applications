@@ -1,0 +1,36 @@
+{
+  "id": "02_gravel_scoop/gravel-mu50-retry2",
+  "name": "gravel-mu50-retry2",
+  "unit": "02_gravel_scoop",
+  "path": "experiments/applications/02_gravel_scoop/cases/gravel-mu50-retry2",
+  "role": "supporting",
+  "report_locator": "Part III, Application: gravel scooping",
+  "inclusion_reason": "Selected matched-viscosity comparison and the time-step sensitivity quoted in the report.",
+  "build": "application_v6",
+  "command": [
+    "{root}/software/builds/application_v6/original.exe",
+    "{root}/experiments/applications/02_gravel_scoop/cases/gravel-mu50-retry2/inputs/gravel-mu50-retry2.txt",
+    "{output}/gravel-mu50-retry2"
+  ],
+  "environment": {},
+  "output_prefix": "gravel-mu50-retry2",
+  "inputs": [
+    "experiments/applications/02_gravel_scoop/cases/gravel-mu50-retry2/inputs/gravel-mu50-retry2.txt"
+  ],
+  "raw": [
+    "experiments/applications/02_gravel_scoop/cases/gravel-mu50-retry2/raw/gravel-mu50-retry2.bin",
+    "experiments/applications/02_gravel_scoop/cases/gravel-mu50-retry2/raw/gravel-mu50-retry2.connection.jsonl",
+    "experiments/applications/02_gravel_scoop/cases/gravel-mu50-retry2/raw/gravel-mu50-retry2.frames.csv",
+    "experiments/applications/02_gravel_scoop/cases/gravel-mu50-retry2/raw/gravel-mu50-retry2.geometry.jsonl",
+    "experiments/applications/02_gravel_scoop/cases/gravel-mu50-retry2/raw/gravel-mu50-retry2.log",
+    "experiments/applications/02_gravel_scoop/cases/gravel-mu50-retry2/raw/gravel-mu50-retry2.projection.jsonl",
+    "experiments/applications/02_gravel_scoop/cases/gravel-mu50-retry2/raw/gravel-mu50-retry2.regions.jsonl",
+    "experiments/applications/02_gravel_scoop/cases/gravel-mu50-retry2/raw/gravel-mu50-retry2.spray.jsonl",
+    "experiments/applications/02_gravel_scoop/cases/gravel-mu50-retry2/raw/gravel-mu50-retry2.status.txt",
+    "experiments/applications/02_gravel_scoop/cases/gravel-mu50-retry2/raw/gravel-mu50-retry2.steps.csv",
+    "experiments/applications/02_gravel_scoop/cases/gravel-mu50-retry2/raw/gravel-mu50-retry2.stress.csv"
+  ],
+  "fields": 38,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/applications/02_gravel_scoop/cases/gravel-mu50-retry2/record.json"
+}

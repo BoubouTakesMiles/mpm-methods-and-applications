@@ -1,0 +1,226 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\glacier-undercutting\\protocol.json",
+  "source_sha256": "7120e5227a63245e9e4c3dd4b2404040e4c562fe4d3009f9da793718b81d81ec",
+  "selection": [
+    "fine-water-warm",
+    "fine-water-control"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "purpose": "Rework glacier support and test undercutting and solid separation before report inclusion.",
+    "scene_change": "Water uses the same 1/48 m spacing as ice. A six-cell-wide basin leaves two grid cells between the ice and either lateral wall. Keep the initial waterline, ice, material settings and approved fixed volumes. Inland wall uses free-slip. Particle reference volumes stay fixed, as approved.",
+    "comparison": "Matched 1.2-second heating and conductivity-zero control; all other inputs and solver settings match.",
+    "cases": [
+      {
+        "id": "fine-water-control",
+        "input": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\glacier-undercutting\\inputs\\fine-water-control.txt",
+        "input_sha256": "6429e3438dac58daa7e45b9a18e90793d5e2b8494553ba3c7e2de5a33c44aa22",
+        "source_input": "C:\\Users\\Lenovo\\Desktop\\capstone3\\experiments\\experiment2\\inputs\\glacier-thin\\no-heat.txt",
+        "source_input_sha256": "c84082f7eb183d60175d70a3bf7f97059e4bcc48ea8e7eea999bff1671e80c4f",
+        "heating": false,
+        "inland_wall": "free-slip",
+        "steps": 2400,
+        "dt": 0.0005,
+        "stride": 10,
+        "duration_s": 1.2,
+        "particle_count": 1872,
+        "initial_ice_count": 432,
+        "scene_revision": "Water uses the same 1/48 m spacing as ice. A six-cell-wide basin leaves two grid cells between the ice and either lateral wall. Keep the initial waterline, ice, material settings and approved fixed volumes.",
+        "side_bounds_m": [
+          0.3333333333333333,
+          0.5833333333333334
+        ],
+        "reference_volume": "Fixed at each particle initial value; mechanics may still change represented volume.",
+        "thermal_density_update": false,
+        "input_format": "MPM2",
+        "phase_metadata": "Mass and constant reference volume derived from input; actual volume and liquid fraction derived from saved F, Fp and enthalpy. No native phase.bin in MPM2.",
+        "initial_water_count": 1440,
+        "water_spacing_m": 0.020833333333333332,
+        "water_bounds": [
+          [
+            0.5,
+            0.25,
+            0.3333333333333333
+          ],
+          [
+            0.75,
+            0.4583333333333333,
+            0.5833333333333334
+          ]
+        ],
+        "initial_water_mass_kg": 13.02083333333333,
+        "interpretation": "A revised geometry and water sampling, with a matched no-heat control. It is not an isolated test of lateral-wall damping.",
+        "selected": true,
+        "window_reason": "Author-approved focused window, covering undercut formation, front-block fracture and descent. The longer exploratory run is retained separately.",
+        "selection_gate": "No-heating control must stay connected over the selected window. Prior coarse-water comparison rejected and retained."
+      },
+      {
+        "id": "fine-water-warm",
+        "input": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\glacier-undercutting\\inputs\\fine-water-warm.txt",
+        "input_sha256": "a76606eaee7615923e899c4ff63f514540997e87220c29d1315ba7dab0778b94",
+        "source_input": "C:\\Users\\Lenovo\\Desktop\\capstone3\\experiments\\experiment2\\inputs\\glacier-thin\\warm.txt",
+        "source_input_sha256": "567ea0a2d8cfc0600b6eb9b6513165f988f910efb737370dc3e926511112cb5c",
+        "heating": true,
+        "inland_wall": "free-slip",
+        "steps": 2400,
+        "dt": 0.0005,
+        "stride": 10,
+        "duration_s": 1.2,
+        "particle_count": 1872,
+        "initial_ice_count": 432,
+        "scene_revision": "Water uses the same 1/48 m spacing as ice. A six-cell-wide basin leaves two grid cells between the ice and either lateral wall. Keep the initial waterline, ice, material settings and approved fixed volumes.",
+        "side_bounds_m": [
+          0.3333333333333333,
+          0.5833333333333334
+        ],
+        "reference_volume": "Fixed at each particle initial value; mechanics may still change represented volume.",
+        "thermal_density_update": false,
+        "input_format": "MPM2",
+        "phase_metadata": "Mass and constant reference volume derived from input; actual volume and liquid fraction derived from saved F, Fp and enthalpy. No native phase.bin in MPM2.",
+        "initial_water_count": 1440,
+        "water_spacing_m": 0.020833333333333332,
+        "water_bounds": [
+          [
+            0.5,
+            0.25,
+            0.3333333333333333
+          ],
+          [
+            0.75,
+            0.4583333333333333,
+            0.5833333333333334
+          ]
+        ],
+        "initial_water_mass_kg": 13.02083333333333,
+        "interpretation": "A revised geometry and water sampling, with a matched no-heat control. It is not an isolated test of lateral-wall damping.",
+        "selected": true,
+        "window_reason": "Author-approved focused window, covering undercut formation, front-block fracture and descent. The longer exploratory run is retained separately.",
+        "selection_gate": "No-heating control must stay connected over the selected window. Prior coarse-water comparison rejected and retained."
+      }
+    ],
+    "flags": {
+      "CAPSTONE_COURSE_XI": "5",
+      "CAPSTONE_TOTAL_BULK": "1",
+      "EXP2_PARTICLE_HEAT": "1",
+      "EXP2_WATER_BULK": "555555.5555555556",
+      "EXP2_DISABLE_SPRAY": "1",
+      "EXP2_DISABLE_EXPANSION_RESET": "1",
+      "EXP2_LIQUID_APIC": "1",
+      "CAPSTONE_BRITTLE_STRAIN": "0.0075"
+    },
+    "solver": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\glacier-undercutting\\snapshot\\solver.exe",
+    "solver_sha256": "c4b5de65e502aa04cd0ab4f9f7511a23a898dd9936b21677813f5ad2a486f11d",
+    "source_sha256": {
+      "averaged_bulk.cuh": "45d42f36ec94c3bd197fa0932f25a28956f3d3414d46344014e876ab8e39f441",
+      "brittle_check.cu": "e2e7da6ff97b55f3812ddfb2e41e4edb98255c558cf30d907e6383d1f04109bc",
+      "checkpoint.cuh": "0314b2257aca38c4f573c4e3527b07fda7225df5ad6ab4e0ea6c57429d14d4cf",
+      "connect.cuh": "8222003fef94e508207fe39e869b46a39dde7374bd7121a7b5b7e42dcbf2eaa2",
+      "contact_fallback.hpp": "5a1cf0870997fab81811452fb6fae34cecd1878218fad36dc55a78efec203af6",
+      "contact_precise.cuh": "f409716bdb30f0194196bc197d407ec922d23ea665f5870aa6b8857613ebb320",
+      "contact_primal.hpp": "7043160fa6f81f416e23fbe233aa0070e16e98cc32c940175d15b3099ad4c751",
+      "coupled_variational.cuh": "6fb42c13b8ce2a16e37d42d8b134288a667153bb8e9c3f6a5872c72c3e9676e0",
+      "course_check.cu": "f5de6d1298c6636afc06cc9d1ab1fc12e93878a22a114aaa3610b25fef7ecbb7",
+      "experiment2_heat.inl": "0c04bf0f4293d02396bd3c32a1af05480b690564b9c7df778d24c62f9ce3abef",
+      "hybrid_check.cu": "a6de52fe8f10b2b143cfda8959056403e3079d3a5f0fea1f147319dada03a5b1",
+      "integrated_kernels.cuh": "27b161fbd0eb2f3ba7fd0479acebca7eb251faf22532fc93ffc47f28c784c833",
+      "integrated_mixed.cuh": "f125405f4280e912fb627847a449ec196e36d4ce18758c7cf58bd9361b7ee3c7",
+      "mpm.cu": "fb20e27cfcafb1999cedf087f6fabd1ca9d0dc789f4aa6c8ca4a96d3944f23c2",
+      "mpm_core.cuh": "23f5d5ac099de9ecd25e45e019abc0194ed987ab5be7ced395b4b8e332201c54",
+      "objects.cuh": "7dfb02e467190334a44a89be5a54a1871545a3ae6fa4272af5304e7330d503cf",
+      "particle_bulk.cuh": "cc7867a0e1c4f9b7fe87ea2eddbeec4f02089d790ffcd119d3be08ec18299ffc",
+      "phase_contact.cuh": "ef3617da635b89a82d231c86eb4aeb57c48969cf6307aa524830536ef851a799",
+      "pressure_boundary.cuh": "afa96baec4d6a739a83418f8eca7e01547a1f3482790c2c0377ca5ee735dc76c",
+      "progress.hpp": "3e59b7f37d1b1285d4cca88d5389d99a4549b493540b117c3216ced8cc408f2f",
+      "reference_svd.cuh": "eb342530ffe0ef3e6c56b2266c908a2f5531f40c3b00fcdd614c72169745c897",
+      "region_transfer.cuh": "d1f307ed725a106accf6ff33cdd4115f4783bb1147be7c0dd39d1c35955e3b2d",
+      "simultaneous_contact.cuh": "6e667472aac0764c6c35464d0f46335485caf20b51fc529d7b0885f3c4633fbe",
+      "solid_wall.cuh": "c9dda59b2bfaf3c82035edc930265b9d70a97c96fbc110f338e8ee4f3ecde995",
+      "spray.cuh": "f12559a7857394e6524e9a235830d9b4a3753a3c4ddf0e21431c05c71b8fbb00"
+    },
+    "spacing_m": 0.020833333333333332,
+    "ice_bounds": [
+      [
+        0.375,
+        0.25,
+        0.4166666666666667
+      ],
+      [
+        0.5,
+        0.625,
+        0.5
+      ]
+    ],
+    "water_bounds": [
+      [
+        0.5,
+        0.25,
+        0.3333333333333333
+      ],
+      [
+        0.75,
+        0.4583333333333333,
+        0.5833333333333334
+      ]
+    ],
+    "initial_waterline_m": 0.4583333333333333,
+    "grid": 24,
+    "no_initial_crack": true,
+    "no_imposed_velocity": true,
+    "observations": [
+      "completion and finite states",
+      "unchanged particle mass",
+      "native contact/nonlinear/thermal checks",
+      "solid component sizes and tensile versus melt bond loss",
+      "reference-coordinate submerged and upper front recession",
+      "actual saved particle positions and phase"
+    ],
+    "substantial_component_definition": "At least 5% of initial ice particles, retained from earlier diagnostics; also publish raw component sizes.",
+    "failure_policy": "Retain every attempt. Do not loosen solver acceptance checks. Any later scene revision receives its own input and run records.",
+    "report_files_before": {
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\docs\\report\\main.tex": "ef372eb02bced4f91432677a08e7a92f632a3e5498c75aabc457bd9306d15a38",
+      "C:\\Users\\Lenovo\\Desktop\\capstone3\\docs\\report\\full-report-build\\main.pdf": "7de4a474795c7f66dbcc375e3070fd6b0deb303a61a6a911d0aca4858ae594eb",
+      "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\report-draft\\main.tex": "ef372eb02bced4f91432677a08e7a92f632a3e5498c75aabc457bd9306d15a38"
+    },
+    "software": {
+      "python": "3.13.2",
+      "numpy": "2.3.0",
+      "platform": "Windows-11-10.0.26200-SP0"
+    },
+    "randomness": "None",
+    "revisions": [],
+    "author_approved_fixed_reference_volumes": {
+      "answer": "Use fixed reference volumes for this demonstration (recommended)",
+      "purpose": "Avoid the unsupported change in collision footprint during the heat step; keep heating, phase changes and fracture active.",
+      "implementation": "Use existing MPM2 input path. Solver source and executable remain unchanged.",
+      "interpretation": "Does not model density change caused by melting/refreezing. Initial ice/water masses retain the original density contrast."
+    },
+    "selected_experiment": {
+      "warm": "fine-water-warm",
+      "control": "fine-water-control",
+      "duration_s": 1.2,
+      "author_answer": "Use 1.2 seconds for the focused demonstration (recommended)",
+      "longer_exploration": "runs/filled-basin-warm",
+      "approval": "Explicit user response in this chat.",
+      "status": "accepted_after_completed_pair",
+      "rejected_previous": "demonstration-warm/control: control separated during startup",
+      "verification": "derived/verification.json"
+    },
+    "initial_plan": {
+      "scene_change": "Only inland boundary changes from sticky to free-slip. The bed and all initial particles, materials and thermal settings are retained. Duration extends from 1 to 3 seconds.",
+      "comparison": "Heating versus conductivity-zero control with the sliding inland wall; old sticky wall with heating over the same duration.",
+      "water_bounds": [
+        [
+          0.5,
+          0.25,
+          0.4166666666666667
+        ],
+        [
+          0.75,
+          0.4583333333333333,
+          0.5
+        ]
+      ]
+    },
+    "verification_note": "The first separation is classified by observed native melt and tensile link-loss counts. An exploratory-case-specific tensile-only assertion was removed from the verification script; no model settings, observations, time window or separation-size criterion changed."
+  }
+}

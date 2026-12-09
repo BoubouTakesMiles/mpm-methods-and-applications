@@ -1,0 +1,805 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\derived\\results.json",
+  "source_sha256": "d43646b15c6337109e5088d54af974fac234b1f935c88e9304fd02c8d9e32154",
+  "selection": [
+    "column-baseline",
+    "column-halfdt",
+    "column-refined",
+    "column-apic",
+    "column-viscous",
+    "layer-rest",
+    "wall-oblique",
+    "liquid-solid",
+    "liquid-solid-halfdt",
+    "column-baseline-long",
+    "column-halfdt-long"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "cases": [
+      {
+        "case": {
+          "id": "column-baseline",
+          "mode": 0,
+          "n": 32,
+          "dt": 0.0005,
+          "steps": 600,
+          "stride": 4,
+          "transfer": 1,
+          "pic": 0.05,
+          "viscosity": 0
+        },
+        "status": {
+          "completed_steps": "600",
+          "requested_steps": "600",
+          "saved_frames": "151",
+          "particles": "1024",
+          "error": ""
+        },
+        "completed_time": 0.3,
+        "initial_volume": 0.00390625,
+        "final_volume_ratio": 0.9999999749184213,
+        "volume_ratio_range": [
+          0.9995925035752062,
+          1.0
+        ],
+        "final_rms_speed": 0.08940049610838087,
+        "late_rms_speed_mean": 0.2024048378615596,
+        "final_extents": [
+          0.3480679045069603,
+          0.02847052139488937,
+          0.34806790450696007
+        ],
+        "final_height": 0.03936909454039217,
+        "min_floor_footprint_gap": 0.0,
+        "min_side_footprint_gap": 0.0759660477465186,
+        "max_spray_fraction": 0.0,
+        "final_liquid_vx": -4.973799150320702e-16,
+        "final_solid_vx": null,
+        "max_momentum_change": 2.4767169780196028,
+        "max_ballistic_com_error": 0.09799322129186366,
+        "max_tangential_com_error": 1.7208456881689926e-15,
+        "max_speed": 1.2802724197497126,
+        "cumulative_discarded_expansion_over_initial_volume": 0.12081794589440596,
+        "projection_particle_events": 453672,
+        "native_records": 600,
+        "native_max_residual_ratio": 0.9895043312018132,
+        "native_max_contact_residual": 0,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "snapshots": {
+          "0.1": {
+            "time": 0.1,
+            "rms_speed": 0.7236763712019155,
+            "width": 0.1745857061179285,
+            "height": 0.20236015827448145
+          },
+          "0.2": {
+            "time": 0.2,
+            "rms_speed": 0.7216141419107815,
+            "width": 0.2847922783791768,
+            "height": 0.09187190463463069
+          },
+          "0.3": {
+            "time": 0.3,
+            "rms_speed": 0.08940049610838087,
+            "width": 0.3480679045069603,
+            "height": 0.03936909454039217
+          }
+        }
+      },
+      {
+        "case": {
+          "id": "column-halfdt",
+          "mode": 0,
+          "n": 32,
+          "dt": 0.00025,
+          "steps": 1200,
+          "stride": 8,
+          "transfer": 1,
+          "pic": 0.05,
+          "viscosity": 0
+        },
+        "status": {
+          "completed_steps": "1200",
+          "requested_steps": "1200",
+          "saved_frames": "151",
+          "particles": "1024",
+          "error": ""
+        },
+        "completed_time": 0.3,
+        "initial_volume": 0.00390625,
+        "final_volume_ratio": 0.9999983623661556,
+        "volume_ratio_range": [
+          0.9996515093807845,
+          1.0
+        ],
+        "final_rms_speed": 0.18114722721430726,
+        "late_rms_speed_mean": 0.2539529643510714,
+        "final_extents": [
+          0.3149682615779736,
+          0.05404619926839982,
+          0.31496826157797225
+        ],
+        "final_height": 0.06570300660314204,
+        "min_floor_footprint_gap": 0.0,
+        "min_side_footprint_gap": 0.09251586921101268,
+        "max_spray_fraction": 0.0,
+        "final_liquid_vx": 1.4210854715202004e-17,
+        "final_solid_vx": null,
+        "max_momentum_change": 2.173769729141355,
+        "max_ballistic_com_error": 0.09220099392660441,
+        "max_tangential_com_error": 1.4988010832439613e-15,
+        "max_speed": 1.0925517498893529,
+        "cumulative_discarded_expansion_over_initial_volume": 0.10583034646703839,
+        "projection_particle_events": 883412,
+        "native_records": 1200,
+        "native_max_residual_ratio": 0.9373632458657633,
+        "native_max_contact_residual": 0,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "snapshots": {
+          "0.1": {
+            "time": 0.1,
+            "rms_speed": 0.6475639127515922,
+            "width": 0.16332937861303143,
+            "height": 0.2045867238132561
+          },
+          "0.2": {
+            "time": 0.2,
+            "rms_speed": 0.5603421737508677,
+            "width": 0.2556633285596682,
+            "height": 0.11139034998867914
+          },
+          "0.3": {
+            "time": 0.3,
+            "rms_speed": 0.18114722721430726,
+            "width": 0.3149682615779736,
+            "height": 0.06570300660314204
+          }
+        }
+      },
+      {
+        "case": {
+          "id": "column-refined",
+          "mode": 0,
+          "n": 64,
+          "dt": 0.00025,
+          "steps": 1200,
+          "stride": 8,
+          "transfer": 1,
+          "pic": 0.05,
+          "viscosity": 0
+        },
+        "status": {
+          "completed_steps": "1200",
+          "requested_steps": "1200",
+          "saved_frames": "151",
+          "particles": "8192",
+          "error": ""
+        },
+        "completed_time": 0.3,
+        "initial_volume": 0.00390625,
+        "final_volume_ratio": 0.999968230668359,
+        "volume_ratio_range": [
+          0.9995914466964643,
+          1.0
+        ],
+        "final_rms_speed": 0.39280683511784065,
+        "late_rms_speed_mean": 0.5738404969671326,
+        "final_extents": [
+          0.47636147765553133,
+          0.015017933301647857,
+          0.47636147765553133
+        ],
+        "final_height": 0.02164384831594357,
+        "min_floor_footprint_gap": 0.0,
+        "min_side_footprint_gap": 0.01181926117223392,
+        "max_spray_fraction": 0.0,
+        "final_liquid_vx": 0.0,
+        "final_solid_vx": null,
+        "max_momentum_change": 2.830947681343714,
+        "max_ballistic_com_error": 0.11088038254999982,
+        "max_tangential_com_error": 6.106226635438361e-15,
+        "max_speed": 1.5024583223652073,
+        "cumulative_discarded_expansion_over_initial_volume": 0.2189286689698843,
+        "projection_particle_events": 5509812,
+        "native_records": 1200,
+        "native_max_residual_ratio": 0.9977894736272764,
+        "native_max_contact_residual": 0,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "snapshots": {
+          "0.1": {
+            "time": 0.1,
+            "rms_speed": 0.796258443390057,
+            "width": 0.19022328365343838,
+            "height": 0.2010562339464333
+          },
+          "0.2": {
+            "time": 0.2,
+            "rms_speed": 1.0109225085867706,
+            "width": 0.3545032376849163,
+            "height": 0.07341738580494012
+          },
+          "0.3": {
+            "time": 0.3,
+            "rms_speed": 0.39280683511784065,
+            "width": 0.47636147765553133,
+            "height": 0.02164384831594357
+          }
+        }
+      },
+      {
+        "case": {
+          "id": "column-apic",
+          "mode": 0,
+          "n": 32,
+          "dt": 0.0005,
+          "steps": 600,
+          "stride": 4,
+          "transfer": 0,
+          "pic": 0,
+          "viscosity": 0
+        },
+        "status": {
+          "completed_steps": "600",
+          "requested_steps": "600",
+          "saved_frames": "151",
+          "particles": "1024",
+          "error": ""
+        },
+        "completed_time": 0.3,
+        "initial_volume": 0.00390625,
+        "final_volume_ratio": 0.9998133248958038,
+        "volume_ratio_range": [
+          0.9992677391814668,
+          1.0
+        ],
+        "final_rms_speed": 0.6257782501282488,
+        "late_rms_speed_mean": 0.8808879414211379,
+        "final_extents": [
+          0.5,
+          0.042059277454295496,
+          0.5
+        ],
+        "final_height": 0.042059277454295496,
+        "min_floor_footprint_gap": 0.0,
+        "min_side_footprint_gap": 0.0,
+        "max_spray_fraction": 0.0,
+        "final_liquid_vx": -6.252776074688881e-16,
+        "final_solid_vx": null,
+        "max_momentum_change": 3.029388623190719,
+        "max_ballistic_com_error": 0.11486467454456634,
+        "max_tangential_com_error": 1.1102230246251565e-15,
+        "max_speed": 1.7723601317694024,
+        "cumulative_discarded_expansion_over_initial_volume": 0.050257406001198615,
+        "projection_particle_events": 427116,
+        "native_records": 600,
+        "native_max_residual_ratio": 0.9983302257965605,
+        "native_max_contact_residual": 0,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "snapshots": {
+          "0.1": {
+            "time": 0.1,
+            "rms_speed": 0.8221881588360298,
+            "width": 0.1817832195581855,
+            "height": 0.20080907420587757
+          },
+          "0.2": {
+            "time": 0.2,
+            "rms_speed": 1.2912611393669022,
+            "width": 0.437700896354684,
+            "height": 0.0702076132977359
+          },
+          "0.3": {
+            "time": 0.3,
+            "rms_speed": 0.6257782501282488,
+            "width": 0.5,
+            "height": 0.042059277454295496
+          }
+        }
+      },
+      {
+        "case": {
+          "id": "column-viscous",
+          "mode": 0,
+          "n": 32,
+          "dt": 0.0005,
+          "steps": 600,
+          "stride": 4,
+          "transfer": 1,
+          "pic": 0.05,
+          "viscosity": 5
+        },
+        "status": {
+          "completed_steps": "600",
+          "requested_steps": "600",
+          "saved_frames": "151",
+          "particles": "1024",
+          "error": ""
+        },
+        "completed_time": 0.3,
+        "initial_volume": 0.00390625,
+        "final_volume_ratio": 0.9999999707131313,
+        "volume_ratio_range": [
+          0.9996214217514721,
+          1.0
+        ],
+        "final_rms_speed": 0.1240326389928567,
+        "late_rms_speed_mean": 0.26019228819777435,
+        "final_extents": [
+          0.3395993407779604,
+          0.033138740460138594,
+          0.33959934077795767
+        ],
+        "final_height": 0.04413870242663004,
+        "min_floor_footprint_gap": 0.0,
+        "min_side_footprint_gap": 0.08020032961101975,
+        "max_spray_fraction": 0.0,
+        "final_liquid_vx": 6.394884621840901e-17,
+        "final_solid_vx": null,
+        "max_momentum_change": 2.384868215729627,
+        "max_ballistic_com_error": 0.0972404937387808,
+        "max_tangential_com_error": 1.5543122344752192e-15,
+        "max_speed": 1.2080292403550787,
+        "cumulative_discarded_expansion_over_initial_volume": 0.09548027046226984,
+        "projection_particle_events": 441824,
+        "native_records": 600,
+        "native_max_residual_ratio": 0.9876032946145301,
+        "native_max_contact_residual": 0,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "snapshots": {
+          "0.1": {
+            "time": 0.1,
+            "rms_speed": 0.6992793898729264,
+            "width": 0.17229845504112978,
+            "height": 0.20306118422144842
+          },
+          "0.2": {
+            "time": 0.2,
+            "rms_speed": 0.6635172526155427,
+            "width": 0.27550357198427045,
+            "height": 0.09995722132352397
+          },
+          "0.3": {
+            "time": 0.3,
+            "rms_speed": 0.1240326389928567,
+            "width": 0.3395993407779604,
+            "height": 0.04413870242663004
+          }
+        }
+      },
+      {
+        "case": {
+          "id": "layer-rest",
+          "mode": 1,
+          "n": 32,
+          "dt": 0.0005,
+          "steps": 600,
+          "stride": 4,
+          "transfer": 1,
+          "pic": 0.05,
+          "viscosity": 0
+        },
+        "status": {
+          "completed_steps": "600",
+          "requested_steps": "600",
+          "saved_frames": "151",
+          "particles": "4096",
+          "error": ""
+        },
+        "completed_time": 0.3,
+        "initial_volume": 0.015625,
+        "final_volume_ratio": 0.9996729570763678,
+        "volume_ratio_range": [
+          0.9995604008290007,
+          1.0
+        ],
+        "final_rms_speed": 0.0018115577613681349,
+        "late_rms_speed_mean": 0.0019057901302946486,
+        "final_extents": [
+          0.5,
+          0.06578322498990846,
+          0.5
+        ],
+        "final_height": 0.06578322498990846,
+        "min_floor_footprint_gap": 0.0,
+        "min_side_footprint_gap": 0.0,
+        "max_spray_fraction": 0.0,
+        "final_liquid_vx": 8.404388296412435e-17,
+        "final_solid_vx": null,
+        "max_momentum_change": 0.10514522768082142,
+        "max_ballistic_com_error": 5.550681832172666e-05,
+        "max_tangential_com_error": 2.275957200481571e-15,
+        "max_speed": 0.014215136310028737,
+        "cumulative_discarded_expansion_over_initial_volume": 0.004827866529852568,
+        "projection_particle_events": 1628788,
+        "native_records": 600,
+        "native_max_residual_ratio": 0.14174518229486655,
+        "native_max_contact_residual": 0,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "snapshots": {
+          "0.1": {
+            "time": 0.1,
+            "rms_speed": 0.0023573159396659948,
+            "width": 0.5,
+            "height": 0.0635307751961835
+          },
+          "0.2": {
+            "time": 0.2,
+            "rms_speed": 0.0022106034698561707,
+            "width": 0.5,
+            "height": 0.06470715950262962
+          },
+          "0.3": {
+            "time": 0.3,
+            "rms_speed": 0.0018115577613681349,
+            "width": 0.5,
+            "height": 0.06578322498990846
+          }
+        }
+      },
+      {
+        "case": {
+          "id": "wall-oblique",
+          "mode": 2,
+          "n": 32,
+          "dt": 0.0005,
+          "steps": 240,
+          "stride": 4,
+          "transfer": 1,
+          "pic": 0.05,
+          "viscosity": 0
+        },
+        "status": {
+          "completed_steps": "240",
+          "requested_steps": "240",
+          "saved_frames": "61",
+          "particles": "512",
+          "error": ""
+        },
+        "completed_time": 0.12,
+        "initial_volume": 0.001953125,
+        "final_volume_ratio": 0.9999928974401748,
+        "volume_ratio_range": [
+          0.9991742823724343,
+          1.0
+        ],
+        "final_rms_speed": 0.5420232553763971,
+        "late_rms_speed_mean": 0.6011262330502718,
+        "final_extents": [
+          0.21554202780166348,
+          0.05908529388427891,
+          0.21618950859431285
+        ],
+        "final_height": 0.08275329112865015,
+        "min_floor_footprint_gap": 0.020315433099137192,
+        "min_side_footprint_gap": null,
+        "max_spray_fraction": 0.0,
+        "final_liquid_vx": 0.49727317782072716,
+        "final_solid_vx": null,
+        "max_momentum_change": 1.7101037312868692,
+        "max_ballistic_com_error": 0.07048123988743621,
+        "max_tangential_com_error": 0.00018563187905551448,
+        "max_speed": 1.3728530234765826,
+        "cumulative_discarded_expansion_over_initial_volume": 0.0128477029925897,
+        "projection_particle_events": 90666,
+        "native_records": 240,
+        "native_max_residual_ratio": 0.9355461470356494,
+        "native_max_contact_residual": 0,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "snapshots": {
+          "0.1": {
+            "time": 0.1,
+            "rms_speed": 0.5803902577156049,
+            "width": 0.20827724222305727,
+            "height": 0.08810619527481511
+          }
+        }
+      },
+      {
+        "case": {
+          "id": "liquid-solid",
+          "mode": 3,
+          "n": 32,
+          "dt": 0.0005,
+          "steps": 240,
+          "stride": 4,
+          "transfer": 1,
+          "pic": 0.05,
+          "viscosity": 0
+        },
+        "status": {
+          "completed_steps": "240",
+          "requested_steps": "240",
+          "saved_frames": "61",
+          "particles": "1024",
+          "error": ""
+        },
+        "completed_time": 0.12,
+        "initial_volume": 0.001953125,
+        "final_volume_ratio": 0.999785264777782,
+        "volume_ratio_range": [
+          0.9981167714294977,
+          1.0
+        ],
+        "final_rms_speed": 0.5897862680150066,
+        "late_rms_speed_mean": 0.6404862557905882,
+        "final_extents": [
+          0.089795580442868,
+          0.16310954615689482,
+          0.16310954615689488
+        ],
+        "final_height": 0.33155477307844783,
+        "min_floor_footprint_gap": null,
+        "min_side_footprint_gap": null,
+        "max_spray_fraction": 0.0,
+        "final_liquid_vx": -0.5787402637883126,
+        "final_solid_vx": -0.4353612173465315,
+        "max_momentum_change": 0.027541955341487512,
+        "max_ballistic_com_error": 0.0001389283430189847,
+        "max_tangential_com_error": 0.0001389283430189847,
+        "max_speed": 1.0,
+        "cumulative_discarded_expansion_over_initial_volume": 0.01145879268550476,
+        "projection_particle_events": 69648,
+        "native_records": 240,
+        "native_max_residual_ratio": 0.817320973467046,
+        "native_max_contact_residual": 1.9998914196830917e-09,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "max_liquid_centres_inside_solid_domains": 0,
+        "final_liquid_centres_inside_solid_domains": 0,
+        "first_native_phase_contact_time": 0.0315,
+        "snapshots": {
+          "0.1": {
+            "time": 0.1,
+            "rms_speed": 0.6249290660869764,
+            "width": 0.09466173038793568,
+            "height": 0.3288830923564632
+          }
+        }
+      },
+      {
+        "case": {
+          "id": "liquid-solid-halfdt",
+          "mode": 3,
+          "n": 32,
+          "dt": 0.00025,
+          "steps": 480,
+          "stride": 8,
+          "transfer": 1,
+          "pic": 0.05,
+          "viscosity": 0
+        },
+        "status": {
+          "completed_steps": "480",
+          "requested_steps": "480",
+          "saved_frames": "61",
+          "particles": "1024",
+          "error": ""
+        },
+        "completed_time": 0.12,
+        "initial_volume": 0.001953125,
+        "final_volume_ratio": 0.9999855723189862,
+        "volume_ratio_range": [
+          0.9977374017127452,
+          1.0
+        ],
+        "final_rms_speed": 0.5371821678345007,
+        "late_rms_speed_mean": 0.570318512922823,
+        "final_extents": [
+          0.09998914740568882,
+          0.15335493957812874,
+          0.1533549395781289
+        ],
+        "final_height": 0.326677469789065,
+        "min_floor_footprint_gap": null,
+        "min_side_footprint_gap": null,
+        "max_spray_fraction": 0.0,
+        "final_liquid_vx": -0.5352912250162796,
+        "final_solid_vx": -0.48899206505999515,
+        "max_momentum_change": 0.04742830093022077,
+        "max_ballistic_com_error": 0.0005153574760221602,
+        "max_tangential_com_error": 0.0005153574760221602,
+        "max_speed": 1.0,
+        "cumulative_discarded_expansion_over_initial_volume": 0.01776674234277662,
+        "projection_particle_events": 148460,
+        "native_records": 480,
+        "native_max_residual_ratio": 0.9985213222347454,
+        "native_max_contact_residual": 1.9984835645083313e-09,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "max_liquid_centres_inside_solid_domains": 0,
+        "final_liquid_centres_inside_solid_domains": 0,
+        "first_native_phase_contact_time": 0.03125,
+        "snapshots": {
+          "0.1": {
+            "time": 0.1,
+            "rms_speed": 0.5543531102264967,
+            "width": 0.10182131018550467,
+            "height": 0.3256764045469369
+          }
+        }
+      },
+      {
+        "case": {
+          "id": "column-baseline-long",
+          "mode": 0,
+          "n": 32,
+          "dt": 0.0005,
+          "steps": 2000,
+          "stride": 4,
+          "transfer": 1,
+          "pic": 0.05,
+          "viscosity": 0
+        },
+        "status": {
+          "completed_steps": "2000",
+          "requested_steps": "2000",
+          "saved_frames": "501",
+          "particles": "1024",
+          "error": ""
+        },
+        "completed_time": 1.0,
+        "initial_volume": 0.00390625,
+        "final_volume_ratio": 0.9999884787861439,
+        "volume_ratio_range": [
+          0.9995925035752062,
+          1.0
+        ],
+        "final_rms_speed": 0.020568952166145304,
+        "late_rms_speed_mean": 0.020771997475368245,
+        "final_extents": [
+          0.4082297167876456,
+          0.0194383549595305,
+          0.4082297167876429
+        ],
+        "final_height": 0.02971619173650958,
+        "min_floor_footprint_gap": 0.0,
+        "min_side_footprint_gap": 0.04588514160617663,
+        "max_spray_fraction": 0.0,
+        "final_liquid_vx": -1.8118839761882554e-16,
+        "final_solid_vx": null,
+        "max_momentum_change": 2.4767169780196023,
+        "max_ballistic_com_error": 0.10446149732333176,
+        "max_tangential_com_error": 1.6653345369377348e-15,
+        "max_speed": 1.280272419749707,
+        "cumulative_discarded_expansion_over_initial_volume": 0.1274793283317264,
+        "projection_particle_events": 1533664,
+        "native_records": 2000,
+        "native_max_residual_ratio": 0.9991812121429507,
+        "native_max_contact_residual": 0,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "snapshots": {
+          "0.1": {
+            "time": 0.1,
+            "rms_speed": 0.7236763712019154,
+            "width": 0.17458570611792867,
+            "height": 0.2023601582744814
+          },
+          "0.2": {
+            "time": 0.2,
+            "rms_speed": 0.7216141419107818,
+            "width": 0.2847922783791765,
+            "height": 0.09187190463463063
+          },
+          "0.3": {
+            "time": 0.3,
+            "rms_speed": 0.08940049610838074,
+            "width": 0.34806790450696007,
+            "height": 0.03936909454039217
+          },
+          "1.0": {
+            "time": 1.0,
+            "rms_speed": 0.020568952166145304,
+            "width": 0.4082297167876456,
+            "height": 0.02971619173650958
+          }
+        }
+      },
+      {
+        "case": {
+          "id": "column-halfdt-long",
+          "mode": 0,
+          "n": 32,
+          "dt": 0.00025,
+          "steps": 4000,
+          "stride": 8,
+          "transfer": 1,
+          "pic": 0.05,
+          "viscosity": 0
+        },
+        "status": {
+          "completed_steps": "4000",
+          "requested_steps": "4000",
+          "saved_frames": "501",
+          "particles": "1024",
+          "error": ""
+        },
+        "completed_time": 1.0,
+        "initial_volume": 0.00390625,
+        "final_volume_ratio": 0.9999899070741487,
+        "volume_ratio_range": [
+          0.9996515093807845,
+          1.0
+        ],
+        "final_rms_speed": 0.013510505902152319,
+        "late_rms_speed_mean": 0.013626131421498884,
+        "final_extents": [
+          0.36872908941102694,
+          0.022889232140670457,
+          0.3687290894110283
+        ],
+        "final_height": 0.034090921210297165,
+        "min_floor_footprint_gap": 0.0,
+        "min_side_footprint_gap": 0.06563545529448495,
+        "max_spray_fraction": 0.0,
+        "final_liquid_vx": 3.9168668308775523e-16,
+        "final_solid_vx": null,
+        "max_momentum_change": 2.173769729141353,
+        "max_ballistic_com_error": 0.10067497845759676,
+        "max_tangential_com_error": 1.609823385706477e-15,
+        "max_speed": 1.0925517498893504,
+        "cumulative_discarded_expansion_over_initial_volume": 0.13597264507642218,
+        "projection_particle_events": 3218136,
+        "native_records": 4000,
+        "native_max_residual_ratio": 0.9373633112545026,
+        "native_max_contact_residual": 0,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "snapshots": {
+          "0.1": {
+            "time": 0.1,
+            "rms_speed": 0.6475639127515921,
+            "width": 0.16332937861303115,
+            "height": 0.2045867238132561
+          },
+          "0.2": {
+            "time": 0.2,
+            "rms_speed": 0.5603421737508679,
+            "width": 0.2556633285596671,
+            "height": 0.11139034998867903
+          },
+          "0.3": {
+            "time": 0.3,
+            "rms_speed": 0.18114722721430745,
+            "width": 0.31496826157797075,
+            "height": 0.06570300660314188
+          },
+          "1.0": {
+            "time": 1.0,
+            "rms_speed": 0.013510505902152319,
+            "width": 0.36872908941102694,
+            "height": 0.034090921210297165
+          }
+        }
+      }
+    ],
+    "analysis_sha256": "1ee4a98d31be6bd7d80173698936ff680ebcdd4cf2c251e9f74e7af0cf59ec30",
+    "software": {
+      "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+      "numpy": "2.3.0",
+      "matplotlib": "3.10.3"
+    },
+    "raw_hashes_verified": true,
+    "volume_interpretation": "Represented volume is not occupied bounding-box volume. Cumulative discarded expansion is repeated projection activity, not cumulative loss of distinct material.",
+    "late_window": "Last 50ms available; incomplete runs are not compared as if they reached the requested end time."
+  }
+}

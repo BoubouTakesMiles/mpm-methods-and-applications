@@ -1,0 +1,21 @@
+{
+  "id": "liquid-solid-halfdt",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\liquid-solid-halfdt.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\liquid-solid-halfdt"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\liquid-solid-halfdt.bin": "8780935ce763a459028041ca5a6e6c484b322961bcb0faee97107c136c2c0af3",
+    "runs\\liquid-solid-halfdt.frames.csv": "890faeccaa44401c76bc622e6153568cd238023b18f507adaa704bbb877be0e1",
+    "runs\\liquid-solid-halfdt.log": "4379bd89f3faf2c1c9e75dfa63c1451731f8b42db170ae48c2a68a70ca3ac11f",
+    "runs\\liquid-solid-halfdt.mixed.jsonl": "2ea33229858fa22b823e1ea77d5580ab09e4c85228fcaba3d59e25c4307f503c",
+    "runs\\liquid-solid-halfdt.region-0.projection.jsonl": "6a8c889e42ad7b2efe9360b103c4a8f3a45258c90e73078302ce7f7e470f7cc4",
+    "runs\\liquid-solid-halfdt.region-512.projection.jsonl": "d30abedba19cd245018accb5f04c1dc0f2e29144533aac7802ededf393441877",
+    "runs\\liquid-solid-halfdt.regions.jsonl": "6acc4ebed7a8dc87cd3b852228cb481dcf9495ab9cf5199d92af27af8491e2c2",
+    "runs\\liquid-solid-halfdt.spray.jsonl": "2ceb825b77f12a3d09e03a62ee4bb01a5cea5567317f44b3a9aa4b98c4e8b68f",
+    "runs\\liquid-solid-halfdt.status.txt": "6c68a21e7852571937d980a496bce2cef0e8841671de1cf7da469e8489588ba7",
+    "runs\\liquid-solid-halfdt.steps.csv": "53d1a779aeb0682dd5647c82f7ff41997cb560087d52e70c6cf925956cc99e71"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "03_liquid_motion/viscosity-0",
+  "name": "viscosity-0",
+  "unit": "03_liquid_motion",
+  "path": "experiments/showcases/03_liquid_motion/cases/viscosity-0",
+  "role": "main",
+  "report_locator": "Part II, Liquid motion, viscosity and interaction; Appendix A liquid comparison images",
+  "inclusion_reason": "Four viscosity showcases; wall and solid contact; liquid checks named or illustrated in Appendix A.",
+  "build": "liquid_check",
+  "command": [
+    "{root}/software/builds/liquid_check/original.exe",
+    "{root}/experiments/showcases/03_liquid_motion/cases/viscosity-0/inputs/viscosity-0.txt",
+    "{output}/viscosity-0"
+  ],
+  "environment": {},
+  "output_prefix": "viscosity-0",
+  "inputs": [
+    "experiments/showcases/03_liquid_motion/cases/viscosity-0/inputs/viscosity-0.txt"
+  ],
+  "raw": [
+    "experiments/showcases/03_liquid_motion/cases/viscosity-0/raw/viscosity-0.bin",
+    "experiments/showcases/03_liquid_motion/cases/viscosity-0/raw/viscosity-0.connection.jsonl",
+    "experiments/showcases/03_liquid_motion/cases/viscosity-0/raw/viscosity-0.frames.csv",
+    "experiments/showcases/03_liquid_motion/cases/viscosity-0/raw/viscosity-0.log",
+    "experiments/showcases/03_liquid_motion/cases/viscosity-0/raw/viscosity-0.projection.jsonl",
+    "experiments/showcases/03_liquid_motion/cases/viscosity-0/raw/viscosity-0.regions.jsonl",
+    "experiments/showcases/03_liquid_motion/cases/viscosity-0/raw/viscosity-0.spray.jsonl",
+    "experiments/showcases/03_liquid_motion/cases/viscosity-0/raw/viscosity-0.status.txt",
+    "experiments/showcases/03_liquid_motion/cases/viscosity-0/raw/viscosity-0.steps.csv"
+  ],
+  "fields": 38,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/03_liquid_motion/cases/viscosity-0/record.json"
+}

@@ -1,0 +1,36 @@
+{
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\bridge-supports\\scene.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\bridge-supports\\inputs\\unbraced-rigid.particles.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\bridge-supports\\runs\\unbraced-load300\\simulation",
+    ".0005",
+    "4000",
+    "40",
+    "300",
+    "416666.6666666667",
+    "555555.5555555556",
+    ".02"
+  ],
+  "case": "unbraced-rigid",
+  "arguments": [
+    ".0005",
+    "4000",
+    "40",
+    "300",
+    "416666.6666666667",
+    "555555.5555555556",
+    ".02"
+  ],
+  "start_utc": "2026-11-26T03:43:47Z",
+  "executable_sha256": "eadbc5fdf753af58ca5aa602befd7d35a8b1d79617b54f6ab6543c95c36ef40f",
+  "driver_sha256": "a6f6a57d767d5b5645906ca4d5b46bee8fd789de5cc057a37afa58340c3dd6ae",
+  "input_sha256": "a37ee9bfc52cb2a43df8db7a47bb7d08bc6ead4e4be0f0f4c08c7f43e420dc1f",
+  "boundary_geometry": {
+    "type": "plane",
+    "height_y": 0.28125,
+    "sticky": true,
+    "description": "Stationary rigid foundation slab; no fixed deformable particles"
+  },
+  "exit_code": 1,
+  "wall_seconds": 2388.389616499997
+}

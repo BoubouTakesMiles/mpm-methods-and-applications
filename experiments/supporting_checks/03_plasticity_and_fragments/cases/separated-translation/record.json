@@ -1,0 +1,22 @@
+{
+  "id": "separated-translation",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\separated-translation.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\separated-translation"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\separated-translation.bin": "c27bfab57d1187b5b61f943de68e25b2d0d7f035635303461909e75ba9c00887",
+    "runs\\separated-translation.frames.csv": "a33d494b5e6cdb28dd273e421c2fde4de5e44687860cd3f266d1c87692bb497e",
+    "runs\\separated-translation.labels.bin": "8e4558b726d56f72771ebef3f9469d8ff188ae2d41a5624df77e43008b0826ea",
+    "runs\\separated-translation.log": "023ab4fe2a19253682b2c21c56d18b4f8ad54efa752b7dfd316c77bf0bbe8147",
+    "runs\\separated-translation.mixed.jsonl": "f35b435f210a7431f0b7516f83f3b00d6600a8cb919dcff4e84cc9e76b0312be",
+    "runs\\separated-translation.region-0.projection.jsonl": "9d2824bea258c1a3714f3da12e5d19fa3763ffac90d70ee7813b81c3df79dc0c",
+    "runs\\separated-translation.region-256.projection.jsonl": "9d2824bea258c1a3714f3da12e5d19fa3763ffac90d70ee7813b81c3df79dc0c",
+    "runs\\separated-translation.regions.jsonl": "6acc4ebed7a8dc87cd3b852228cb481dcf9495ab9cf5199d92af27af8491e2c2",
+    "runs\\separated-translation.spray.jsonl": "25d186b5c2ec1a0ec0d595e0931e9fd8ff58a3dfa6a0c03ffd86a892e3d57d1a",
+    "runs\\separated-translation.status.txt": "6a5ee6c05e42d1c45b38e3c0c6d65d504eaff7a900779915ea834762b822499f",
+    "runs\\separated-translation.steps.csv": "15753c90fc6677b9edf8177c79eab0679228c295a4f48ee096597dd6af973e5c"
+  }
+}

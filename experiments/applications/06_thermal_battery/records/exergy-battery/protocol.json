@@ -1,0 +1,100 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\exergy-battery\\protocol.json",
+  "source_sha256": "9a48f44dd3930217d639796c5a307cb0e0f6ff2ac1960795993d09e98b45af84",
+  "selection": [
+    "hotter-fine-grid",
+    "hotter-half-dt",
+    "hotter-pilot",
+    "hotter-refined",
+    "hotter-refined-half-dt",
+    "moderate-fine-grid",
+    "moderate-half-dt",
+    "moderate-pilot",
+    "moderate-refined",
+    "moderate-refined-half-dt"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "purpose": "Compare charging speed and thermal exergy for moderate and hotter walls; method-first demonstration",
+    "geometry": {
+      "lower_m": [
+        0.375,
+        0.25,
+        0.4375
+      ],
+      "upper_m": [
+        0.625,
+        0.375,
+        0.5625
+      ],
+      "heated_face": "bottom y=0.25 m",
+      "other_boundaries": "adiabatic",
+      "particle_count": 1024,
+      "mass_kg": 3.90625,
+      "spacing_m": 0.015625
+    },
+    "model": {
+      "mode": "existing heat-only MPM mode; stationary particles, no flow or mechanical work",
+      "source": "melt-channel/snapshot/src, unchanged",
+      "thermal_grid": 32,
+      "beta": 1,
+      "cp_J_kg_K": 1000,
+      "latent_J_kg": 20000,
+      "melting_K": 300,
+      "conductivity_W_m_K": 3000,
+      "density_kg_m3": 1000,
+      "initial_temperature_K": 290,
+      "reference_environment_K": 290,
+      "reference_volume": "fixed",
+      "material": "illustrative parameters; not a calibrated PCM"
+    },
+    "comparison": {
+      "wall_temperatures_K": [
+        320,
+        360
+      ],
+      "target_energy_increase_J_kg": 25000,
+      "endpoint": "same increase in particle thermal energy; final step shortened to target",
+      "hold_s": 0,
+      "notes": "Same energy does not imply same melt fraction or exergy. Both final states are retained in the comparison."
+    },
+    "analysis": {
+      "entropy": "cp*ln(T/T0) below melt; cp*ln(Tm/T0)+e/Tm in the latent interval; cp*ln(Tm/T0)+L/Tm+cp*ln(T/Tm) above melt",
+      "thermal_exergy": "sum mass * ((e-e0)-T0*(s-s0)); fixed volume",
+      "heat_exergy": "(1-T0/Twall) * cumulative boundary heat",
+      "destroyed": "heat_exergy - stored_exergy; includes discretisation effects, not claimed wholly physical",
+      "checks": [
+        "boundary heat versus particle energy",
+        "thermal solver residual",
+        "nonnegative total entropy generation",
+        "time step and thermal grid sensitivity"
+      ]
+    },
+    "status": "Executed and analysed",
+    "randomness": "None; regular deterministic lattice",
+    "primary_cases": [
+      "moderate-refined",
+      "hotter-refined"
+    ],
+    "primary_numerics": {
+      "thermal_grid": 64,
+      "particles": 8192,
+      "spacing_m": 0.0078125,
+      "dt_s": 0.001,
+      "thermal_transfer_beta": 1
+    },
+    "case_registry": [
+      "hotter-fine-grid",
+      "hotter-half-dt",
+      "hotter-pilot",
+      "hotter-refined",
+      "hotter-refined-half-dt",
+      "moderate-fine-grid",
+      "moderate-half-dt",
+      "moderate-pilot",
+      "moderate-refined",
+      "moderate-refined-half-dt"
+    ],
+    "selection": "Use the matched grid-and-particle refinement at 2 particles per grid cell per axis; preserve all coarse, mixed-resolution and half-step runs."
+  }
+}

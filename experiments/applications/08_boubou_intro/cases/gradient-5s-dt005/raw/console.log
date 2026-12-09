@@ -1,0 +1,2 @@
+step=0 time=0 liquid=0 phase=0 Tmin=290 Tmax=290 wall=0
+GPU state/stencil validation failed: 2

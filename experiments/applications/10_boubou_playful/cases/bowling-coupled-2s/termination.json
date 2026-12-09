@@ -1,0 +1,7 @@
+{
+  "stopped_by": "AM",
+  "reason": "Repeated contact-position consistency failures at time zero. Attempted time steps 0.0025, 0.00125 and 0.000625 s were rejected; retries were too slow for the requested inexpensive presentation scene.",
+  "method": "Stopped only the exact verified software-coupled/solver.exe process, PID 29660, after checking its executable path and bowling-coupled-2s command line.",
+  "saved_result": "Initial frame only; no successful bowling motion is claimed.",
+  "raw_data_policy": "Original saved frame, logs and status file preserved without alteration. The last status file predates the forced termination."
+}

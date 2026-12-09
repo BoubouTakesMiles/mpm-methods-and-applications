@@ -1,0 +1,162 @@
+{
+  "case": "bowling-coupled-2s",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\boubou-intro\\playful-20261207\\software-coupled\\solver.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\boubou-intro\\playful-20261207\\cases\\bowling-coupled-2s\\inputs\\boubou.particles.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\boubou-intro\\playful-20261207\\cases\\bowling-coupled-2s\\raw\\simulation",
+    "2.0",
+    "0.0025",
+    "50000",
+    "1",
+    "bowling"
+  ],
+  "status": "stopped_or_failed",
+  "started_utc": "2026-12-07T11:24:59Z",
+  "particle_count": 9950,
+  "executable_sha256": "9c8e02deeebfbfb9f41c5389b2da7c4c8b7bb120c7d9ccb0b05dde833c0e84ac",
+  "input_sha256": "7ea8fad92ad5e9b8d54cc397ffbcecd05e731a03d906b7e8d263533de7dbfc12",
+  "source_hashes": {
+    "source/scene.cu": "70fc52fda02b41c64c103711655037140a1a2cc9385c24a09139297e5b5b13a2",
+    "source/snapshot/src/averaged_bulk.cuh": "08add8edba4dd75a1023fc0733d851c736dcaba12901e207eac42192c8fa3f67",
+    "source/snapshot/src/connect.cuh": "8eda646003ab587af62f7e6cbb3d871c61089c6ab8f2449c2e660e229abd600f",
+    "source/snapshot/src/contact_fallback.hpp": "e803ed6d4fc64fe840735a2d2d69747fc2d0f5fb804df51801a4081a4db9ff70",
+    "source/snapshot/src/contact_precise.cuh": "94a6177420ae7c816065d5e69ce6689350948e2ce099d84df228c0c8ba6f7ec7",
+    "source/snapshot/src/contact_primal.hpp": "6708f933d05b8406d8ed77a5dafd26f9cd4a154f46f72bcbf6c54a43a5045744",
+    "source/snapshot/src/coupled_variational.cuh": "2c858f2a967522df33f62b45efb40cc53b990a5cc9aeda873a8a3d73976ac16a",
+    "source/snapshot/src/followup_diagnostics.cuh": "e5e116a6cd0011761f6c6b6e6e13351d9d5efa69fcfc49a262cd692977b92822",
+    "source/snapshot/src/followup_diagnostics.inl": "cb576f3749ea625ec4864f15be9058254d67b3e886ef6acea727f2927e97224a",
+    "source/snapshot/src/integrated_kernels.cuh": "c4307463e454ae83b73d05e0e05da509ee80090c48c4d693f871f5ffab59cf76",
+    "source/snapshot/src/integrated_mixed.cuh": "4410be24ede4c8a292cb969f8b7e4502e51efa512c85f442d822b9d12919369c",
+    "source/snapshot/src/mpm_core.cuh": "2996829530abf0415f8d0fbaec80f13bc10512c3bcc53711052e6aa4dc6d8b40",
+    "source/snapshot/src/objects.cuh": "42f0e1936c4728e655e10f242eff431d98a5cd8ab86cb626b13fcaf569fb069a",
+    "source/snapshot/src/particle_bulk.cuh": "7b1f8212ae53fc30b690dfeb41d421ba25bb364c9845c95c7e703506aa4f72bc",
+    "source/snapshot/src/phase_contact.cuh": "9ac45516e1eef140f066e6b664b9d60f1fbfa531c817575372cf8ce344354875",
+    "source/snapshot/src/pressure_boundary.cuh": "a9b782934d924bff318d1bfa4c2f640f9a1f6f99ef08509a70dee745af13f0a7",
+    "source/snapshot/src/progress.hpp": "1da3a75c1a9c9247a664e1a031734ddf1fdc70f7df49ea35e60eb93e3a909c43",
+    "source/snapshot/src/reference_svd.cuh": "eb342530ffe0ef3e6c56b2266c908a2f5531f40c3b00fcdd614c72169745c897",
+    "source/snapshot/src/region_transfer.cuh": "513c7b7fb7dac85b6dd2b3758fdb9694bde5280ddd7a05d316297a98d60c90ec",
+    "source/snapshot/src/simultaneous_contact.cuh": "93e927fc243d213f357a92f851b53566a9a88b62e0e67788429cb32e2e2fc57d",
+    "source/snapshot/src/solid_wall.cuh": "3c13eda64c655ca9428b8b57194eab6aa50526db3f14990126a22e708ccd7556",
+    "source/snapshot/src/spray.cuh": "e94b3d3e6022c2960fdfc062cb7ec79e77dcb480ffad7c8582ee16e7ced66cd2"
+  },
+  "parameters": {
+    "kind": "bowling",
+    "word": "BOUBOU",
+    "particle_count": 9950,
+    "particle_spacing_m": 0.005405405405405406,
+    "duration_s": 2.0,
+    "floor_y_m": 0.1875,
+    "heat_transfer": false,
+    "purely_elastic": true,
+    "density_kg_m3": 1000,
+    "shear_modulus_Pa": 50000,
+    "bulk_modulus_Pa": 250000,
+    "mechanical_grid": 64,
+    "transfer": "99.5% FLIP / 0.5% PIC",
+    "dt_cap_s": 0.0025,
+    "output_interval_s": 0.025,
+    "retaining_planes": {
+      "x": [
+        0.05,
+        0.95
+      ],
+      "z": [
+        0.07,
+        0.94
+      ]
+    },
+    "walls_visible": false,
+    "material": "Firmer version of the same elastic model; user approved after soft O letters flattened in the setup check",
+    "random_seed": "Not applicable: deterministic existing lattice and prescribed initial state",
+    "pin_layout": {
+      "rows": [
+        1,
+        2,
+        3
+      ],
+      "labels_front_to_back": [
+        "B",
+        "O",
+        "U",
+        "B",
+        "O",
+        "U"
+      ],
+      "centers_xz_m": [
+        [
+          0.5,
+          0.64
+        ],
+        [
+          0.42,
+          0.48
+        ],
+        [
+          0.58,
+          0.48
+        ],
+        [
+          0.34,
+          0.32
+        ],
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.66,
+          0.32
+        ]
+      ]
+    },
+    "ball": {
+      "model": "Rigid sphere on prescribed path, approved by user",
+      "radius_m": 0.06,
+      "initial_center_m": [
+        0.5,
+        0.2475,
+        0.83
+      ],
+      "velocity_m_s": [
+        0,
+        0,
+        -0.44
+      ],
+      "motion_start_s": 0.1,
+      "motion_end_s": 1.6,
+      "dynamic_back_reaction": false
+    },
+    "camera": {
+      "position": [
+        0.98,
+        0.8,
+        1.32
+      ],
+      "focal": [
+        0.5,
+        0.235,
+        0.47
+      ],
+      "parallel_scale": 0.39
+    },
+    "input_columns": [
+      "x",
+      "y",
+      "z",
+      "reference_volume",
+      "mass",
+      "letter_label",
+      "vx",
+      "vy",
+      "vz",
+      "omega_x",
+      "omega_y",
+      "omega_z"
+    ],
+    "solid_wall_contact": true,
+    "contact_method": "User-approved existing coupled solid-wall contact mode. Ball and floor constraints are enforced together on the grid, with the particle sweep retained as a consistency guard. No restitution kick."
+  },
+  "environment": {},
+  "exit_code": 4294967295,
+  "wall_seconds": 188.9059926000191
+}

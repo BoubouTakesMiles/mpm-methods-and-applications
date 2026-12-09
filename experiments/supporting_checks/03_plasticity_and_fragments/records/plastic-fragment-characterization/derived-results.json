@@ -1,0 +1,971 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\derived\\results.json",
+  "source_sha256": "b3b21c90cf9af125ac0229a9b3077d43940d16aa71c0c397f53e0d0b2238f119",
+  "selection": [
+    "plastic-1.19",
+    "plastic-1.21",
+    "plastic-0.81",
+    "plastic-0.79",
+    "plastic-1.35-halfdt",
+    "plastic-0.65-halfdt",
+    "split-disabled",
+    "split-rotated",
+    "split-threshold03",
+    "split-halfdt",
+    "separated-translation"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "cases": [
+      {
+        "case": {
+          "id": "plastic-1.19",
+          "mode": 0,
+          "n": 32,
+          "np": 8,
+          "stretch": 1.19,
+          "dt": 0.0001,
+          "steps": 800,
+          "stride": 4,
+          "brittle": 0,
+          "angle": 0,
+          "threshold": 0.0075,
+          "gap": 0
+        },
+        "status": {
+          "completed_steps": "800",
+          "loaded_increments": "200",
+          "requested_steps": "800",
+          "saved_frames": "242",
+          "particles": "512",
+          "error": ""
+        },
+        "first_saved_irreversible_loading_stretch": null,
+        "release_Fp_xx_minus1": 0.0,
+        "final_Fp_xx_minus1": 0.0,
+        "max_Fp_change": 0.0,
+        "final_yielded_fraction": 0.0,
+        "final_axial_strain": -0.007095983177854759,
+        "late_axial_strain_mean": 0.0019124377363966016,
+        "late_axial_strain_range": [
+          -0.029928065806805737,
+          0.033143240838746646
+        ],
+        "final_rms_speed": 0.6084603754753961,
+        "max_com_drift": 1.683736582170148e-15,
+        "volume_range": [
+          0.9797602244316452,
+          1.0235742210754553
+        ],
+        "max_Fp_det_error": 0.0,
+        "max_momentum": 1.5631370793104675e-14,
+        "first_split": null,
+        "final_brittle": null,
+        "final_saved_groups": 1,
+        "initial_half_separation": 0.0625,
+        "final_half_separation": 0.062083394342756726,
+        "final_half_velocities": [
+          0.4486595668598182,
+          -0.4486595668598169
+        ],
+        "final_half_velocity_dispersion": 0.4110092719012809,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true
+      },
+      {
+        "case": {
+          "id": "plastic-1.21",
+          "mode": 0,
+          "n": 32,
+          "np": 8,
+          "stretch": 1.21,
+          "dt": 0.0001,
+          "steps": 800,
+          "stride": 4,
+          "brittle": 0,
+          "angle": 0,
+          "threshold": 0.0075,
+          "gap": 0
+        },
+        "status": {
+          "completed_steps": "800",
+          "loaded_increments": "200",
+          "requested_steps": "800",
+          "saved_frames": "242",
+          "particles": "512",
+          "error": ""
+        },
+        "first_saved_irreversible_loading_stretch": 1.20475,
+        "release_Fp_xx_minus1": 0.00789556273338432,
+        "final_Fp_xx_minus1": 0.008187915563458326,
+        "max_Fp_change": 0.010013652139262228,
+        "final_yielded_fraction": 1.0,
+        "final_axial_strain": 0.004995118034750723,
+        "late_axial_strain_mean": 0.010618185013913173,
+        "late_axial_strain_range": [
+          -0.022518717689345658,
+          0.042850125643729475
+        ],
+        "final_rms_speed": 0.6580553640216296,
+        "max_com_drift": 1.787596980229968e-15,
+        "volume_range": [
+          0.9783820898422646,
+          1.0258362739048377
+        ],
+        "max_Fp_det_error": 4.440892098500626e-16,
+        "max_momentum": 1.2946139432589108e-14,
+        "first_split": null,
+        "final_brittle": null,
+        "final_saved_groups": 1,
+        "initial_half_separation": 0.0625,
+        "final_half_separation": 0.0628456327417033,
+        "final_half_velocities": [
+          0.48833708194246483,
+          -0.48833708194245584
+        ],
+        "final_half_velocity_dispersion": 0.4410938182717618,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true
+      },
+      {
+        "case": {
+          "id": "plastic-0.81",
+          "mode": 0,
+          "n": 32,
+          "np": 8,
+          "stretch": 0.81,
+          "dt": 0.0001,
+          "steps": 800,
+          "stride": 4,
+          "brittle": 0,
+          "angle": 0,
+          "threshold": 0.0075,
+          "gap": 0
+        },
+        "status": {
+          "completed_steps": "800",
+          "loaded_increments": "200",
+          "requested_steps": "800",
+          "saved_frames": "242",
+          "particles": "512",
+          "error": ""
+        },
+        "first_saved_irreversible_loading_stretch": null,
+        "release_Fp_xx_minus1": 0.0,
+        "final_Fp_xx_minus1": 0.003865673729671837,
+        "max_Fp_change": 0.022185123053507415,
+        "final_yielded_fraction": 0.296875,
+        "final_axial_strain": 0.009289036241574511,
+        "late_axial_strain_mean": 0.003150275408882509,
+        "late_axial_strain_range": [
+          -0.02918928689163469,
+          0.036657372217477224
+        ],
+        "final_rms_speed": 0.661390872856346,
+        "max_com_drift": 2.3001988486260516e-15,
+        "volume_range": [
+          0.9756109185249562,
+          1.0286016478654778
+        ],
+        "max_Fp_det_error": 6.661338147750939e-16,
+        "max_momentum": 1.5210630472216406e-14,
+        "first_split": null,
+        "final_brittle": null,
+        "final_saved_groups": 1,
+        "initial_half_separation": 0.0625,
+        "final_half_separation": 0.06312843948156721,
+        "final_half_velocities": [
+          -0.46928464863248437,
+          0.46928464863248337
+        ],
+        "final_half_velocity_dispersion": 0.4660577273853161,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true
+      },
+      {
+        "case": {
+          "id": "plastic-0.79",
+          "mode": 0,
+          "n": 32,
+          "np": 8,
+          "stretch": 0.79,
+          "dt": 0.0001,
+          "steps": 800,
+          "stride": 4,
+          "brittle": 0,
+          "angle": 0,
+          "threshold": 0.0075,
+          "gap": 0
+        },
+        "status": {
+          "completed_steps": "800",
+          "loaded_increments": "200",
+          "requested_steps": "800",
+          "saved_frames": "242",
+          "particles": "512",
+          "error": ""
+        },
+        "first_saved_irreversible_loading_stretch": 0.79525,
+        "release_Fp_xx_minus1": -0.011844424001882348,
+        "final_Fp_xx_minus1": -0.004646633346676254,
+        "max_Fp_change": 0.019180952161327324,
+        "final_yielded_fraction": 1.0,
+        "final_axial_strain": 0.005607288108718356,
+        "late_axial_strain_mean": -0.0036368741802733574,
+        "late_axial_strain_range": [
+          -0.03698359033114251,
+          0.030136553073057737
+        ],
+        "final_rms_speed": 0.6443757290954321,
+        "max_com_drift": 2.554116267445248e-15,
+        "volume_range": [
+          0.9746974862631782,
+          1.0298321687131708
+        ],
+        "max_Fp_det_error": 8.881784197001252e-16,
+        "max_momentum": 1.5301991664056253e-14,
+        "first_split": null,
+        "final_brittle": null,
+        "final_saved_groups": 1,
+        "initial_half_separation": 0.0625,
+        "final_half_separation": 0.06293473740846339,
+        "final_half_velocities": [
+          -0.45610634440637615,
+          0.4561063444063836
+        ],
+        "final_half_velocity_dispersion": 0.45517807816229344,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true
+      },
+      {
+        "case": {
+          "id": "plastic-1.35-halfdt",
+          "mode": 0,
+          "n": 32,
+          "np": 8,
+          "stretch": 1.35,
+          "dt": 5e-05,
+          "steps": 1600,
+          "stride": 8,
+          "brittle": 0,
+          "angle": 0,
+          "threshold": 0.0075,
+          "gap": 0
+        },
+        "status": {
+          "completed_steps": "1600",
+          "loaded_increments": "200",
+          "requested_steps": "1600",
+          "saved_frames": "242",
+          "particles": "512",
+          "error": ""
+        },
+        "first_saved_irreversible_loading_stretch": 1.20125,
+        "release_Fp_xx_minus1": 0.12427012273022653,
+        "final_Fp_xx_minus1": 0.12804067866590207,
+        "max_Fp_change": 0.16490535471682802,
+        "final_yielded_fraction": 1.0,
+        "final_axial_strain": 0.1371258872417649,
+        "late_axial_strain_mean": 0.12876017049809346,
+        "late_axial_strain_range": [
+          0.057986768822456014,
+          0.21265714909311462
+        ],
+        "final_rms_speed": 1.778235714072621,
+        "max_com_drift": 2.1535178908206137e-15,
+        "volume_range": [
+          0.9686858185256504,
+          1.0430128385268704
+        ],
+        "max_Fp_det_error": 7.771561172376096e-16,
+        "max_momentum": 2.0879916180769642e-14,
+        "first_split": null,
+        "final_brittle": null,
+        "final_saved_groups": 1,
+        "initial_half_separation": 0.0625,
+        "final_half_separation": 0.07110965144571874,
+        "final_half_velocities": [
+          -1.3429269771642867,
+          1.3429269771642827
+        ],
+        "final_half_velocity_dispersion": 1.1656197445169518,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true
+      },
+      {
+        "case": {
+          "id": "plastic-0.65-halfdt",
+          "mode": 0,
+          "n": 32,
+          "np": 8,
+          "stretch": 0.65,
+          "dt": 5e-05,
+          "steps": 1600,
+          "stride": 8,
+          "brittle": 0,
+          "angle": 0,
+          "threshold": 0.0075,
+          "gap": 0
+        },
+        "status": {
+          "completed_steps": "1600",
+          "loaded_increments": "200",
+          "requested_steps": "1600",
+          "saved_frames": "242",
+          "particles": "512",
+          "error": ""
+        },
+        "first_saved_irreversible_loading_stretch": 0.79875,
+        "release_Fp_xx_minus1": -0.18640844771607934,
+        "final_Fp_xx_minus1": -0.18708465876251879,
+        "max_Fp_change": 0.24264956403950474,
+        "final_yielded_fraction": 1.0,
+        "final_axial_strain": -0.2012277932135994,
+        "late_axial_strain_mean": -0.17840206091880317,
+        "late_axial_strain_range": [
+          -0.24394316589613063,
+          -0.1213298224811693
+        ],
+        "final_rms_speed": 1.987042465072485,
+        "max_com_drift": 2.2766340650914737e-15,
+        "volume_range": [
+          0.9548083398703145,
+          1.050696012204054
+        ],
+        "max_Fp_det_error": 6.661338147750939e-16,
+        "max_momentum": 2.0056911707447013e-14,
+        "first_split": null,
+        "final_brittle": null,
+        "final_saved_groups": 1,
+        "initial_half_separation": 0.0625,
+        "final_half_separation": 0.04992670170396557,
+        "final_half_velocities": [
+          1.2185055715645647,
+          -1.2185055715645474
+        ],
+        "final_half_velocity_dispersion": 1.5695801763743933,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true
+      },
+      {
+        "case": {
+          "id": "split-disabled",
+          "mode": 1,
+          "n": 32,
+          "np": 8,
+          "stretch": 1.0,
+          "dt": 0.0001,
+          "steps": 200,
+          "stride": 1,
+          "brittle": 0,
+          "angle": 0,
+          "threshold": 0.0075,
+          "gap": 0
+        },
+        "status": {
+          "completed_steps": "200",
+          "loaded_increments": "0",
+          "requested_steps": "200",
+          "saved_frames": "201",
+          "particles": "512",
+          "error": ""
+        },
+        "first_saved_irreversible_loading_stretch": null,
+        "release_Fp_xx_minus1": 0.0,
+        "final_Fp_xx_minus1": 0.0,
+        "max_Fp_change": 0.0,
+        "final_yielded_fraction": 0.0,
+        "final_axial_strain": 0.010149734524043774,
+        "late_axial_strain_mean": 0.002031423290626531,
+        "late_axial_strain_range": [
+          -0.014646799738841865,
+          0.019795995272143374
+        ],
+        "final_rms_speed": 0.1422145388956968,
+        "max_com_drift": 2.2239127899237465e-15,
+        "volume_range": [
+          0.99503420952307,
+          1.0093842867183613
+        ],
+        "max_Fp_det_error": 0.0,
+        "max_momentum": 2.1657216703829455e-15,
+        "first_split": null,
+        "final_brittle": null,
+        "final_saved_groups": 1,
+        "initial_half_separation": 0.0625,
+        "final_half_separation": 0.06314559507829809,
+        "final_half_velocities": [
+          0.09660534783343785,
+          -0.096605347833438
+        ],
+        "final_half_velocity_dispersion": 0.10436657435834581,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "final_fragment_stats": [
+          {
+            "group": 0,
+            "particles": 512,
+            "centre": [
+              0.5000000000000011,
+              0.5000000000000001,
+              0.5000000000000001
+            ],
+            "mean_velocity": [
+              1.6371452804531117e-17,
+              -2.504235967898394e-16,
+              -6.772197819887582e-16
+            ],
+            "axial_velocity": 1.6371452804531117e-17,
+            "internal_rms_speed": 0.1422145388956968
+          }
+        ],
+        "last_break_time": null
+      },
+      {
+        "case": {
+          "id": "split-rotated",
+          "mode": 1,
+          "n": 32,
+          "np": 8,
+          "stretch": 1.0,
+          "dt": 0.0001,
+          "steps": 200,
+          "stride": 1,
+          "brittle": 1,
+          "angle": 0.7853981633974483,
+          "threshold": 0.0075,
+          "gap": 0
+        },
+        "status": {
+          "completed_steps": "200",
+          "loaded_increments": "0",
+          "requested_steps": "200",
+          "saved_frames": "201",
+          "particles": "512",
+          "error": ""
+        },
+        "first_saved_irreversible_loading_stretch": null,
+        "release_Fp_xx_minus1": 0.0,
+        "final_Fp_xx_minus1": 0.0,
+        "max_Fp_change": 0.0,
+        "final_yielded_fraction": 0.0,
+        "final_axial_strain": -0.04495659880247338,
+        "late_axial_strain_mean": -0.1682058286430951,
+        "late_axial_strain_range": [
+          -0.29146832408156587,
+          -0.04495659880247338
+        ],
+        "final_rms_speed": 0.6470956073448149,
+        "max_com_drift": 2.240478477256787e-15,
+        "volume_range": [
+          0.9971662742418577,
+          1.0056321076548274
+        ],
+        "max_Fp_det_error": 0.0,
+        "max_momentum": 1.3880729734413124e-15,
+        "first_split": {
+          "time": 0.00030000000000000003,
+          "links": 1344,
+          "broken": 64,
+          "new_broken": 64,
+          "sizes": [
+            256,
+            256
+          ]
+        },
+        "final_brittle": {
+          "time": 0.0199,
+          "links": 1344,
+          "broken": 320,
+          "new_broken": 0,
+          "sizes": [
+            128,
+            64,
+            64,
+            64,
+            64,
+            128
+          ]
+        },
+        "final_saved_groups": 6,
+        "initial_half_separation": 0.062499999999999445,
+        "final_half_separation": 0.08679320256131258,
+        "final_half_velocities": [
+          -0.6080356391848731,
+          0.6080356391848727
+        ],
+        "final_half_velocity_dispersion": 0.22141677110372235,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "final_fragment_stats": [
+          {
+            "group": 0,
+            "particles": 128,
+            "centre": [
+              0.4557046508250653,
+              0.45570465082506545,
+              0.49999999999999994
+            ],
+            "mean_velocity": [
+              -0.5578768838061662,
+              -0.5578768838061661,
+              -3.0335976786144414e-16
+            ],
+            "axial_velocity": -0.7889570552131195,
+            "internal_rms_speed": 0.05668611159544716
+          },
+          {
+            "group": 1,
+            "particles": 64,
+            "centre": [
+              0.4750033805955621,
+              0.4750033805955619,
+              0.5000000000000001
+            ],
+            "mean_velocity": [
+              -0.4217817758246852,
+              -0.4217817758246833,
+              -1.6085223430994944e-15
+            ],
+            "axial_velocity": -0.596489507733077,
+            "internal_rms_speed": 0.027914330065004222
+          },
+          {
+            "group": 2,
+            "particles": 64,
+            "centre": [
+              0.49084319357030365,
+              0.4908431935703036,
+              0.5
+            ],
+            "mean_velocity": [
+              -0.1822489512458662,
+              -0.18224895124586493,
+              -8.453524338869478e-16
+            ],
+            "axial_velocity": -0.25773893858017605,
+            "internal_rms_speed": 0.02427955156136057
+          },
+          {
+            "group": 3,
+            "particles": 64,
+            "centre": [
+              0.5091568064296962,
+              0.5091568064296965,
+              0.49999999999999994
+            ],
+            "mean_velocity": [
+              0.1822489512458647,
+              0.1822489512458665,
+              9.059051252202632e-16
+            ],
+            "axial_velocity": 0.25773893858017616,
+            "internal_rms_speed": 0.024279551561360198
+          },
+          {
+            "group": 4,
+            "particles": 64,
+            "centre": [
+              0.5249966194044379,
+              0.5249966194044378,
+              0.5000000000000002
+            ],
+            "mean_velocity": [
+              0.4217817758246828,
+              0.4217817758246804,
+              5.798313218452478e-16
+            ],
+            "axial_velocity": 0.5964895077330732,
+            "internal_rms_speed": 0.02791433006500194
+          },
+          {
+            "group": 5,
+            "particles": 128,
+            "centre": [
+              0.5442953491749346,
+              0.5442953491749345,
+              0.5000000000000001
+            ],
+            "mean_velocity": [
+              0.5578768838061672,
+              0.557876883806167,
+              9.64939933512099e-17
+            ],
+            "axial_velocity": 0.7889570552131209,
+            "internal_rms_speed": 0.05668611159544933
+          }
+        ],
+        "last_break_time": 0.0006000000000000001
+      },
+      {
+        "case": {
+          "id": "split-threshold03",
+          "mode": 1,
+          "n": 32,
+          "np": 8,
+          "stretch": 1.0,
+          "dt": 0.0001,
+          "steps": 200,
+          "stride": 1,
+          "brittle": 1,
+          "angle": 0,
+          "threshold": 0.03,
+          "gap": 0
+        },
+        "status": {
+          "completed_steps": "200",
+          "loaded_increments": "0",
+          "requested_steps": "200",
+          "saved_frames": "201",
+          "particles": "512",
+          "error": ""
+        },
+        "first_saved_irreversible_loading_stretch": null,
+        "release_Fp_xx_minus1": 0.0,
+        "final_Fp_xx_minus1": 0.0,
+        "max_Fp_change": 0.0,
+        "final_yielded_fraction": 0.0,
+        "final_axial_strain": 0.010149734524043774,
+        "late_axial_strain_mean": 0.002031423290626527,
+        "late_axial_strain_range": [
+          -0.014646799738841754,
+          0.019795995272143374
+        ],
+        "final_rms_speed": 0.14221453889569707,
+        "max_com_drift": 2.2239127899237465e-15,
+        "volume_range": [
+          0.99503420952307,
+          1.0093842867183613
+        ],
+        "max_Fp_det_error": 0.0,
+        "max_momentum": 2.59420002531942e-15,
+        "first_split": null,
+        "final_brittle": {
+          "time": 0.0199,
+          "links": 1344,
+          "broken": 0,
+          "new_broken": 0,
+          "sizes": [
+            512
+          ]
+        },
+        "final_saved_groups": 1,
+        "initial_half_separation": 0.0625,
+        "final_half_separation": 0.06314559507829814,
+        "final_half_velocities": [
+          0.09660534783343738,
+          -0.09660534783343863
+        ],
+        "final_half_velocity_dispersion": 0.10436657435834609,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "final_fragment_stats": [
+          {
+            "group": 0,
+            "particles": 512,
+            "centre": [
+              0.5000000000000011,
+              0.5000000000000001,
+              0.5000000000000001
+            ],
+            "mean_velocity": [
+              -6.118694960421944e-16,
+              -2.1933409949381755e-16,
+              -2.586364282464171e-16
+            ],
+            "axial_velocity": -6.118694960421944e-16,
+            "internal_rms_speed": 0.14221453889569707
+          }
+        ],
+        "last_break_time": null
+      },
+      {
+        "case": {
+          "id": "split-halfdt",
+          "mode": 1,
+          "n": 32,
+          "np": 8,
+          "stretch": 1.0,
+          "dt": 5e-05,
+          "steps": 400,
+          "stride": 1,
+          "brittle": 1,
+          "angle": 0,
+          "threshold": 0.0075,
+          "gap": 0
+        },
+        "status": {
+          "completed_steps": "400",
+          "loaded_increments": "0",
+          "requested_steps": "400",
+          "saved_frames": "401",
+          "particles": "512",
+          "error": ""
+        },
+        "first_saved_irreversible_loading_stretch": null,
+        "release_Fp_xx_minus1": 0.0,
+        "final_Fp_xx_minus1": 0.0,
+        "max_Fp_change": 0.0,
+        "final_yielded_fraction": 0.0,
+        "final_axial_strain": 0.33920215454500857,
+        "late_axial_strain_mean": 0.17163535367868696,
+        "late_axial_strain_range": [
+          0.0010154056570208514,
+          0.33920215454500857
+        ],
+        "final_rms_speed": 0.6112933153211539,
+        "max_com_drift": 2.1677797545656835e-15,
+        "volume_range": [
+          0.9958499009216868,
+          1.006620146101418
+        ],
+        "max_Fp_det_error": 0.0,
+        "max_momentum": 7.679939219119846e-15,
+        "first_split": {
+          "time": 0.00035,
+          "links": 1344,
+          "broken": 192,
+          "new_broken": 192,
+          "sizes": [
+            192,
+            64,
+            64,
+            192
+          ]
+        },
+        "final_brittle": {
+          "time": 0.019950000000000002,
+          "links": 1344,
+          "broken": 384,
+          "new_broken": 0,
+          "sizes": [
+            128,
+            64,
+            64,
+            64,
+            64,
+            128
+          ]
+        },
+        "final_saved_groups": 6,
+        "initial_half_separation": 0.0625,
+        "final_half_separation": 0.0849905254195169,
+        "final_half_velocities": [
+          -0.5516389504833323,
+          0.5516389504833374
+        ],
+        "final_half_velocity_dispersion": 0.26338941828777457,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "final_fragment_stats": [
+          {
+            "group": 0,
+            "particles": 128,
+            "centre": [
+              0.4374976667628381,
+              0.49999999999999994,
+              0.49999999999999994
+            ],
+            "mean_velocity": [
+              -0.7697819168102137,
+              6.130079083233042e-16,
+              1.087454779002961e-16
+            ],
+            "axial_velocity": -0.7697819168102137,
+            "internal_rms_speed": 0.0866676642803492
+          },
+          {
+            "group": 1,
+            "particles": 64,
+            "centre": [
+              0.4659153339339859,
+              0.49999999999999994,
+              0.5
+            ],
+            "mean_velocity": [
+              -0.5104490453234696,
+              -4.638813205087855e-15,
+              1.199127602768968e-16
+            ],
+            "axial_velocity": -0.5104490453234696,
+            "internal_rms_speed": 0.022605822099739152
+          },
+          {
+            "group": 2,
+            "particles": 64,
+            "centre": [
+              0.489108281701303,
+              0.5000000000000002,
+              0.5
+            ],
+            "mean_velocity": [
+              -0.15654292298943268,
+              4.907099032669393e-16,
+              -7.741203511546502e-17
+            ],
+            "axial_velocity": -0.15654292298943268,
+            "internal_rms_speed": 0.09482702496197017
+          },
+          {
+            "group": 3,
+            "particles": 64,
+            "centre": [
+              0.5108917182986973,
+              0.5000000000000002,
+              0.5
+            ],
+            "mean_velocity": [
+              0.1565429229894334,
+              1.6705387073656652e-15,
+              4.399692415946177e-16
+            ],
+            "axial_velocity": 0.1565429229894334,
+            "internal_rms_speed": 0.09482702496197004
+          },
+          {
+            "group": 4,
+            "particles": 64,
+            "centre": [
+              0.5340846660660143,
+              0.49999999999999994,
+              0.4999999999999999
+            ],
+            "mean_velocity": [
+              0.5104490453234761,
+              -1.2169627285063545e-15,
+              -2.6964108029714495e-15
+            ],
+            "axial_velocity": 0.5104490453234761,
+            "internal_rms_speed": 0.022605822099743857
+          },
+          {
+            "group": 5,
+            "particles": 128,
+            "centre": [
+              0.5625023332371625,
+              0.49999999999999994,
+              0.5
+            ],
+            "mean_velocity": [
+              0.7697819168102209,
+              1.19522447494802e-15,
+              -7.921181072179095e-16
+            ],
+            "axial_velocity": 0.7697819168102209,
+            "internal_rms_speed": 0.08666766428034785
+          }
+        ],
+        "last_break_time": 0.00075
+      },
+      {
+        "case": {
+          "id": "separated-translation",
+          "mode": 1,
+          "n": 32,
+          "np": 8,
+          "stretch": 1.0,
+          "dt": 0.0001,
+          "steps": 200,
+          "stride": 1,
+          "brittle": 0,
+          "angle": 0,
+          "threshold": 0.0075,
+          "gap": 0.04
+        },
+        "status": {
+          "completed_steps": "200",
+          "loaded_increments": "0",
+          "requested_steps": "200",
+          "saved_frames": "201",
+          "particles": "512",
+          "error": ""
+        },
+        "first_saved_irreversible_loading_stretch": null,
+        "release_Fp_xx_minus1": 0.0,
+        "final_Fp_xx_minus1": 0.0,
+        "max_Fp_change": 0.0,
+        "final_yielded_fraction": 0.0,
+        "final_axial_strain": 0.9752380952380395,
+        "late_axial_strain_mean": 0.7326476190475923,
+        "late_axial_strain_range": [
+          0.4900571428571445,
+          0.9752380952380395
+        ],
+        "final_rms_speed": 0.9999999999999558,
+        "max_com_drift": 6.106226635438361e-15,
+        "volume_range": [
+          1.0,
+          1.0
+        ],
+        "max_Fp_det_error": 0.0,
+        "max_momentum": 1.5610776560315287e-14,
+        "first_split": null,
+        "final_brittle": null,
+        "final_saved_groups": 2,
+        "initial_half_separation": 0.10249999999999887,
+        "final_half_separation": 0.14249999999999108,
+        "final_half_velocities": [
+          -0.9999999999999495,
+          0.9999999999999558
+        ],
+        "final_half_velocity_dispersion": 4.150748138724977e-15,
+        "mass_unchanged": true,
+        "phase_unchanged": true,
+        "enthalpy_unchanged": true,
+        "final_fragment_stats": [
+          {
+            "group": 0,
+            "particles": 256,
+            "centre": [
+              0.42875000000000396,
+              0.5,
+              0.5
+            ],
+            "mean_velocity": [
+              -0.9999999999999495,
+              2.013726226188846e-18,
+              9.474117323055584e-20
+            ],
+            "axial_velocity": -0.9999999999999495,
+            "internal_rms_speed": 3.877060373241544e-15
+          },
+          {
+            "group": 1,
+            "particles": 256,
+            "centre": [
+              0.571249999999995,
+              0.5,
+              0.5
+            ],
+            "mean_velocity": [
+              0.9999999999999558,
+              -2.881191196803305e-31,
+              4.749343242858924e-31
+            ],
+            "axial_velocity": 0.9999999999999558,
+            "internal_rms_speed": 4.4074735489277605e-15
+          }
+        ],
+        "last_break_time": null
+      }
+    ],
+    "analysis_sha256": "4e7ef09e6c832c9dd3eb9160c738a4d906d2fad313d6e1de7c6844aecb8d8182",
+    "software": {
+      "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+      "numpy": "2.3.0",
+      "matplotlib": "3.10.3"
+    },
+    "raw_hashes_verified": true,
+    "late_window": "Last 20ms of saved free motion; mean and range are observational summaries, not asserted equilibrium strain."
+  }
+}

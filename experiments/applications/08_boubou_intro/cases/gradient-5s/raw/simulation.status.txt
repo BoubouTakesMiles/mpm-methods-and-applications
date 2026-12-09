@@ -1,0 +1,7 @@
+completed_steps=50
+requested_steps=5000
+simulated_seconds=0.050000000000000003
+saved_frames=3
+particles=9950
+wall_seconds=84.707457200000007
+error=

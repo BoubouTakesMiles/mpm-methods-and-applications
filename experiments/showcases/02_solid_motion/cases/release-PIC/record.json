@@ -1,0 +1,12 @@
+{
+  "id": "release-PIC",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\showcase-revision\\solid.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\showcase-revision\\inputs\\release-PIC.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\showcase-revision\\runs\\release-PIC"
+  ],
+  "exit_code": 0,
+  "timeout": false,
+  "wall_seconds": 6.89418800000567,
+  "executable_sha256": "0496781be4a4100e5c160e3e55e40706d161f8320c97caf4c41b831da1c6c6bc"
+}

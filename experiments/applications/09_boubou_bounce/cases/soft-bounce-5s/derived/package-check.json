@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02",
+  "new_boubou_files_verified": 192,
+  "new_boubou_hash_check_passed": true,
+  "catalog_replay_dry_run_passed": true,
+  "video_decode_passed": true,
+  "report_source_and_pdf_unchanged_by_this_work": true,
+  "full_package_check": {
+    "passed": false,
+    "hashed_files": 3489,
+    "local_html_links": 3986,
+    "cases": 150,
+    "builds": 20,
+    "errors": [
+      "Changed report/main.tex",
+      "Missing AGENTS.md"
+    ]
+  },
+  "preexisting_issues": "AGENTS.md was absent at the first project inspection. The report/main.tex hash already differed from the delivery manifest; the before/after hash for this task is identical. These unrelated files were not repaired or replaced.",
+  "result_scope": "Simulation stopped at user request: 99 frames through 2.45 s, 9,950 particles, no heat transfer, no phase change, no plastic deformation, no rejected steps. The original 5 s target was not completed; no restart."
+}

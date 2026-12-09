@@ -1,0 +1,1839 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\particle-transfer-characterization\\derived\\results.json",
+  "source_sha256": "ff7085533a5fab746c7583a475d353476f47585f11c103c7e17d5d3f69362fb0",
+  "selection": [
+    "representation-n4-s0",
+    "representation-n4-s0.25",
+    "representation-n4-s0.5",
+    "representation-n8-s0",
+    "representation-n8-s0.25",
+    "representation-n8-s0.5",
+    "representation-n12-s0",
+    "representation-n12-s0.25",
+    "representation-n12-s0.5",
+    "transfer-translation-PIC",
+    "transfer-translation-FLIP",
+    "transfer-translation-blend05",
+    "transfer-translation-APIC",
+    "transfer-rotation-PIC",
+    "transfer-rotation-FLIP",
+    "transfer-rotation-blend05",
+    "transfer-rotation-APIC",
+    "transfer-shear-PIC",
+    "transfer-shear-FLIP",
+    "transfer-shear-blend05",
+    "transfer-shear-APIC"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": [
+    {
+      "case": {
+        "id": "representation-n4-s0",
+        "family": "representation",
+        "nx": 4,
+        "shift": 0,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": 2.220446049250313e-16,
+      "face_mass_error": [
+        -1.1102230246251565e-15,
+        -8.881784197001252e-16,
+        -1.1102230246251565e-15
+      ],
+      "grid_com_error_m": [
+        -5.551115123125783e-17,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 2.220446049250313e-16,
+      "max_first_moment_m": 5.285485590866834e-19,
+      "max_mass_deposition_oracle_error_kg": 1.734723475976807e-17,
+      "density_rms_vs_continuous_spline_box": 20.083558568904806,
+      "density_max": 1000.0000000000002,
+      "occupied_cell_count": 216,
+      "occupied_cell_center_min": [
+        0.421875,
+        0.421875,
+        0.421875
+      ],
+      "occupied_cell_center_max": [
+        0.578125,
+        0.578125,
+        0.578125
+      ],
+      "stationary_max_speed": 0.0
+    },
+    {
+      "case": {
+        "id": "representation-n4-s0.25",
+        "family": "representation",
+        "nx": 4,
+        "shift": 0.25,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": -6.661338147750939e-16,
+      "face_mass_error": [
+        2.4424906541753444e-15,
+        3.3306690738754696e-15,
+        3.552713678800501e-15
+      ],
+      "grid_com_error_m": [
+        1.1102230246251565e-16,
+        1.1102230246251565e-16,
+        1.1102230246251565e-16
+      ],
+      "max_partition_error": 3.3306690738754696e-16,
+      "max_first_moment_m": 1.4632494163818038e-18,
+      "max_mass_deposition_oracle_error_kg": 6.938893903907228e-18,
+      "density_rms_vs_continuous_spline_box": 16.477536683058542,
+      "density_max": 999.9999999999998,
+      "occupied_cell_count": 343,
+      "occupied_cell_center_min": [
+        0.421875,
+        0.421875,
+        0.421875
+      ],
+      "occupied_cell_center_max": [
+        0.609375,
+        0.609375,
+        0.609375
+      ],
+      "stationary_max_speed": 0.0
+    },
+    {
+      "case": {
+        "id": "representation-n4-s0.5",
+        "family": "representation",
+        "nx": 4,
+        "shift": 0.5,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": 0.0,
+      "face_mass_error": [
+        -1.5543122344752192e-15,
+        -1.1102230246251565e-15,
+        -1.3322676295501878e-15
+      ],
+      "grid_com_error_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 4.440892098500626e-16,
+      "max_first_moment_m": 1.211468872810463e-18,
+      "max_mass_deposition_oracle_error_kg": 1.3877787807814457e-17,
+      "density_rms_vs_continuous_spline_box": 16.234646485970767,
+      "density_max": 999.9999999999999,
+      "occupied_cell_count": 343,
+      "occupied_cell_center_min": [
+        0.421875,
+        0.421875,
+        0.421875
+      ],
+      "occupied_cell_center_max": [
+        0.609375,
+        0.609375,
+        0.609375
+      ],
+      "stationary_max_speed": 0.0
+    },
+    {
+      "case": {
+        "id": "representation-n8-s0",
+        "family": "representation",
+        "nx": 8,
+        "shift": 0,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": 0.0,
+      "face_mass_error": [
+        -1.9984014443252818e-15,
+        -1.3322676295501878e-15,
+        -1.3322676295501878e-15
+      ],
+      "grid_com_error_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 3.3306690738754696e-16,
+      "max_first_moment_m": 1.4632494163818038e-18,
+      "max_mass_deposition_oracle_error_kg": 1.0408340855860843e-17,
+      "density_rms_vs_continuous_spline_box": 3.997078583313056,
+      "density_max": 996.0988340554421,
+      "occupied_cell_count": 512,
+      "occupied_cell_center_min": [
+        0.390625,
+        0.390625,
+        0.390625
+      ],
+      "occupied_cell_center_max": [
+        0.609375,
+        0.609375,
+        0.609375
+      ],
+      "stationary_max_speed": 0.0
+    },
+    {
+      "case": {
+        "id": "representation-n8-s0.25",
+        "family": "representation",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": -4.440892098500626e-16,
+      "face_mass_error": [
+        -6.661338147750939e-16,
+        -4.440892098500626e-16,
+        -2.220446049250313e-16
+      ],
+      "grid_com_error_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 4.440892098500626e-16,
+      "max_first_moment_m": 1.211468872810463e-18,
+      "max_mass_deposition_oracle_error_kg": 4.85722573273506e-17,
+      "density_rms_vs_continuous_spline_box": 3.8996030705376077,
+      "density_max": 999.9999999999982,
+      "occupied_cell_count": 343,
+      "occupied_cell_center_min": [
+        0.421875,
+        0.421875,
+        0.421875
+      ],
+      "occupied_cell_center_max": [
+        0.609375,
+        0.609375,
+        0.609375
+      ],
+      "stationary_max_speed": 0.0
+    },
+    {
+      "case": {
+        "id": "representation-n8-s0.5",
+        "family": "representation",
+        "nx": 8,
+        "shift": 0.5,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": 0.0,
+      "face_mass_error": [
+        -2.6645352591003757e-15,
+        -3.9968028886505635e-15,
+        -3.552713678800501e-15
+      ],
+      "grid_com_error_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 3.3306690738754696e-16,
+      "max_first_moment_m": 1.4632494163818038e-18,
+      "max_mass_deposition_oracle_error_kg": 1.734723475976807e-17,
+      "density_rms_vs_continuous_spline_box": 4.006661255134852,
+      "density_max": 1000.0000000000005,
+      "occupied_cell_count": 343,
+      "occupied_cell_center_min": [
+        0.421875,
+        0.421875,
+        0.421875
+      ],
+      "occupied_cell_center_max": [
+        0.609375,
+        0.609375,
+        0.609375
+      ],
+      "stationary_max_speed": 0.0
+    },
+    {
+      "case": {
+        "id": "representation-n12-s0",
+        "family": "representation",
+        "nx": 12,
+        "shift": 0,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      "particle_mass": 1.9531249999999993,
+      "cell_mass_error": 2.4424906541753444e-15,
+      "face_mass_error": [
+        1.7763568394002505e-15,
+        2.220446049250313e-16,
+        4.440892098500626e-16
+      ],
+      "grid_com_error_m": [
+        -8.548717289613705e-15,
+        -5.995204332975845e-15,
+        -6.439293542825908e-15
+      ],
+      "max_partition_error": 6.661338147750939e-16,
+      "max_first_moment_m": 6.056603210223468e-18,
+      "max_mass_deposition_oracle_error_kg": 1.3530843112619095e-16,
+      "density_rms_vs_continuous_spline_box": 1.8159999112885954,
+      "density_max": 993.8398530982233,
+      "occupied_cell_count": 512,
+      "occupied_cell_center_min": [
+        0.390625,
+        0.390625,
+        0.390625
+      ],
+      "occupied_cell_center_max": [
+        0.609375,
+        0.609375,
+        0.609375
+      ],
+      "stationary_max_speed": 0.0
+    },
+    {
+      "case": {
+        "id": "representation-n12-s0.25",
+        "family": "representation",
+        "nx": 12,
+        "shift": 0.25,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      "particle_mass": 1.9531249999999993,
+      "cell_mass_error": 2.220446049250313e-15,
+      "face_mass_error": [
+        3.1086244689504383e-15,
+        3.774758283725532e-15,
+        3.9968028886505635e-15
+      ],
+      "grid_com_error_m": [
+        3.774758283725532e-15,
+        -1.5543122344752192e-15,
+        -1.5543122344752192e-15
+      ],
+      "max_partition_error": 7.771561172376096e-16,
+      "max_first_moment_m": 6.190116778534427e-18,
+      "max_mass_deposition_oracle_error_kg": 1.249000902703301e-16,
+      "density_rms_vs_continuous_spline_box": 1.655593594292133,
+      "density_max": 999.9035524835937,
+      "occupied_cell_count": 512,
+      "occupied_cell_center_min": [
+        0.390625,
+        0.390625,
+        0.390625
+      ],
+      "occupied_cell_center_max": [
+        0.609375,
+        0.609375,
+        0.609375
+      ],
+      "stationary_max_speed": 0.0
+    },
+    {
+      "case": {
+        "id": "representation-n12-s0.5",
+        "family": "representation",
+        "nx": 12,
+        "shift": 0.5,
+        "field": "stationary",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 1
+      },
+      "particle_mass": 1.9531249999999993,
+      "cell_mass_error": 1.5543122344752192e-15,
+      "face_mass_error": [
+        2.220446049250313e-16,
+        -2.220446049250313e-15,
+        -1.9984014443252818e-15
+      ],
+      "grid_com_error_m": [
+        1.5543122344752192e-15,
+        2.220446049250313e-15,
+        2.6645352591003757e-15
+      ],
+      "max_partition_error": 8.881784197001252e-16,
+      "max_first_moment_m": 5.4015489569753745e-18,
+      "max_mass_deposition_oracle_error_kg": 7.632783294297951e-17,
+      "density_rms_vs_continuous_spline_box": 1.776502445927522,
+      "density_max": 1000.0000000000023,
+      "occupied_cell_count": 343,
+      "occupied_cell_center_min": [
+        0.421875,
+        0.421875,
+        0.421875
+      ],
+      "occupied_cell_center_max": [
+        0.609375,
+        0.609375,
+        0.609375
+      ],
+      "stationary_max_speed": 0.0
+    },
+    {
+      "case": {
+        "id": "transfer-translation-PIC",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "translation",
+        "mode": "PIC",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 100
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": -4.440892098500626e-16,
+      "face_mass_error": [
+        -6.661338147750939e-16,
+        -4.440892098500626e-16,
+        -2.220446049250313e-16
+      ],
+      "grid_com_error_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 4.440892098500626e-16,
+      "max_first_moment_m": 1.211468872810463e-18,
+      "max_mass_deposition_oracle_error_kg": 4.85722573273506e-17,
+      "initial": {
+        "momentum": [
+          0.390625,
+          -0.1953125,
+          0.09765625
+        ],
+        "orbital_angular_momentum": [
+          0.0,
+          1.8973538018496328e-19,
+          0.0
+        ],
+        "represented_angular_momentum": [
+          0.0,
+          1.8973538018496328e-19,
+          0.0
+        ],
+        "particle_kinetic_energy": 0.05126953125
+      },
+      "steps": {
+        "1": {
+          "momentum": [
+            0.390625,
+            -0.1953125,
+            0.09765625
+          ],
+          "orbital_angular_momentum": [
+            -7.928228386300251e-19,
+            2.1006417091906648e-19,
+            -8.809142651444724e-19
+          ],
+          "represented_angular_momentum": [
+            -7.928228386300251e-19,
+            2.1006417091906648e-19,
+            -8.809142651444724e-19
+          ],
+          "particle_kinetic_energy": 0.05126953124999999,
+          "velocity_rms_error": 1.377286732604704e-16,
+          "relative_velocity_rms_error": 6.010972100780438e-16,
+          "particle_energy_ratio": 0.9999999999999999,
+          "linear_momentum_error_norm": 0.0,
+          "represented_angular_momentum_error_norm": 1.1853232705558039e-18,
+          "max_position_change": 0.0
+        },
+        "10": {
+          "momentum": [
+            0.390625,
+            -0.1953125,
+            0.09765625
+          ],
+          "orbital_angular_momentum": [
+            -3.665958595716612e-18,
+            2.0735366548785272e-18,
+            -5.597193715456417e-18
+          ],
+          "represented_angular_momentum": [
+            -3.665958595716612e-18,
+            2.0735366548785272e-18,
+            -5.597193715456417e-18
+          ],
+          "particle_kinetic_energy": 0.05126953125000008,
+          "velocity_rms_error": 3.5398216336200447e-16,
+          "relative_velocity_rms_error": 1.5449048174005803e-15,
+          "particle_energy_ratio": 1.0000000000000016,
+          "linear_momentum_error_norm": 0.0,
+          "represented_angular_momentum_error_norm": 6.95100979400766e-18,
+          "max_position_change": 0.0
+        },
+        "100": {
+          "momentum": [
+            0.39062500000000033,
+            -0.1953125000000001,
+            0.09765624999999985
+          ],
+          "orbital_angular_momentum": [
+            3.7269449679189215e-19,
+            5.9834407394043776e-18,
+            -1.8458541986565713e-17
+          ],
+          "represented_angular_momentum": [
+            3.7269449679189215e-19,
+            5.9834407394043776e-18,
+            -1.8458541986565713e-17
+          ],
+          "particle_kinetic_energy": 0.051269531250000513,
+          "velocity_rms_error": 1.3381827056405394e-15,
+          "relative_velocity_rms_error": 5.840308135503411e-15,
+          "particle_energy_ratio": 1.00000000000001,
+          "linear_momentum_error_norm": 3.8283582482295026e-16,
+          "represented_angular_momentum_error_norm": 1.9350030884915817e-17,
+          "max_position_change": 0.0
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "transfer-translation-FLIP",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "translation",
+        "mode": "FLIP",
+        "transfer": 1,
+        "fraction": 0,
+        "cycles": 100
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": -4.440892098500626e-16,
+      "face_mass_error": [
+        -6.661338147750939e-16,
+        -4.440892098500626e-16,
+        -2.220446049250313e-16
+      ],
+      "grid_com_error_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 4.440892098500626e-16,
+      "max_first_moment_m": 1.211468872810463e-18,
+      "max_mass_deposition_oracle_error_kg": 4.85722573273506e-17,
+      "initial": {
+        "momentum": [
+          0.390625,
+          -0.1953125,
+          0.09765625
+        ],
+        "orbital_angular_momentum": [
+          0.0,
+          1.8973538018496328e-19,
+          0.0
+        ],
+        "represented_angular_momentum": [
+          0.0,
+          1.8973538018496328e-19,
+          0.0
+        ],
+        "particle_kinetic_energy": 0.05126953125
+      },
+      "steps": {
+        "1": {
+          "momentum": [
+            0.390625,
+            -0.1953125,
+            0.09765625
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            1.8973538018496328e-19,
+            0.0
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            1.8973538018496328e-19,
+            0.0
+          ],
+          "particle_kinetic_energy": 0.05126953125,
+          "velocity_rms_error": 0.0,
+          "relative_velocity_rms_error": 0.0,
+          "particle_energy_ratio": 1.0,
+          "linear_momentum_error_norm": 0.0,
+          "represented_angular_momentum_error_norm": 0.0,
+          "max_position_change": 0.0
+        },
+        "10": {
+          "momentum": [
+            0.390625,
+            -0.1953125,
+            0.09765625
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            1.8973538018496328e-19,
+            0.0
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            1.8973538018496328e-19,
+            0.0
+          ],
+          "particle_kinetic_energy": 0.05126953125,
+          "velocity_rms_error": 0.0,
+          "relative_velocity_rms_error": 0.0,
+          "particle_energy_ratio": 1.0,
+          "linear_momentum_error_norm": 0.0,
+          "represented_angular_momentum_error_norm": 0.0,
+          "max_position_change": 0.0
+        },
+        "100": {
+          "momentum": [
+            0.390625,
+            -0.1953125,
+            0.09765625
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            1.8973538018496328e-19,
+            0.0
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            1.8973538018496328e-19,
+            0.0
+          ],
+          "particle_kinetic_energy": 0.05126953125,
+          "velocity_rms_error": 0.0,
+          "relative_velocity_rms_error": 0.0,
+          "particle_energy_ratio": 1.0,
+          "linear_momentum_error_norm": 0.0,
+          "represented_angular_momentum_error_norm": 0.0,
+          "max_position_change": 0.0
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "transfer-translation-blend05",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "translation",
+        "mode": "blend05",
+        "transfer": 1,
+        "fraction": 0.05,
+        "cycles": 100
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": -4.440892098500626e-16,
+      "face_mass_error": [
+        -6.661338147750939e-16,
+        -4.440892098500626e-16,
+        -2.220446049250313e-16
+      ],
+      "grid_com_error_m": [
+        1.1102230246251565e-16,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 4.440892098500626e-16,
+      "max_first_moment_m": 1.211468872810463e-18,
+      "max_mass_deposition_oracle_error_kg": 4.85722573273506e-17,
+      "initial": {
+        "momentum": [
+          0.390625,
+          -0.1953125,
+          0.09765625
+        ],
+        "orbital_angular_momentum": [
+          0.0,
+          1.8973538018496328e-19,
+          0.0
+        ],
+        "represented_angular_momentum": [
+          0.0,
+          1.8973538018496328e-19,
+          0.0
+        ],
+        "particle_kinetic_energy": 0.05126953125
+      },
+      "steps": {
+        "1": {
+          "momentum": [
+            0.390625,
+            -0.1953125,
+            0.09765625
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            -1.3552527156068805e-20,
+            0.0
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            -1.3552527156068805e-20,
+            0.0
+          ],
+          "particle_kinetic_energy": 0.05126953125,
+          "velocity_rms_error": 1.1175174264026483e-17,
+          "relative_velocity_rms_error": 4.877245901830836e-17,
+          "particle_energy_ratio": 1.0,
+          "linear_momentum_error_norm": 0.0,
+          "represented_angular_momentum_error_norm": 2.0328790734103208e-19,
+          "max_position_change": 0.0
+        },
+        "10": {
+          "momentum": [
+            0.390625,
+            -0.1953125,
+            0.09765625
+          ],
+          "orbital_angular_momentum": [
+            -8.267041565201971e-19,
+            -2.981555974335137e-19,
+            -4.336808689942018e-19
+          ],
+          "represented_angular_momentum": [
+            -8.267041565201971e-19,
+            -2.981555974335137e-19,
+            -4.336808689942018e-19
+          ],
+          "particle_kinetic_energy": 0.05126953124999997,
+          "velocity_rms_error": 1.2847388589850482e-16,
+          "relative_velocity_rms_error": 5.607060066238267e-16,
+          "particle_energy_ratio": 0.9999999999999994,
+          "linear_momentum_error_norm": 0.0,
+          "represented_angular_momentum_error_norm": 1.0533548616590944e-18,
+          "max_position_change": 0.0
+        },
+        "100": {
+          "momentum": [
+            0.390625,
+            -0.1953125,
+            0.09765625
+          ],
+          "orbital_angular_momentum": [
+            -1.5585406229479126e-18,
+            -4.0657581468206416e-20,
+            -4.336808689942018e-19
+          ],
+          "represented_angular_momentum": [
+            -1.5585406229479126e-18,
+            -4.0657581468206416e-20,
+            -4.336808689942018e-19
+          ],
+          "particle_kinetic_energy": 0.05126953124999997,
+          "velocity_rms_error": 1.6735980172431254e-16,
+          "relative_velocity_rms_error": 7.304180568518696e-16,
+          "particle_energy_ratio": 0.9999999999999994,
+          "linear_momentum_error_norm": 0.0,
+          "represented_angular_momentum_error_norm": 1.6340773807533572e-18,
+          "max_position_change": 0.0
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "transfer-translation-APIC",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "translation",
+        "mode": "APIC",
+        "transfer": 0,
+        "fraction": 0,
+        "cycles": 100
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": -4.440892098500626e-16,
+      "face_mass_error": [
+        -6.661338147750939e-16,
+        -8.881784197001252e-16,
+        -2.220446049250313e-16
+      ],
+      "grid_com_error_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 4.440892098500626e-16,
+      "max_first_moment_m": 1.211468872810463e-18,
+      "max_mass_deposition_oracle_error_kg": 5.204170427930421e-17,
+      "initial": {
+        "momentum": [
+          0.390625,
+          -0.1953125,
+          0.09765625
+        ],
+        "orbital_angular_momentum": [
+          0.0,
+          1.8973538018496328e-19,
+          0.0
+        ],
+        "represented_angular_momentum": [
+          0.0,
+          1.8973538018496328e-19,
+          0.0
+        ],
+        "particle_kinetic_energy": 0.05126953125
+      },
+      "steps": {
+        "1": {
+          "momentum": [
+            0.390625,
+            -0.1953125,
+            0.09765625
+          ],
+          "orbital_angular_momentum": [
+            -8.74138001566438e-19,
+            2.1006417091906648e-19,
+            -8.267041565201971e-19
+          ],
+          "represented_angular_momentum": [
+            -1.2509081514647431e-18,
+            -2.6159053324338532e-20,
+            -4.2783740261421793e-19
+          ],
+          "particle_kinetic_energy": 0.05126953124999999,
+          "velocity_rms_error": 1.355042797808994e-16,
+          "relative_velocity_rms_error": 5.913891610347102e-16,
+          "particle_energy_ratio": 0.9999999999999999,
+          "linear_momentum_error_norm": 0.0,
+          "represented_angular_momentum_error_norm": 1.3395620377186431e-18,
+          "max_position_change": 0.0
+        },
+        "10": {
+          "momentum": [
+            0.39062499999999994,
+            -0.19531249999999997,
+            0.09765624999999999
+          ],
+          "orbital_angular_momentum": [
+            -7.66395410675691e-18,
+            4.187730891225261e-18,
+            -7.020209066843641e-18
+          ],
+          "represented_angular_momentum": [
+            -9.939532347438776e-18,
+            4.636610265319e-18,
+            -7.568291280145617e-18
+          ],
+          "particle_kinetic_energy": 0.0512695312500001,
+          "velocity_rms_error": 6.235266206179277e-16,
+          "relative_velocity_rms_error": 2.721293273144444e-15,
+          "particle_energy_ratio": 1.000000000000002,
+          "linear_momentum_error_norm": 6.359601310784502e-17,
+          "represented_angular_momentum_error_norm": 1.3260770431273812e-17,
+          "max_position_change": 0.0
+        },
+        "100": {
+          "momentum": [
+            0.3906249999999982,
+            -0.1953125000000001,
+            0.09765624999999939
+          ],
+          "orbital_angular_momentum": [
+            -3.0079834022894714e-17,
+            4.9581920600477725e-17,
+            -6.282951589553498e-17
+          ],
+          "represented_angular_momentum": [
+            -3.7920192118054317e-17,
+            6.165089350508738e-17,
+            -7.740484709958033e-17
+          ],
+          "particle_kinetic_energy": 0.0512695312500002,
+          "velocity_rms_error": 3.332128756475572e-15,
+          "relative_velocity_rms_error": 1.4542602144655604e-14,
+          "particle_energy_ratio": 1.000000000000004,
+          "linear_momentum_error_norm": 1.881656081690141e-15,
+          "represented_angular_momentum_error_norm": 1.0586276627234817e-16,
+          "max_position_change": 0.0
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "transfer-rotation-PIC",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "rotation",
+        "mode": "PIC",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 100
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": -4.440892098500626e-16,
+      "face_mass_error": [
+        -6.661338147750939e-16,
+        -4.440892098500626e-16,
+        -2.220446049250313e-16
+      ],
+      "grid_com_error_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 4.440892098500626e-16,
+      "max_first_moment_m": 1.211468872810463e-18,
+      "max_mass_deposition_oracle_error_kg": 4.85722573273506e-17,
+      "initial": {
+        "momentum": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orbital_angular_momentum": [
+          0.0,
+          0.0,
+          0.010013580322265625
+        ],
+        "represented_angular_momentum": [
+          0.0,
+          0.0,
+          0.010013580322265625
+        ],
+        "particle_kinetic_energy": 0.010013580322265625
+      },
+      "steps": {
+        "1": {
+          "momentum": [
+            1.1872013788716274e-17,
+            1.3286897623809857e-16,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            3.5575383784680614e-19,
+            2.1345230270808369e-19,
+            0.008146180576287566
+          ],
+          "represented_angular_momentum": [
+            3.5575383784680614e-19,
+            2.1345230270808369e-19,
+            0.008146180576287566
+          ],
+          "particle_kinetic_energy": 0.006653867296522169,
+          "velocity_rms_error": 0.019598176991795762,
+          "relative_velocity_rms_error": 0.19354011923098105,
+          "particle_energy_ratio": 0.664484338506479,
+          "linear_momentum_error_norm": 1.3339831167582247e-16,
+          "represented_angular_momentum_error_norm": 0.0018673997459780593,
+          "max_position_change": 0.0
+        },
+        "10": {
+          "momentum": [
+            -8.068497042365563e-17,
+            1.1077158071012838e-16,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            6.407804245978782e-19,
+            3.9048218868423246e-19,
+            0.0013314087604587082
+          ],
+          "represented_angular_momentum": [
+            6.407804245978782e-19,
+            3.9048218868423246e-19,
+            0.0013314087604587082
+          ],
+          "particle_kinetic_energy": 0.0001782719043737158,
+          "velocity_rms_error": 0.08780507695264124,
+          "relative_velocity_rms_error": 0.8671115211181959,
+          "particle_energy_ratio": 0.017803013371483184,
+          "linear_momentum_error_norm": 1.37041627052829e-16,
+          "represented_angular_momentum_error_norm": 0.008682171561806916,
+          "max_position_change": 0.0
+        },
+        "100": {
+          "momentum": [
+            -8.497043188676694e-17,
+            1.2376729259223375e-16,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            7.152759599819958e-26,
+            6.105783406410631e-26,
+            1.841852821448867e-11
+          ],
+          "represented_angular_momentum": [
+            7.152759599819958e-26,
+            6.105783406410631e-26,
+            1.841852821448867e-11
+          ],
+          "particle_kinetic_energy": 3.4116930326430514e-20,
+          "velocity_rms_error": 0.10126157322636684,
+          "relative_velocity_rms_error": 0.999999998160645,
+          "particle_energy_ratio": 3.4070661270444955e-18,
+          "linear_momentum_error_norm": 1.501276690375072e-16,
+          "represented_angular_momentum_error_norm": 0.010013580303847096,
+          "max_position_change": 0.0
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "transfer-rotation-FLIP",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "rotation",
+        "mode": "FLIP",
+        "transfer": 1,
+        "fraction": 0,
+        "cycles": 100
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": -4.440892098500626e-16,
+      "face_mass_error": [
+        -6.661338147750939e-16,
+        -4.440892098500626e-16,
+        -2.220446049250313e-16
+      ],
+      "grid_com_error_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 4.440892098500626e-16,
+      "max_first_moment_m": 1.211468872810463e-18,
+      "max_mass_deposition_oracle_error_kg": 4.85722573273506e-17,
+      "initial": {
+        "momentum": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orbital_angular_momentum": [
+          0.0,
+          0.0,
+          0.010013580322265625
+        ],
+        "represented_angular_momentum": [
+          0.0,
+          0.0,
+          0.010013580322265625
+        ],
+        "particle_kinetic_energy": 0.010013580322265625
+      },
+      "steps": {
+        "1": {
+          "momentum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            0.0,
+            0.010013580322265625
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            0.0,
+            0.010013580322265625
+          ],
+          "particle_kinetic_energy": 0.010013580322265625,
+          "velocity_rms_error": 0.0,
+          "relative_velocity_rms_error": 0.0,
+          "particle_energy_ratio": 1.0,
+          "linear_momentum_error_norm": 0.0,
+          "represented_angular_momentum_error_norm": 0.0,
+          "max_position_change": 0.0
+        },
+        "10": {
+          "momentum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            0.0,
+            0.010013580322265625
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            0.0,
+            0.010013580322265625
+          ],
+          "particle_kinetic_energy": 0.010013580322265625,
+          "velocity_rms_error": 0.0,
+          "relative_velocity_rms_error": 0.0,
+          "particle_energy_ratio": 1.0,
+          "linear_momentum_error_norm": 0.0,
+          "represented_angular_momentum_error_norm": 0.0,
+          "max_position_change": 0.0
+        },
+        "100": {
+          "momentum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            0.0,
+            0.010013580322265625
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            0.0,
+            0.010013580322265625
+          ],
+          "particle_kinetic_energy": 0.010013580322265625,
+          "velocity_rms_error": 0.0,
+          "relative_velocity_rms_error": 0.0,
+          "particle_energy_ratio": 1.0,
+          "linear_momentum_error_norm": 0.0,
+          "represented_angular_momentum_error_norm": 0.0,
+          "max_position_change": 0.0
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "transfer-rotation-blend05",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "rotation",
+        "mode": "blend05",
+        "transfer": 1,
+        "fraction": 0.05,
+        "cycles": 100
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": -4.440892098500626e-16,
+      "face_mass_error": [
+        -6.661338147750939e-16,
+        -4.440892098500626e-16,
+        -2.220446049250313e-16
+      ],
+      "grid_com_error_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 4.440892098500626e-16,
+      "max_first_moment_m": 1.211468872810463e-18,
+      "max_mass_deposition_oracle_error_kg": 4.85722573273506e-17,
+      "initial": {
+        "momentum": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orbital_angular_momentum": [
+          0.0,
+          0.0,
+          0.010013580322265625
+        ],
+        "represented_angular_momentum": [
+          0.0,
+          0.0,
+          0.010013580322265625
+        ],
+        "particle_kinetic_energy": 0.010013580322265625
+      },
+      "steps": {
+        "1": {
+          "momentum": [
+            3.415236843329339e-17,
+            5.417758255910066e-16,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            1.3552527156068805e-20,
+            0.0,
+            0.00992021033496671
+          ],
+          "represented_angular_momentum": [
+            1.3552527156068805e-20,
+            0.0,
+            0.00992021033496671
+          ],
+          "particle_kinetic_energy": 0.00982777806383335,
+          "velocity_rms_error": 0.000979908849589795,
+          "relative_velocity_rms_error": 0.009677005961549122,
+          "particle_energy_ratio": 0.9814449724821066,
+          "linear_momentum_error_norm": 5.428512037975233e-16,
+          "represented_angular_momentum_error_norm": 9.336998729891563e-05,
+          "max_position_change": 0.0
+        },
+        "10": {
+          "momentum": [
+            -7.643625316022806e-18,
+            -2.1955093992831465e-17,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            8.131516293641283e-20,
+            1.5585406229479126e-19,
+            0.00912068199317893
+          ],
+          "represented_angular_momentum": [
+            8.131516293641283e-20,
+            1.5585406229479126e-19,
+            0.00912068199317893
+          ],
+          "particle_kinetic_energy": 0.008311709250354828,
+          "velocity_rms_error": 0.00927037217876802,
+          "relative_velocity_rms_error": 0.09154876688507406,
+          "particle_energy_ratio": 0.8300436989428632,
+          "linear_momentum_error_norm": 2.3247605472517142e-17,
+          "represented_angular_momentum_error_norm": 0.000892898329086695,
+          "max_position_change": 0.0
+        },
+        "100": {
+          "momentum": [
+            -5.735429492448318e-17,
+            -4.914146346790549e-17,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            3.8624702394796095e-19,
+            4.1504614415460717e-19,
+            0.003984153773337404
+          ],
+          "represented_angular_momentum": [
+            3.8624702394796095e-19,
+            4.1504614415460717e-19,
+            0.003984153773337404
+          ],
+          "particle_kinetic_energy": 0.0015954469291166221,
+          "velocity_rms_error": 0.06105814423662419,
+          "relative_velocity_rms_error": 0.6029744766835012,
+          "particle_energy_ratio": 0.15932831991860869,
+          "linear_momentum_error_norm": 7.552746902983104e-17,
+          "represented_angular_momentum_error_norm": 0.006029426548928221,
+          "max_position_change": 0.0
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "transfer-rotation-APIC",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "rotation",
+        "mode": "APIC",
+        "transfer": 0,
+        "fraction": 0,
+        "cycles": 100
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": -4.440892098500626e-16,
+      "face_mass_error": [
+        -6.661338147750939e-16,
+        -8.881784197001252e-16,
+        -2.220446049250313e-16
+      ],
+      "grid_com_error_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 4.440892098500626e-16,
+      "max_first_moment_m": 1.211468872810463e-18,
+      "max_mass_deposition_oracle_error_kg": 5.204170427930421e-17,
+      "initial": {
+        "momentum": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orbital_angular_momentum": [
+          0.0,
+          0.0,
+          0.010013580322265625
+        ],
+        "represented_angular_momentum": [
+          0.0,
+          0.0,
+          0.012556711832682291
+        ],
+        "particle_kinetic_energy": 0.010013580322265625
+      },
+      "steps": {
+        "1": {
+          "momentum": [
+            -6.505213034913027e-19,
+            -2.710505431213761e-18,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            4.675621868843738e-19,
+            2.608861477543245e-19,
+            0.010013580322265625
+          ],
+          "represented_angular_momentum": [
+            5.924100316334232e-19,
+            3.520705082654325e-19,
+            0.012556711832682291
+          ],
+          "particle_kinetic_energy": 0.010013580322265622,
+          "velocity_rms_error": 5.222023494144604e-17,
+          "relative_velocity_rms_error": 5.156964599854469e-16,
+          "particle_energy_ratio": 0.9999999999999997,
+          "linear_momentum_error_norm": 2.78747514050535e-18,
+          "represented_angular_momentum_error_norm": 6.891322720423079e-19,
+          "max_position_change": 0.0
+        },
+        "10": {
+          "momentum": [
+            -3.447762908503904e-17,
+            -1.2332799712022613e-16,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            4.54009659728305e-18,
+            2.3310346708438345e-18,
+            0.010013580322265622
+          ],
+          "represented_angular_momentum": [
+            5.7356424948622466e-18,
+            3.0332218044065633e-18,
+            0.012556711832682286
+          ],
+          "particle_kinetic_energy": 0.010013580322265563,
+          "velocity_rms_error": 3.870885627150954e-16,
+          "relative_velocity_rms_error": 3.8226599653728335e-15,
+          "particle_energy_ratio": 0.9999999999999938,
+          "linear_momentum_error_norm": 1.2805663505266736e-16,
+          "represented_angular_momentum_error_norm": 8.31753684611872e-18,
+          "max_position_change": 0.0
+        },
+        "100": {
+          "momentum": [
+            9.386480308293255e-16,
+            -1.4824296304394302e-15,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            2.1335065875441317e-17,
+            2.0101785904239056e-17,
+            0.01001358032226525
+          ],
+          "represented_angular_momentum": [
+            2.6735852065869012e-17,
+            2.5328604653932716e-17,
+            0.012556711832681805
+          ],
+          "particle_kinetic_energy": 0.010013580322264907,
+          "velocity_rms_error": 3.800750510605612e-15,
+          "relative_velocity_rms_error": 3.753398631402094e-14,
+          "particle_energy_ratio": 0.9999999999999283,
+          "linear_momentum_error_norm": 1.7546104225680856e-15,
+          "represented_angular_momentum_error_norm": 4.871167849569953e-16,
+          "max_position_change": 0.0
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "transfer-shear-PIC",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "shear",
+        "mode": "PIC",
+        "transfer": 1,
+        "fraction": 1,
+        "cycles": 100
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": -4.440892098500626e-16,
+      "face_mass_error": [
+        -6.661338147750939e-16,
+        -4.440892098500626e-16,
+        -2.220446049250313e-16
+      ],
+      "grid_com_error_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 4.440892098500626e-16,
+      "max_first_moment_m": 1.211468872810463e-18,
+      "max_mass_deposition_oracle_error_kg": 4.85722573273506e-17,
+      "initial": {
+        "momentum": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orbital_angular_momentum": [
+          0.0,
+          0.0,
+          -0.0050067901611328125
+        ],
+        "represented_angular_momentum": [
+          0.0,
+          0.0,
+          -0.0050067901611328125
+        ],
+        "particle_kinetic_energy": 0.0050067901611328125
+      },
+      "steps": {
+        "1": {
+          "momentum": [
+            -2.0599841277224584e-17,
+            0.0,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            -1.9312351197398048e-19,
+            -0.004073090288143791
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            -1.9312351197398048e-19,
+            -0.004073090288143791
+          ],
+          "particle_kinetic_energy": 0.003326933648261084,
+          "velocity_rms_error": 0.013858003849792957,
+          "relative_velocity_rms_error": 0.19354011923098108,
+          "particle_energy_ratio": 0.6644843385064789,
+          "linear_momentum_error_norm": 2.0599841277224584e-17,
+          "represented_angular_momentum_error_norm": 0.0009336998729890219,
+          "max_position_change": 0.0
+        },
+        "10": {
+          "momentum": [
+            7.584671822893907e-17,
+            0.0,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            -3.9387032047324966e-19,
+            -0.0006657043802293538
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            -3.9387032047324966e-19,
+            -0.0006657043802293538
+          ],
+          "particle_kinetic_energy": 8.913595218685785e-05,
+          "velocity_rms_error": 0.06208756533581926,
+          "relative_velocity_rms_error": 0.867111521118196,
+          "particle_energy_ratio": 0.017803013371483174,
+          "linear_momentum_error_norm": 7.584671822893907e-17,
+          "represented_angular_momentum_error_norm": 0.004341085780903459,
+          "max_position_change": 0.0
+        },
+        "100": {
+          "momentum": [
+            8.032861631400533e-17,
+            0.0,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            -6.014906630129171e-26,
+            -9.209264107244336e-12
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            -6.014906630129171e-26,
+            -9.209264107244336e-12
+          ],
+          "particle_kinetic_energy": 1.7058465163213987e-20,
+          "velocity_rms_error": 0.07160274510198214,
+          "relative_velocity_rms_error": 0.9999999981606451,
+          "particle_energy_ratio": 3.4070661270442417e-18,
+          "linear_momentum_error_norm": 8.032861631400533e-17,
+          "represented_angular_momentum_error_norm": 0.005006790151923548,
+          "max_position_change": 0.0
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "transfer-shear-FLIP",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "shear",
+        "mode": "FLIP",
+        "transfer": 1,
+        "fraction": 0,
+        "cycles": 100
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": -4.440892098500626e-16,
+      "face_mass_error": [
+        -6.661338147750939e-16,
+        -4.440892098500626e-16,
+        -2.220446049250313e-16
+      ],
+      "grid_com_error_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 4.440892098500626e-16,
+      "max_first_moment_m": 1.211468872810463e-18,
+      "max_mass_deposition_oracle_error_kg": 4.85722573273506e-17,
+      "initial": {
+        "momentum": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orbital_angular_momentum": [
+          0.0,
+          0.0,
+          -0.0050067901611328125
+        ],
+        "represented_angular_momentum": [
+          0.0,
+          0.0,
+          -0.0050067901611328125
+        ],
+        "particle_kinetic_energy": 0.0050067901611328125
+      },
+      "steps": {
+        "1": {
+          "momentum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            0.0,
+            -0.0050067901611328125
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            0.0,
+            -0.0050067901611328125
+          ],
+          "particle_kinetic_energy": 0.0050067901611328125,
+          "velocity_rms_error": 0.0,
+          "relative_velocity_rms_error": 0.0,
+          "particle_energy_ratio": 1.0,
+          "linear_momentum_error_norm": 0.0,
+          "represented_angular_momentum_error_norm": 0.0,
+          "max_position_change": 0.0
+        },
+        "10": {
+          "momentum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            0.0,
+            -0.0050067901611328125
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            0.0,
+            -0.0050067901611328125
+          ],
+          "particle_kinetic_energy": 0.0050067901611328125,
+          "velocity_rms_error": 0.0,
+          "relative_velocity_rms_error": 0.0,
+          "particle_energy_ratio": 1.0,
+          "linear_momentum_error_norm": 0.0,
+          "represented_angular_momentum_error_norm": 0.0,
+          "max_position_change": 0.0
+        },
+        "100": {
+          "momentum": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            0.0,
+            -0.0050067901611328125
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            0.0,
+            -0.0050067901611328125
+          ],
+          "particle_kinetic_energy": 0.0050067901611328125,
+          "velocity_rms_error": 0.0,
+          "relative_velocity_rms_error": 0.0,
+          "particle_energy_ratio": 1.0,
+          "linear_momentum_error_norm": 0.0,
+          "represented_angular_momentum_error_norm": 0.0,
+          "max_position_change": 0.0
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "transfer-shear-blend05",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "shear",
+        "mode": "blend05",
+        "transfer": 1,
+        "fraction": 0.05,
+        "cycles": 100
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": -4.440892098500626e-16,
+      "face_mass_error": [
+        -6.661338147750939e-16,
+        -4.440892098500626e-16,
+        -2.220446049250313e-16
+      ],
+      "grid_com_error_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 4.440892098500626e-16,
+      "max_first_moment_m": 1.211468872810463e-18,
+      "max_mass_deposition_oracle_error_kg": 4.85722573273506e-17,
+      "initial": {
+        "momentum": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orbital_angular_momentum": [
+          0.0,
+          0.0,
+          -0.0050067901611328125
+        ],
+        "represented_angular_momentum": [
+          0.0,
+          0.0,
+          -0.0050067901611328125
+        ],
+        "particle_kinetic_energy": 0.0050067901611328125
+      },
+      "steps": {
+        "1": {
+          "momentum": [
+            -3.415236843329339e-17,
+            0.0,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            0.0,
+            -0.004960105167483358
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            0.0,
+            -0.004960105167483358
+          ],
+          "particle_kinetic_energy": 0.004913889031916675,
+          "velocity_rms_error": 0.000692900192489653,
+          "relative_velocity_rms_error": 0.009677005961549126,
+          "particle_energy_ratio": 0.9814449724821066,
+          "linear_momentum_error_norm": 3.415236843329339e-17,
+          "represented_angular_momentum_error_norm": 4.6684993649454345e-05,
+          "max_position_change": 0.0
+        },
+        "10": {
+          "momentum": [
+            7.643625316022806e-18,
+            0.0,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            -1.5585406229479126e-19,
+            -0.00456034099658947
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            -1.5585406229479126e-19,
+            -0.00456034099658947
+          ],
+          "particle_kinetic_energy": 0.004155854625177415,
+          "velocity_rms_error": 0.006555143031729976,
+          "relative_velocity_rms_error": 0.09154876688507406,
+          "particle_energy_ratio": 0.8300436989428633,
+          "linear_momentum_error_norm": 7.643625316022806e-18,
+          "represented_angular_momentum_error_norm": 0.0004464491645433423,
+          "max_position_change": 0.0
+        },
+        "100": {
+          "momentum": [
+            5.735429492448318e-17,
+            0.0,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            -4.1843427594362437e-19,
+            -0.0019920768866687065
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            -4.1843427594362437e-19,
+            -0.0019920768866687065
+          ],
+          "particle_kinetic_energy": 0.0007977234645583111,
+          "velocity_rms_error": 0.043174627836383275,
+          "relative_velocity_rms_error": 0.6029744766835012,
+          "particle_energy_ratio": 0.15932831991860869,
+          "linear_momentum_error_norm": 5.735429492448318e-17,
+          "represented_angular_momentum_error_norm": 0.003014713274464106,
+          "max_position_change": 0.0
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "transfer-shear-APIC",
+        "family": "transfer",
+        "nx": 8,
+        "shift": 0.25,
+        "field": "shear",
+        "mode": "APIC",
+        "transfer": 0,
+        "fraction": 0,
+        "cycles": 100
+      },
+      "particle_mass": 1.953125,
+      "cell_mass_error": -4.440892098500626e-16,
+      "face_mass_error": [
+        -6.661338147750939e-16,
+        -8.881784197001252e-16,
+        -2.220446049250313e-16
+      ],
+      "grid_com_error_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_partition_error": 4.440892098500626e-16,
+      "max_first_moment_m": 1.211468872810463e-18,
+      "max_mass_deposition_oracle_error_kg": 5.204170427930421e-17,
+      "initial": {
+        "momentum": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "orbital_angular_momentum": [
+          0.0,
+          0.0,
+          -0.0050067901611328125
+        ],
+        "represented_angular_momentum": [
+          0.0,
+          0.0,
+          -0.0062783559163411455
+        ],
+        "particle_kinetic_energy": 0.0050067901611328125
+      },
+      "steps": {
+        "1": {
+          "momentum": [
+            1.5178830414797062e-18,
+            0.0,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            -2.744386749103933e-19,
+            -0.0050067901611328125
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            -3.6224981991093647e-19,
+            -0.0062783559163411455
+          ],
+          "particle_kinetic_energy": 0.005006790161132811,
+          "velocity_rms_error": 3.231459073139743e-17,
+          "relative_velocity_rms_error": 4.513037960476865e-16,
+          "particle_energy_ratio": 0.9999999999999997,
+          "linear_momentum_error_norm": 1.5178830414797062e-18,
+          "represented_angular_momentum_error_norm": 3.6224981991093647e-19,
+          "max_position_change": 0.0
+        },
+        "10": {
+          "momentum": [
+            1.9244588561617704e-17,
+            0.0,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            -2.2802126940085765e-18,
+            -0.005006790161132807
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            -2.9831380709535894e-18,
+            -0.0062783559163411395
+          ],
+          "particle_kinetic_energy": 0.0050067901611327795,
+          "velocity_rms_error": 2.5765050094277587e-16,
+          "relative_velocity_rms_error": 3.5983327189746636e-15,
+          "particle_energy_ratio": 0.9999999999999934,
+          "linear_momentum_error_norm": 1.9244588561617704e-17,
+          "represented_angular_momentum_error_norm": 6.764807136360921e-18,
+          "max_position_change": 0.0
+        },
+        "100": {
+          "momentum": [
+            -9.609825955825269e-16,
+            0.0,
+            0.0
+          ],
+          "orbital_angular_momentum": [
+            0.0,
+            -1.8980314282074362e-17,
+            -0.0050067901611326225
+          ],
+          "represented_angular_momentum": [
+            0.0,
+            -2.3924334210124695e-17,
+            -0.006278355916340895
+          ],
+          "particle_kinetic_energy": 0.005006790161132417,
+          "velocity_rms_error": 2.896736033719244e-15,
+          "relative_velocity_rms_error": 4.045565605432255e-14,
+          "particle_energy_ratio": 0.999999999999921,
+          "linear_momentum_error_norm": 9.609825955825269e-16,
+          "represented_angular_momentum_error_norm": 2.518066530483574e-16,
+          "max_position_change": 0.0
+        }
+      }
+    }
+  ]
+}

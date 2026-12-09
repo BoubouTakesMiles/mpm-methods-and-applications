@@ -1,0 +1,119 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melt-channel\\protocol.json",
+  "source_sha256": "3d9f8ff6dff580a844eb0eeb425e0415292987a28d9cd17f652111bb8c684972",
+  "selection": [
+    "melt-first",
+    "initial-liquid",
+    "melt-pilot",
+    "thin-melt"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "geometry": "One V-shaped channel with a ramped downstream end; confirmed by user",
+    "grid": 32,
+    "spacing_m": 0.015625,
+    "channel": {
+      "x": [
+        0.25,
+        0.75
+      ],
+      "z": [
+        0.375,
+        0.625
+      ],
+      "bottom_y": 0.3125,
+      "rim_y": 0.40625,
+      "ramp_start_x": 0.65625,
+      "capacity_m3": 0.0054931640625
+    },
+    "initial_block": {
+      "lower": [
+        0.265625,
+        0.40625,
+        0.390625
+      ],
+      "upper": [
+        0.671875,
+        0.453125,
+        0.609375
+      ],
+      "particles": 1092,
+      "volume_m3": 0.0041656494140625,
+      "capacity_fraction": 0.7583333333333333
+    },
+    "density_kg_m3": 1000,
+    "mu_Pa": 10000,
+    "bulk_Pa": 50000,
+    "viscosity_Pas": 5,
+    "thermal": {
+      "cp_J_kg_K": 100,
+      "latent_J_kg": 2000,
+      "melting_K": 300,
+      "conductivity_W_m_K": 300,
+      "beta": 0,
+      "phase_density": false
+    },
+    "source": "Unmodified mould-simple source snapshot; custom geometry, input and thermal schedule in driver",
+    "boundary": "Analytic plane halfspaces form the V floor, ramp, and end/side walls. The side/end confinement continues above the rim. Overfill means material above rim, not escaped mass.",
+    "intent": "Smaller melt-first body, hot hold then cooling; compare a matched initially liquid body if useful. Preserve all pilot runs.",
+    "smaller_revision": {
+      "input": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melt-channel\\inputs\\thin-block.particles.txt",
+      "lower": [
+        0.265625,
+        0.40625,
+        0.390625
+      ],
+      "upper": [
+        0.671875,
+        0.4375,
+        0.609375
+      ],
+      "volume_m3": 0.002777099609375,
+      "mass_kg": 2.777099609375,
+      "capacity_fraction": 0.5055555555555555,
+      "change": "Same initial length and width; reduce thickness from 3 particle layers to 2",
+      "reason": "The larger fill pilot retained about one quarter of its mass above the rim after cooling.",
+      "comparison": "Melt-first and initially liquid at the identical smaller volume; same heat/hold/cool schedule and material laws"
+    },
+    "matched_run": {
+      "cases": [
+        "melt-first",
+        "initial-liquid"
+      ],
+      "input": "thin-block.particles.txt",
+      "dt_s": 0.0005,
+      "duration_s": 2.4,
+      "frame_interval_s": 0.02,
+      "conductivity_W_m_K": 30,
+      "ambient_schedule_K": [
+        [
+          0,
+          340
+        ],
+        [
+          0.8,
+          305
+        ],
+        [
+          1.2,
+          260
+        ]
+      ],
+      "initial_temperatures_K": {
+        "melt-first": 290,
+        "initial-liquid": 310
+      },
+      "reference_volume": "Fixed; existing default. Mechanical volume may still change.",
+      "purpose": "Test whether melting from a solid changes the final filling shape; no prior assumption of improvement."
+    },
+    "capacity_calculation_correction": {
+      "analytic_capacity_m3": 0.0054931640625,
+      "numerical_capacity_m3": 0.005493158203125,
+      "relative_integration_error": 1.0666666666578647e-06,
+      "formula": "(flat_length * depth^2 + (2/3) * depth^3) / V_slope",
+      "geometry": "Exact intersection of the V-plane halfspaces and the oblique end plane used by the driver",
+      "correction": "The initial calculation used one third of the full V area times ramp length; this clipped-floor geometry requires two thirds. All simulation inputs, trajectories and above-rim measurements are unchanged.",
+      "previous_capacity_m3": 0.005126953125
+    }
+  }
+}

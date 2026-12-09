@@ -1,0 +1,158 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\bridge-supports\\protocol.json",
+  "source_sha256": "e2ff4ebd703f14da027d90e915d24b278039a851b57b8cabcf757a43acde4f7a",
+  "selection": [
+    "unbraced-load300",
+    "braced-load300"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "grid": 32,
+    "particle_spacing_m": 0.015625,
+    "density_kg_m3": 1000,
+    "mu_Pa": 416666.6666666667,
+    "bulk_Pa": 555555.5555555556,
+    "fracture_stretch": 0.02,
+    "deck": "Same thick elastic deck in both cases; internal bonds are unbreakable, support and support/deck bonds retain the common tensile stretch rule",
+    "foundation": "Stationary sticky rigid plane at y=0.28125. No fixed deformable particles.",
+    "loading": "Gravity ramp 0 to 9.81 m/s2 over 0.4 s; extra downward force over an eccentric deck patch, ramped from 0.4 to 1.4 s then held",
+    "imperfection_m": 0.0015,
+    "comparison": "Only diagonal braces differ. Bracing adds material. No timed fracture or removed support.",
+    "purpose": "Qualitative support stability, fracture and intact-deck fall; model units, no real bridge calibration",
+    "sampling": "Regular common lattice; shared points unchanged, plus braces",
+    "source_changes": [
+      "Optional unbreakable flag on deck-internal links; no change to support fracture threshold or native solver acceptance checks"
+    ],
+    "cases": {
+      "unbraced-rigid": {
+        "particles": 7560,
+        "mass_kg": 28.839111328125
+      },
+      "braced-rigid": {
+        "particles": 9048,
+        "mass_kg": 34.515380859375
+      }
+    },
+    "retained_pilots": {
+      "pilot-unbraced": "Rejected foundation setup: grid floor below fixed particles; stopped after early foot separation.",
+      "foundation-unbraced": "Corrected sticky floor check at dt=0.0005 s; stopped intentionally before load ramp. Kept as a startup check."
+    },
+    "coarse_run": {
+      "dt_s": 0.002,
+      "duration_s": 2.0,
+      "frame_interval_s": 0.02,
+      "additional_load_N": 400,
+      "gravity_ramp_end_s": 0.4,
+      "load_ramp_end_s": 1.4,
+      "mechanical_floor_y": 0.25,
+      "sticky_floor": true
+    },
+    "rigid_foundation_revision": {
+      "authorization": "User: do what you recommend; do not ask anything again. Continue independently.",
+      "change": "Replace the two fixed particle layers at each foot with stationary rigid foundation boxes. All remaining material points, deck, support material, fracture threshold and loading are unchanged.",
+      "geometry": {
+        "top_y": 0.28125,
+        "bottom_y": 0.125,
+        "x": [
+          [
+            0.171875,
+            0.34375
+          ],
+          [
+            0.65625,
+            0.828125
+          ]
+        ],
+        "z": [
+          0.3125,
+          0.6875
+        ]
+      },
+      "contact": "Native stationary sticky object contact; no prescribed particle-position reset. The foundations do not deform or fracture.",
+      "removed_material": "Only particles previously held fixed. They are replaced by external rigid geometry and are no longer counted in deformable bridge mass.",
+      "old_trials": [
+        "braced-fine",
+        "unbraced-fine"
+      ],
+      "source_changes": "Driver boundary geometry only; native solver and support fracture rule unchanged.",
+      "box_pilots": {
+        "unbraced-rigid": "Native state validation failed at 0.039 s, after startup fragmentation.",
+        "braced-rigid": "Native state validation failed at 0.032 s, after startup fragmentation."
+      },
+      "slab_revision": "Replace finite box boundaries with the native horizontal rigid plane at the same support elevation. Retain all deformable particles and material/loading settings. This avoids the unstable finite-box contact path.",
+      "elastic_settings": "Use the native Params default elastic moduli (mu=416666.6667 Pa, bulk=555555.5556 Pa) and a matched 100 N extra load. This is a new scene-development pair, not a claim that only foundations differ from the earlier stiff pilots. Both bridge layouts use identical settings; only braces differ."
+    },
+    "fixed_particle_retry": {
+      "dt_s": 0.0005,
+      "duration_s": 2.0,
+      "frame_interval_s": 0.02,
+      "additional_load_N": 400,
+      "gravity_ramp_end_s": 0.4,
+      "load_ramp_end_s": 1.4,
+      "mechanical_floor_y": 0.25,
+      "sticky_floor": true,
+      "reason": "Coarse braced run stopped at 0.642 s on unchanged native nonlinear residual check after fragmentation. Retry both cases at the original 0.0005 s pilot step.",
+      "cases": [
+        "unbraced-fine",
+        "braced-fine"
+      ]
+    },
+    "matched_run": {
+      "dt_s": 0.0005,
+      "duration_s": 2.0,
+      "frame_interval_s": 0.02,
+      "additional_load_N": 300,
+      "gravity_ramp_end_s": 0.4,
+      "load_ramp_end_s": 1.4,
+      "mechanical_floor_y": 0.28125,
+      "sticky_floor": true,
+      "reason": "Author-approved replacement of fixed particle foundations",
+      "cases": [
+        "unbraced-load300",
+        "braced-load300"
+      ],
+      "foundation": "Stationary sticky rigid plane at y=0.28125",
+      "mu_Pa": 416666.6666666667,
+      "bulk_Pa": 555555.5555555556,
+      "load_selection": "Use a common 300 N ramp to cover an overload range for the unbraced frame, with identical load history in both cases. No timed break or support removal."
+    },
+    "rigid_cases": {
+      "unbraced-rigid": {
+        "particles": 7560,
+        "mass_kg": 28.839111328125
+      },
+      "braced-rigid": {
+        "particles": 9048,
+        "mass_kg": 34.515380859375
+      }
+    },
+    "active_boundary_geometry": {
+      "type": "plane",
+      "height_y": 0.28125,
+      "sticky": true,
+      "description": "Stationary rigid foundation slab; no fixed deformable particles"
+    },
+    "slab_startup_check": {
+      "cases": [
+        "unbraced-slab",
+        "braced-slab"
+      ],
+      "purpose": "Check stable startup on the native rigid plane before any added load. Stopped intentionally; raw data retained."
+    },
+    "initial_stiff_pilot_parameters": {
+      "mu_Pa": 1000000.0,
+      "bulk_Pa": 5000000.0,
+      "foundation": "Bottom two particle layers fixed to their reference positions; velocity and affine field zeroed after each step",
+      "cases": {
+        "unbraced": {
+          "particle_count": 7704,
+          "mass_kg": 29.388427734375
+        },
+        "braced": {
+          "particle_count": 9192,
+          "mass_kg": 35.064697265625
+        }
+      }
+    }
+  }
+}

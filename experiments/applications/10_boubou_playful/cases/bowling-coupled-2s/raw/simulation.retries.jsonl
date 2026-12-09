@@ -1,0 +1,3 @@
+{"time":0,"rejected_dt":0.0025000000000000001,"error":"Solid wall grid contact requires finite position correction; reduce dt or inspect contact geometry"}
+{"time":0,"rejected_dt":0.00125,"error":"Solid wall grid contact requires finite position correction; reduce dt or inspect contact geometry"}
+{"time":0,"rejected_dt":0.00062500000000000001,"error":"Solid wall grid contact requires finite position correction; reduce dt or inspect contact geometry"}

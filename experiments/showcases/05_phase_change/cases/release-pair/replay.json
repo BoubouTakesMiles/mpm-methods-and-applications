@@ -1,0 +1,35 @@
+{
+  "id": "05_phase_change/release-pair",
+  "name": "release-pair",
+  "unit": "05_phase_change",
+  "path": "experiments/showcases/05_phase_change/cases/release-pair",
+  "role": "main",
+  "report_locator": "Part II, Heat transport and phase change; Appendix A melting comparison images",
+  "inclusion_reason": "Stationary fronts, mechanical release and thermal-cycle/refinement checks explicitly cited.",
+  "build": "melting_check",
+  "command": [
+    "{root}/software/builds/melting_check/original.exe",
+    "{root}/experiments/showcases/05_phase_change/cases/release-pair/inputs/release-pair.txt",
+    "{output}/release-pair"
+  ],
+  "environment": {},
+  "output_prefix": "release-pair",
+  "inputs": [
+    "experiments/showcases/05_phase_change/cases/release-pair/inputs/release-pair.txt"
+  ],
+  "raw": [
+    "experiments/showcases/05_phase_change/cases/release-pair/raw/release-pair.bin",
+    "experiments/showcases/05_phase_change/cases/release-pair/raw/release-pair.frames.csv",
+    "experiments/showcases/05_phase_change/cases/release-pair/raw/release-pair.log",
+    "experiments/showcases/05_phase_change/cases/release-pair/raw/release-pair.mixed.jsonl",
+    "experiments/showcases/05_phase_change/cases/release-pair/raw/release-pair.particle_heat.jsonl",
+    "experiments/showcases/05_phase_change/cases/release-pair/raw/release-pair.projection.jsonl",
+    "experiments/showcases/05_phase_change/cases/release-pair/raw/release-pair.regions.jsonl",
+    "experiments/showcases/05_phase_change/cases/release-pair/raw/release-pair.spray.jsonl",
+    "experiments/showcases/05_phase_change/cases/release-pair/raw/release-pair.status.txt",
+    "experiments/showcases/05_phase_change/cases/release-pair/raw/release-pair.steps.csv"
+  ],
+  "fields": 38,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/05_phase_change/cases/release-pair/record.json"
+}

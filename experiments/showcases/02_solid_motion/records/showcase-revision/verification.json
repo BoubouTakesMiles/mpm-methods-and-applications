@@ -1,0 +1,189 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\showcase-revision\\verification.json",
+  "source_sha256": "068a769918606dd93cd21d5fdc719d911200df8fe205d848a3b3d5eddbb48764",
+  "selection": [
+    "rotation-PIC",
+    "release-PIC",
+    "rotation-FLIP",
+    "release-FLIP",
+    "rotation-blend05",
+    "release-blend05",
+    "rotation-APIC",
+    "release-APIC"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "simulations_completed": 12,
+    "simulation_failures": 0,
+    "simulation_retries": 0,
+    "source_unchanged": {
+      "averaged_bulk.cuh": true,
+      "brittle_check.cu": true,
+      "checkpoint.cuh": true,
+      "connect.cuh": true,
+      "contact_fallback.hpp": true,
+      "contact_precise.cuh": true,
+      "contact_primal.hpp": true,
+      "coupled_variational.cuh": true,
+      "course_check.cu": true,
+      "hybrid_check.cu": true,
+      "integrated_kernels.cuh": true,
+      "integrated_mixed.cuh": true,
+      "mpm.cu": true,
+      "mpm_core.cuh": true,
+      "objects.cuh": true,
+      "particle_bulk.cuh": true,
+      "phase_contact.cuh": true,
+      "pressure_boundary.cuh": true,
+      "progress.hpp": true,
+      "reference_svd.cuh": true,
+      "region_transfer.cuh": true,
+      "simultaneous_contact.cuh": true,
+      "solid_wall.cuh": true,
+      "spray.cuh": true
+    },
+    "all_states_finite": true,
+    "mass_phase_enthalpy_constant_in_new_mechanical_runs": true,
+    "comparisons_use_common_camera_and_colour_range": true,
+    "media_cases": 25,
+    "gifs": 50,
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.3.0",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.3",
+    "Pillow": "11.2.1",
+    "vtk": "9.5.2 (ParaView Python)",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 566.26",
+    "records": [
+      {
+        "id": "rotation-PIC",
+        "frames": 101,
+        "particles": 512,
+        "raw_hashes": {
+          "rotation-PIC.bin": "fd4240c0f5a43eae467cbff00efe60151e7a7679fb977ae681f17ce31ae6d002",
+          "rotation-PIC.frames.csv": "101138a92aa56f6d143a71ea6c29a26f19e4261cb79fc7a4638ede31963e69ca",
+          "rotation-PIC.log": "4b81aee5cd8dfc0067379dec91af9879495aa2f9791e74a42240ad112ff263d4",
+          "rotation-PIC.mixed.jsonl": "7f5fa00308fe6ffc515013e85ed0eb7a017503cc8491d0f8b4c48913561b72cc",
+          "rotation-PIC.projection.jsonl": "d5006939fa07524970211bdd19b09caa3efee59c5b6830b3b267101538c60860",
+          "rotation-PIC.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "rotation-PIC.spray.jsonl": "dce99aa3762465fab87006054d1c04157d36ff1a8f5020653d3ad3c60a9c437b",
+          "rotation-PIC.status.txt": "34b291c8892dedcf71ec8ae7bf460fb8a07e698c1026b03936b065bba42b2574",
+          "rotation-PIC.steps.csv": "7778fafac43858fab8c672df0c0f5f4ee990b9d8ea2aeec845cbd44525103fb2"
+        }
+      },
+      {
+        "id": "release-PIC",
+        "frames": 101,
+        "particles": 512,
+        "raw_hashes": {
+          "release-PIC.bin": "b70c2aabd1549c64e70fa32af872949d9df97c19669573b9d3d6501bc00ef7ed",
+          "release-PIC.frames.csv": "d526ac499779cfec532b8ee75a521ab4c807a3192227404246abb5213b1c8760",
+          "release-PIC.log": "1f707938c6a01ed950ccc6ca344dbcfcbf32be184051d62421b13502af62d084",
+          "release-PIC.mixed.jsonl": "070fb436ef0628d3d4d2c3020113ef9ce6ed97da725947a0940d4625714926b4",
+          "release-PIC.projection.jsonl": "ec3c8fa4693c3a48fdd61b2e2dead5b697af41e03b109ee2e31284fa5bafa6d0",
+          "release-PIC.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "release-PIC.spray.jsonl": "ae9cec0a6da9ed42700d3d8c6760cc7e59a3e8d85505c30011282ef50fff506a",
+          "release-PIC.status.txt": "4bd064a01f892c89221c22119db523414eefee64ed9470c182ef6cf5beeb7ebe",
+          "release-PIC.steps.csv": "c6c68e5978c7bf3c62df3e3cf277f3a061668eb0087ff855a47f3fb9a3f1d0bb"
+        }
+      },
+      {
+        "id": "rotation-FLIP",
+        "frames": 101,
+        "particles": 512,
+        "raw_hashes": {
+          "rotation-FLIP.bin": "3535e43914c562ec5eb82977e07be38c90077838ce51a21f42c9abfedd9da824",
+          "rotation-FLIP.frames.csv": "101138a92aa56f6d143a71ea6c29a26f19e4261cb79fc7a4638ede31963e69ca",
+          "rotation-FLIP.log": "4b81aee5cd8dfc0067379dec91af9879495aa2f9791e74a42240ad112ff263d4",
+          "rotation-FLIP.mixed.jsonl": "6349cd519960494f8a115eaa1693d1d29b2dbffea1a98e7eeb3fc8162bf9a81c",
+          "rotation-FLIP.projection.jsonl": "d5006939fa07524970211bdd19b09caa3efee59c5b6830b3b267101538c60860",
+          "rotation-FLIP.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "rotation-FLIP.spray.jsonl": "dce99aa3762465fab87006054d1c04157d36ff1a8f5020653d3ad3c60a9c437b",
+          "rotation-FLIP.status.txt": "34b291c8892dedcf71ec8ae7bf460fb8a07e698c1026b03936b065bba42b2574",
+          "rotation-FLIP.steps.csv": "a95f8d120b8d41e1f1e7ffef195625f4c5acf61f8fa7bdeb3b6a2ed9f72de2a8"
+        }
+      },
+      {
+        "id": "release-FLIP",
+        "frames": 101,
+        "particles": 512,
+        "raw_hashes": {
+          "release-FLIP.bin": "3ed148f692122b53a8553eda193410a4340e82e2b9e502046bd5db03c47709e7",
+          "release-FLIP.frames.csv": "d526ac499779cfec532b8ee75a521ab4c807a3192227404246abb5213b1c8760",
+          "release-FLIP.log": "1f707938c6a01ed950ccc6ca344dbcfcbf32be184051d62421b13502af62d084",
+          "release-FLIP.mixed.jsonl": "03d223c803953349baf811c9396c3977bde0c11b7b53e4479b44d308a842d33a",
+          "release-FLIP.projection.jsonl": "ec3c8fa4693c3a48fdd61b2e2dead5b697af41e03b109ee2e31284fa5bafa6d0",
+          "release-FLIP.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "release-FLIP.spray.jsonl": "ae9cec0a6da9ed42700d3d8c6760cc7e59a3e8d85505c30011282ef50fff506a",
+          "release-FLIP.status.txt": "4bd064a01f892c89221c22119db523414eefee64ed9470c182ef6cf5beeb7ebe",
+          "release-FLIP.steps.csv": "750fe95a5722fb5529fada7fc5a43256d66407fbb4476354f47e5421bdd6ea1c"
+        }
+      },
+      {
+        "id": "rotation-blend05",
+        "frames": 101,
+        "particles": 512,
+        "raw_hashes": {
+          "rotation-blend05.bin": "cec8396fb939479f6b04c9c63d0d9a4bbbbb5fb1dca44e4e162f362ceca8526e",
+          "rotation-blend05.frames.csv": "101138a92aa56f6d143a71ea6c29a26f19e4261cb79fc7a4638ede31963e69ca",
+          "rotation-blend05.log": "4b81aee5cd8dfc0067379dec91af9879495aa2f9791e74a42240ad112ff263d4",
+          "rotation-blend05.mixed.jsonl": "e35633f64135bf3fd68f9b0aa97dc0c2b5025a5bb7e393a2138032d5d5d2abbe",
+          "rotation-blend05.projection.jsonl": "d5006939fa07524970211bdd19b09caa3efee59c5b6830b3b267101538c60860",
+          "rotation-blend05.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "rotation-blend05.spray.jsonl": "dce99aa3762465fab87006054d1c04157d36ff1a8f5020653d3ad3c60a9c437b",
+          "rotation-blend05.status.txt": "34b291c8892dedcf71ec8ae7bf460fb8a07e698c1026b03936b065bba42b2574",
+          "rotation-blend05.steps.csv": "ce0e5b42eb62d2a8a76cef4947c5ae264592f4cc25f7c29fa636829a25ab5cb5"
+        }
+      },
+      {
+        "id": "release-blend05",
+        "frames": 101,
+        "particles": 512,
+        "raw_hashes": {
+          "release-blend05.bin": "bb9aa4fe0e36e242b1e2a802ba2be5e57279f4455ba85103424dfc4e150ea51f",
+          "release-blend05.frames.csv": "d526ac499779cfec532b8ee75a521ab4c807a3192227404246abb5213b1c8760",
+          "release-blend05.log": "1f707938c6a01ed950ccc6ca344dbcfcbf32be184051d62421b13502af62d084",
+          "release-blend05.mixed.jsonl": "bc718d1139ad3d0d0530a1baeafc7fae3a3de950c84cc5a6a06dd21c87cc21e6",
+          "release-blend05.projection.jsonl": "ec3c8fa4693c3a48fdd61b2e2dead5b697af41e03b109ee2e31284fa5bafa6d0",
+          "release-blend05.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "release-blend05.spray.jsonl": "ae9cec0a6da9ed42700d3d8c6760cc7e59a3e8d85505c30011282ef50fff506a",
+          "release-blend05.status.txt": "4bd064a01f892c89221c22119db523414eefee64ed9470c182ef6cf5beeb7ebe",
+          "release-blend05.steps.csv": "f6d4164283904b6a039413417cb018fc38f57d777889b6378b20ab2d44cff6cc"
+        }
+      },
+      {
+        "id": "rotation-APIC",
+        "frames": 101,
+        "particles": 512,
+        "raw_hashes": {
+          "rotation-APIC.bin": "f89bab61e9b77b5896d7859e7f145ed077db7e16c115e50c751c0b38719e6221",
+          "rotation-APIC.frames.csv": "101138a92aa56f6d143a71ea6c29a26f19e4261cb79fc7a4638ede31963e69ca",
+          "rotation-APIC.log": "4b81aee5cd8dfc0067379dec91af9879495aa2f9791e74a42240ad112ff263d4",
+          "rotation-APIC.mixed.jsonl": "b8ea798b51b2b21040a8005897b95bb7a1af11c174415b6e8494df4e890e504f",
+          "rotation-APIC.projection.jsonl": "d5006939fa07524970211bdd19b09caa3efee59c5b6830b3b267101538c60860",
+          "rotation-APIC.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "rotation-APIC.spray.jsonl": "dce99aa3762465fab87006054d1c04157d36ff1a8f5020653d3ad3c60a9c437b",
+          "rotation-APIC.status.txt": "34b291c8892dedcf71ec8ae7bf460fb8a07e698c1026b03936b065bba42b2574",
+          "rotation-APIC.steps.csv": "0ed3ca46d95152438ba7a308f54b7d2b532c3c6f900e85083d7a85b5d7dd9df8"
+        }
+      },
+      {
+        "id": "release-APIC",
+        "frames": 101,
+        "particles": 512,
+        "raw_hashes": {
+          "release-APIC.bin": "263f83f2d9f29dab035b2d79dceb4ada2a36cc27352d7a47a3420b30d4af7574",
+          "release-APIC.frames.csv": "d526ac499779cfec532b8ee75a521ab4c807a3192227404246abb5213b1c8760",
+          "release-APIC.log": "1f707938c6a01ed950ccc6ca344dbcfcbf32be184051d62421b13502af62d084",
+          "release-APIC.mixed.jsonl": "562742bee65421b8553cf4f1fdd436a6b8e683f0b627e94c77c4ce6ec789c673",
+          "release-APIC.projection.jsonl": "ec3c8fa4693c3a48fdd61b2e2dead5b697af41e03b109ee2e31284fa5bafa6d0",
+          "release-APIC.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "release-APIC.spray.jsonl": "ae9cec0a6da9ed42700d3d8c6760cc7e59a3e8d85505c30011282ef50fff506a",
+          "release-APIC.status.txt": "4bd064a01f892c89221c22119db523414eefee64ed9470c182ef6cf5beeb7ebe",
+          "release-APIC.steps.csv": "cc65f9d5997c518b03f9836d51cfe039a4d54306a38d71cd802510241a14bee4"
+        }
+      }
+    ]
+  }
+}

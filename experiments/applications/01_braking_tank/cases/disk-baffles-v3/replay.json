@@ -1,0 +1,35 @@
+{
+  "id": "01_braking_tank/disk-baffles-v3",
+  "name": "disk-baffles-v3",
+  "unit": "01_braking_tank",
+  "path": "experiments/applications/01_braking_tank/cases/disk-baffles-v3",
+  "role": "main",
+  "report_locator": "Part III, Application: cylindrical braking tank",
+  "inclusion_reason": "Selected equal-mass unbaffled/perforated-disk comparison.",
+  "build": "braking_tank",
+  "command": [
+    "{root}/software/builds/braking_tank/original.exe",
+    "{root}/experiments/applications/01_braking_tank/cases/disk-baffles-v3/inputs/disk-baffles-v3.txt",
+    "{output}/disk-baffles-v3"
+  ],
+  "environment": {},
+  "output_prefix": "disk-baffles-v3",
+  "inputs": [
+    "experiments/applications/01_braking_tank/cases/disk-baffles-v3/inputs/disk-baffles-v3.txt"
+  ],
+  "raw": [
+    "experiments/applications/01_braking_tank/cases/disk-baffles-v3/raw/disk-baffles-v3.bin",
+    "experiments/applications/01_braking_tank/cases/disk-baffles-v3/raw/disk-baffles-v3.connection.jsonl",
+    "experiments/applications/01_braking_tank/cases/disk-baffles-v3/raw/disk-baffles-v3.frames.csv",
+    "experiments/applications/01_braking_tank/cases/disk-baffles-v3/raw/disk-baffles-v3.geometry.jsonl",
+    "experiments/applications/01_braking_tank/cases/disk-baffles-v3/raw/disk-baffles-v3.log",
+    "experiments/applications/01_braking_tank/cases/disk-baffles-v3/raw/disk-baffles-v3.projection.jsonl",
+    "experiments/applications/01_braking_tank/cases/disk-baffles-v3/raw/disk-baffles-v3.regions.jsonl",
+    "experiments/applications/01_braking_tank/cases/disk-baffles-v3/raw/disk-baffles-v3.spray.jsonl",
+    "experiments/applications/01_braking_tank/cases/disk-baffles-v3/raw/disk-baffles-v3.status.txt",
+    "experiments/applications/01_braking_tank/cases/disk-baffles-v3/raw/disk-baffles-v3.steps.csv"
+  ],
+  "fields": 38,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/applications/01_braking_tank/cases/disk-baffles-v3/record.json"
+}

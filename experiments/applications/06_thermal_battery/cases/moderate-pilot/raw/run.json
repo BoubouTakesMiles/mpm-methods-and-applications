@@ -1,0 +1,20 @@
+{
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\exergy-battery\\scene.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\exergy-battery\\inputs\\capsule.particles.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\exergy-battery\\runs\\moderate-pilot\\simulation",
+    "320",
+    ".002",
+    "10",
+    "25000",
+    "32",
+    "1",
+    "0"
+  ],
+  "start_utc": "2026-11-26T14:31:11Z",
+  "driver_sha256": "ef1b0a8e937ce119130b21be497a25546763bd48b5d6fcc26c587fba4fe3cb32",
+  "exe_sha256": "3b0267a203fbe9563116d11104d4a1f58359187f4581f8aa5af02573d3f985c1",
+  "input_sha256": "bee985c7d6cdf5000a075f2f24164ad743d8bfac1cf791bd5d61168dc58316c1",
+  "exit_code": 0,
+  "wall_seconds": 2.077999999994063
+}

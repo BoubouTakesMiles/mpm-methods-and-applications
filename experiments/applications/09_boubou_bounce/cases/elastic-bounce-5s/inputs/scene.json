@@ -1,0 +1,36 @@
+{
+  "word": "BOUBOU",
+  "particle_count": 9950,
+  "duration_s": 5,
+  "lift_m": 0.06,
+  "floor_y_m": 0.1875,
+  "particle_spacing_m": 0.005405405405405406,
+  "heat_transfer": false,
+  "conductivity": 0,
+  "initial_temperature_K": 290,
+  "phase": "solid",
+  "purely_elastic": true,
+  "plastic_projection": false,
+  "density_kg_m3": 1000,
+  "shear_modulus_Pa": 20000,
+  "bulk_modulus_Pa": 100000,
+  "viscosity_Pa_s": 0,
+  "gravity_m_s2": [
+    0,
+    -9.81,
+    0
+  ],
+  "mechanical_grid": 64,
+  "unused_thermal_grid": 8,
+  "transfer": "99.5% FLIP / 0.5% PIC",
+  "dt_cap_s": 0.0025,
+  "time_step_rule": "min(cap, 0.8 * native speed limit, time to next saved frame); rejected steps halve dt with particle rollback",
+  "output_interval_s": 0.025,
+  "retaining_walls": {
+    "x_min": 0.08,
+    "x_max": 0.92,
+    "z_min": 0.25,
+    "z_max": 0.75
+  },
+  "purpose": "User-approved soft elastic letters, released above a floor, with substantial rebound. No heat solve or phase change. Demonstration material, not calibrated rubber."
+}

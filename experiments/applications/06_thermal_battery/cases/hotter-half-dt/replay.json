@@ -1,0 +1,40 @@
+{
+  "id": "06_thermal_battery/hotter-half-dt",
+  "name": "hotter-half-dt",
+  "unit": "06_thermal_battery",
+  "path": "experiments/applications/06_thermal_battery/cases/hotter-half-dt",
+  "role": "supporting",
+  "report_locator": "Part III, Application: phase-change thermal battery and exergy",
+  "inclusion_reason": "Selected refined comparison and coarse, grid-only and half-step sensitivity evidence explicitly discussed.",
+  "build": "thermal_battery",
+  "command": [
+    "{root}/software/builds/thermal_battery/original.exe",
+    "{root}/experiments/applications/06_thermal_battery/cases/hotter-half-dt/inputs/capsule.particles.txt",
+    "{output}/simulation",
+    "360",
+    ".001",
+    "10",
+    "25000",
+    "32",
+    "1",
+    "0"
+  ],
+  "environment": {},
+  "output_prefix": "simulation",
+  "inputs": [
+    "experiments/applications/06_thermal_battery/cases/hotter-half-dt/inputs/capsule.particles.txt"
+  ],
+  "raw": [
+    "experiments/applications/06_thermal_battery/cases/hotter-half-dt/raw/run.json",
+    "experiments/applications/06_thermal_battery/cases/hotter-half-dt/raw/run.log",
+    "experiments/applications/06_thermal_battery/cases/hotter-half-dt/raw/scene.cu",
+    "experiments/applications/06_thermal_battery/cases/hotter-half-dt/raw/simulation.bin",
+    "experiments/applications/06_thermal_battery/cases/hotter-half-dt/raw/simulation.frames.csv",
+    "experiments/applications/06_thermal_battery/cases/hotter-half-dt/raw/simulation.heat.csv",
+    "experiments/applications/06_thermal_battery/cases/hotter-half-dt/raw/simulation.status.txt",
+    "experiments/applications/06_thermal_battery/cases/hotter-half-dt/raw/simulation.steps.csv"
+  ],
+  "fields": 8,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/applications/06_thermal_battery/cases/hotter-half-dt/record.json"
+}

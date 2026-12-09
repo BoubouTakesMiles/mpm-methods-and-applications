@@ -1,0 +1,9 @@
+completed_steps=183
+simulated_seconds=0.44594116210937512
+requested_seconds=2
+saved_frames=18
+particles=9950
+wall_seconds=236.98142949999993
+rejected_attempts=43
+heat_transfer=disabled
+error=Object contact sweep or simultaneous contact failed; reduce dt or inspect geometry

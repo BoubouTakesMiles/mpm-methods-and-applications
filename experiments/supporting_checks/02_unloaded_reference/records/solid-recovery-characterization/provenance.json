@@ -1,0 +1,67 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\solid-recovery-characterization\\provenance.json",
+  "source_sha256": "13e7afa11965a786a4d34b38ac6b82bf26e8c31749a329b1eefb9501a102117b",
+  "selection": [
+    "rest-control"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "source_hashes": {
+      "averaged_bulk.cuh": "08add8edba4dd75a1023fc0733d851c736dcaba12901e207eac42192c8fa3f67",
+      "brittle_check.cu": "efea8f31ad9057bfa134aebd8d33b765c7ac31f235fce72d85eb8950a29772c4",
+      "checkpoint.cuh": "f2108d10b60218366622463d050ce2ab05a6c2239f07addf953b67cf6c126fad",
+      "connect.cuh": "8eda646003ab587af62f7e6cbb3d871c61089c6ab8f2449c2e660e229abd600f",
+      "contact_fallback.hpp": "e803ed6d4fc64fe840735a2d2d69747fc2d0f5fb804df51801a4081a4db9ff70",
+      "contact_precise.cuh": "94a6177420ae7c816065d5e69ce6689350948e2ce099d84df228c0c8ba6f7ec7",
+      "contact_primal.hpp": "6708f933d05b8406d8ed77a5dafd26f9cd4a154f46f72bcbf6c54a43a5045744",
+      "coupled_variational.cuh": "2c858f2a967522df33f62b45efb40cc53b990a5cc9aeda873a8a3d73976ac16a",
+      "course_check.cu": "5c975a42c8ece92cd057607fb63c4f51a02d978fdfeca271974bd6e39cd9663c",
+      "hybrid_check.cu": "c8a1d8b816e140d6ca86c4ff1fc09bfba6520de2da4dec566caa7d36817b89bc",
+      "integrated_kernels.cuh": "c4307463e454ae83b73d05e0e05da509ee80090c48c4d693f871f5ffab59cf76",
+      "integrated_mixed.cuh": "dd2a36608d8a11640ba9544ae02558d2c6a01a5e2852329068873ebdd3e2d1fd",
+      "mpm.cu": "c43168e9a834d90695d2df6ef4e1b7a916d64af3f9a251c769e74203443a556e",
+      "mpm_core.cuh": "bb95fde7d22a8e5e4d06e9873a3165e73c3cf5d70731b2ca66f4f8486e2cca7f",
+      "objects.cuh": "5f08df85b63fb2334ef20b572f1e498ce21600f2aa6bcf2a00eca7b8bf50c3a5",
+      "particle_bulk.cuh": "7b1f8212ae53fc30b690dfeb41d421ba25bb364c9845c95c7e703506aa4f72bc",
+      "phase_contact.cuh": "9ac45516e1eef140f066e6b664b9d60f1fbfa531c817575372cf8ce344354875",
+      "pressure_boundary.cuh": "b21e12bfb27930fe5248b0839a3b1c740d49cbc5392aad91d04f88da8a59af7f",
+      "progress.hpp": "1da3a75c1a9c9247a664e1a031734ddf1fdc70f7df49ea35e60eb93e3a909c43",
+      "reference_svd.cuh": "eb342530ffe0ef3e6c56b2266c908a2f5531f40c3b00fcdd614c72169745c897",
+      "region_transfer.cuh": "513c7b7fb7dac85b6dd2b3758fdb9694bde5280ddd7a05d316297a98d60c90ec",
+      "simultaneous_contact.cuh": "93e927fc243d213f357a92f851b53566a9a88b62e0e67788429cb32e2e2fc57d",
+      "solid_wall.cuh": "3c13eda64c655ca9428b8b57194eab6aa50526db3f14990126a22e708ccd7556",
+      "spray.cuh": "e94b3d3e6022c2960fdfc062cb7ec79e77dcb480ffad7c8582ee16e7ced66cd2"
+    },
+    "harness_sha256": "edd3442a352e9812ae9a886da1acaf01731cee1ebaf221e24610df98f57ff78b",
+    "driver_sha256": "c96ab7cc8ca78fc226ebb08a5659dde4eb5469fa416dd5650bfa1035ecb3df79",
+    "executable_sha256": "7739c7c8fc0f5d17fc573f8f7c28b72b389ad0cd36851de61d48c41a31ea5354",
+    "protocol_sha256": "0d45a95f21522c9bdac734652726f43ad9c2feddd45dc79d4eda8a09e8bc4fb4",
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2024 NVIDIA Corporation\nBuilt on Wed_Oct_30_01:18:48_Pacific_Daylight_Time_2024\nCuda compilation tools, release 12.6, V12.6.85\nBuild cuda_12.6.r12.6/compiler.35059454_0\n",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 566.26\n",
+    "cases": [
+      {
+        "id": "rest-control",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\solid-recovery-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\solid-recovery-characterization\\inputs\\rest-control.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\solid-recovery-characterization\\runs\\rest-control"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\rest-control.bin": "2825a6f1b5953858a645c74ddee6595819bf70817ff784fb52abe72884a136b4",
+          "runs\\rest-control.frames.csv": "6c65c1cc6b24ca420b48e316a18a147ad8cca338a67ddd48664278dcfb2e6edb",
+          "runs\\rest-control.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "runs\\rest-control.mixed.jsonl": "581cf050d63115a922fe6f9daf701f8a50f5827d9c61d0bf19a0624ad1977bbf",
+          "runs\\rest-control.projection.jsonl": "47de92cbcfe7bd5c602b17a0f91b21fadf8320ffe3385ee1df0f934674d8e24f",
+          "runs\\rest-control.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\rest-control.spray.jsonl": "6bf505e20a3f0a847682d443b9f5729c63e4045c3d358a2c72e2b4c79d3c3854",
+          "runs\\rest-control.status.txt": "bc14af5898743a297288c1751975d7b862e898fe033d7b913638eb0698fbc7fe",
+          "runs\\rest-control.steps.csv": "4c8868d462862a280c3335e5e7174f41bacb680d23717418667ed10bc5fc94e6"
+        }
+      }
+    ],
+    "live_source_unchanged": true
+  }
+}

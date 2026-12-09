@@ -1,0 +1,21 @@
+{
+  "id": "liquid-solid",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\liquid-solid.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\liquid-solid"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\liquid-solid.bin": "862617b80420a8e1cf55409470b623452f7cb03934649027d22189de241a204d",
+    "runs\\liquid-solid.frames.csv": "c833be94f5e9e9eed572851b17f486bc747f9bef911073f6fa6998accbb69877",
+    "runs\\liquid-solid.log": "239d259fd68e27e4b14dba41b75710723bcd3cf842a33d40510c5bd55d9c7cb4",
+    "runs\\liquid-solid.mixed.jsonl": "881b915cc5b570d3b52a21bc510003d693b1fcb7569b529418a4f6730997bdd8",
+    "runs\\liquid-solid.region-0.projection.jsonl": "ce402d397eb4aed1b41b1feb759aea0376151e0a0598c76f0cb029fc51eee475",
+    "runs\\liquid-solid.region-512.projection.jsonl": "0b586e813356e3cf54795ed95b43f009abb4f052e732568b8ae5f1e162946a57",
+    "runs\\liquid-solid.regions.jsonl": "6acc4ebed7a8dc87cd3b852228cb481dcf9495ab9cf5199d92af27af8491e2c2",
+    "runs\\liquid-solid.spray.jsonl": "94167b1b20f63a296491b265e3e720b1e79f2fbda2f5fe69352262d53f32c4c9",
+    "runs\\liquid-solid.status.txt": "63f522dc77cf3804d365775839e027649214563ca34f5f59663a6714a329a8ce",
+    "runs\\liquid-solid.steps.csv": "c511271663d44ee475a1b17f2c43700b6033d99167b098f47467f8c142911b56"
+  }
+}

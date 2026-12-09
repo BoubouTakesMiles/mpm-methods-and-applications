@@ -1,0 +1,30 @@
+{
+  "result_type": "prescribed rigid knockdown animation, not MPM simulation",
+  "particle_count": 9950,
+  "saved_frames": 81,
+  "simulated_time_s": null,
+  "animation_time_s": 2.0,
+  "completed_requested_duration": true,
+  "wall_seconds": 0.33603850001236424,
+  "all_saved_values_finite": true,
+  "maximum_rotation_orthogonality_error": 4.440892098500626e-16,
+  "minimum_sample_floor_gap_m": 0.0,
+  "motion_source": "User-approved explicit poses and ball trajectory, not simulated forces or impacts",
+  "final_letter_tilts_deg": [
+    90.00021367926101,
+    90.00161735776669,
+    90.00230291133163,
+    90.02410031564487,
+    89.98853302402935,
+    90.0199467998083
+  ],
+  "software": {
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "numpy": "2.3.0"
+  },
+  "limitations": [
+    "Prescribed presentation animation, not a successful MPM bowling result.",
+    "Generated states use the 38-field render format but do not record solver evolution.",
+    "No contact-based collision or energy conservation claim is made."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "04_extrusion/extrusion-full-mu5",
+  "name": "extrusion-full-mu5",
+  "unit": "04_extrusion",
+  "path": "experiments/applications/04_extrusion/cases/extrusion-full-mu5",
+  "role": "main",
+  "report_locator": "Part III, Application: extrusion and viscosity",
+  "inclusion_reason": "Selected full-chamber 5 and 200 Pa s comparison.",
+  "build": "application_v6",
+  "command": [
+    "{root}/software/builds/application_v6/original.exe",
+    "{root}/experiments/applications/04_extrusion/cases/extrusion-full-mu5/inputs/extrusion-full-mu5.txt",
+    "{output}/extrusion-full-mu5"
+  ],
+  "environment": {},
+  "output_prefix": "extrusion-full-mu5",
+  "inputs": [
+    "experiments/applications/04_extrusion/cases/extrusion-full-mu5/inputs/extrusion-full-mu5.txt"
+  ],
+  "raw": [
+    "experiments/applications/04_extrusion/cases/extrusion-full-mu5/raw/extrusion-full-mu5.bin",
+    "experiments/applications/04_extrusion/cases/extrusion-full-mu5/raw/extrusion-full-mu5.connection.jsonl",
+    "experiments/applications/04_extrusion/cases/extrusion-full-mu5/raw/extrusion-full-mu5.frames.csv",
+    "experiments/applications/04_extrusion/cases/extrusion-full-mu5/raw/extrusion-full-mu5.geometry.jsonl",
+    "experiments/applications/04_extrusion/cases/extrusion-full-mu5/raw/extrusion-full-mu5.log",
+    "experiments/applications/04_extrusion/cases/extrusion-full-mu5/raw/extrusion-full-mu5.projection.jsonl",
+    "experiments/applications/04_extrusion/cases/extrusion-full-mu5/raw/extrusion-full-mu5.regions.jsonl",
+    "experiments/applications/04_extrusion/cases/extrusion-full-mu5/raw/extrusion-full-mu5.spray.jsonl",
+    "experiments/applications/04_extrusion/cases/extrusion-full-mu5/raw/extrusion-full-mu5.status.txt",
+    "experiments/applications/04_extrusion/cases/extrusion-full-mu5/raw/extrusion-full-mu5.steps.csv",
+    "experiments/applications/04_extrusion/cases/extrusion-full-mu5/raw/extrusion-full-mu5.stress.csv"
+  ],
+  "fields": 38,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/applications/04_extrusion/cases/extrusion-full-mu5/record.json"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "02_solid_motion/rotation-FLIP",
+  "name": "rotation-FLIP",
+  "unit": "02_solid_motion",
+  "path": "experiments/showcases/02_solid_motion/cases/rotation-FLIP",
+  "role": "main",
+  "report_locator": "Part II, Solid motion and transfer choices",
+  "inclusion_reason": "Four transfer choices for rotation and stretched-block release.",
+  "build": "solid_showcase",
+  "command": [
+    "{root}/software/builds/solid_showcase/original.exe",
+    "{root}/experiments/showcases/02_solid_motion/cases/rotation-FLIP/inputs/rotation-FLIP.txt",
+    "{output}/rotation-FLIP"
+  ],
+  "environment": {},
+  "output_prefix": "rotation-FLIP",
+  "inputs": [
+    "experiments/showcases/02_solid_motion/cases/rotation-FLIP/inputs/rotation-FLIP.txt"
+  ],
+  "raw": [
+    "experiments/showcases/02_solid_motion/cases/rotation-FLIP/raw/rotation-FLIP.bin",
+    "experiments/showcases/02_solid_motion/cases/rotation-FLIP/raw/rotation-FLIP.frames.csv",
+    "experiments/showcases/02_solid_motion/cases/rotation-FLIP/raw/rotation-FLIP.log",
+    "experiments/showcases/02_solid_motion/cases/rotation-FLIP/raw/rotation-FLIP.mixed.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-FLIP/raw/rotation-FLIP.projection.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-FLIP/raw/rotation-FLIP.regions.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-FLIP/raw/rotation-FLIP.spray.jsonl",
+    "experiments/showcases/02_solid_motion/cases/rotation-FLIP/raw/rotation-FLIP.status.txt",
+    "experiments/showcases/02_solid_motion/cases/rotation-FLIP/raw/rotation-FLIP.steps.csv"
+  ],
+  "fields": 37,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/02_solid_motion/cases/rotation-FLIP/record.json"
+}

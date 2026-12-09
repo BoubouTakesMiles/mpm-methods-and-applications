@@ -1,0 +1,35 @@
+{
+  "id": "03_liquid_motion/liquid-solid-halfdt",
+  "name": "liquid-solid-halfdt",
+  "unit": "03_liquid_motion",
+  "path": "experiments/showcases/03_liquid_motion/cases/liquid-solid-halfdt",
+  "role": "supporting",
+  "report_locator": "Part II, Liquid motion, viscosity and interaction; Appendix A liquid comparison images",
+  "inclusion_reason": "Four viscosity showcases; wall and solid contact; liquid checks named or illustrated in Appendix A.",
+  "build": "liquid_check",
+  "command": [
+    "{root}/software/builds/liquid_check/original.exe",
+    "{root}/experiments/showcases/03_liquid_motion/cases/liquid-solid-halfdt/inputs/liquid-solid-halfdt.txt",
+    "{output}/liquid-solid-halfdt"
+  ],
+  "environment": {},
+  "output_prefix": "liquid-solid-halfdt",
+  "inputs": [
+    "experiments/showcases/03_liquid_motion/cases/liquid-solid-halfdt/inputs/liquid-solid-halfdt.txt"
+  ],
+  "raw": [
+    "experiments/showcases/03_liquid_motion/cases/liquid-solid-halfdt/raw/liquid-solid-halfdt.bin",
+    "experiments/showcases/03_liquid_motion/cases/liquid-solid-halfdt/raw/liquid-solid-halfdt.frames.csv",
+    "experiments/showcases/03_liquid_motion/cases/liquid-solid-halfdt/raw/liquid-solid-halfdt.log",
+    "experiments/showcases/03_liquid_motion/cases/liquid-solid-halfdt/raw/liquid-solid-halfdt.mixed.jsonl",
+    "experiments/showcases/03_liquid_motion/cases/liquid-solid-halfdt/raw/liquid-solid-halfdt.region-0.projection.jsonl",
+    "experiments/showcases/03_liquid_motion/cases/liquid-solid-halfdt/raw/liquid-solid-halfdt.region-512.projection.jsonl",
+    "experiments/showcases/03_liquid_motion/cases/liquid-solid-halfdt/raw/liquid-solid-halfdt.regions.jsonl",
+    "experiments/showcases/03_liquid_motion/cases/liquid-solid-halfdt/raw/liquid-solid-halfdt.spray.jsonl",
+    "experiments/showcases/03_liquid_motion/cases/liquid-solid-halfdt/raw/liquid-solid-halfdt.status.txt",
+    "experiments/showcases/03_liquid_motion/cases/liquid-solid-halfdt/raw/liquid-solid-halfdt.steps.csv"
+  ],
+  "fields": 38,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/03_liquid_motion/cases/liquid-solid-halfdt/record.json"
+}

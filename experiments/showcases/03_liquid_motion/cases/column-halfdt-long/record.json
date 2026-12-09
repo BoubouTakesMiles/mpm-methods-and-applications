@@ -1,0 +1,20 @@
+{
+  "id": "column-halfdt-long",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\column-halfdt-long.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\column-halfdt-long"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\column-halfdt-long.bin": "adfb76437801bbfa3e332bdbdf4c1bd49d84c55854bbb87b77c61930bfd73fe2",
+    "runs\\column-halfdt-long.connection.jsonl": "b81aafc9914c7ab7b8dbb68ff10716ba4e6c3950edf86c23419e9fa316a0fa3c",
+    "runs\\column-halfdt-long.frames.csv": "d3962ec8a9c7d988481fddda232a4a5f6d5edae39cf70335335ed29240780b56",
+    "runs\\column-halfdt-long.log": "4826ac1f2e3061aa1da53a3c8baea09ff915e88933c7b675edbb254c3b9c92ce",
+    "runs\\column-halfdt-long.projection.jsonl": "7322a35712b5a23eb83aa529b7909389de7be672cc01e4e2c6186ae25b4a5d10",
+    "runs\\column-halfdt-long.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+    "runs\\column-halfdt-long.spray.jsonl": "90578efa4b732c253d9caff14b820e95b454e3c745a9e0e023206fecf6073fc6",
+    "runs\\column-halfdt-long.status.txt": "e3cee497bad02bf5797c4d92fbb71099542804321d1d668f88a2baafb7a547c2",
+    "runs\\column-halfdt-long.steps.csv": "beef191647a259be387be044ab30133008be3d898edef01c5bd121a8a48f338a"
+  }
+}

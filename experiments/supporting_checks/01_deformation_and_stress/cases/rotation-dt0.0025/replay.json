@@ -1,0 +1,30 @@
+{
+  "id": "01_deformation_and_stress/rotation-dt0.0025",
+  "name": "rotation-dt0.0025",
+  "unit": "01_deformation_and_stress",
+  "path": "experiments/supporting_checks/01_deformation_and_stress/cases/rotation-dt0.0025",
+  "role": "supporting",
+  "report_locator": "Appendix A, Elementary checks and supporting images",
+  "inclusion_reason": "All prescribed-motion, 11-state stress and finite-difference derivative checks cited in Appendix A.",
+  "build": "deformation_check",
+  "command": [
+    "{root}/software/builds/deformation_check/original.exe",
+    "motion",
+    "{root}/experiments/supporting_checks/01_deformation_and_stress/cases/rotation-dt0.0025/inputs/rotation-dt0.0025.txt",
+    "{output}/rotation-dt0.0025"
+  ],
+  "environment": {},
+  "output_prefix": "rotation-dt0.0025",
+  "inputs": [
+    "experiments/supporting_checks/01_deformation_and_stress/cases/rotation-dt0.0025/inputs/rotation-dt0.0025.txt"
+  ],
+  "raw": [
+    "experiments/supporting_checks/01_deformation_and_stress/cases/rotation-dt0.0025/raw/rotation-dt0.0025-0.csv",
+    "experiments/supporting_checks/01_deformation_and_stress/cases/rotation-dt0.0025/raw/rotation-dt0.0025-40.csv",
+    "experiments/supporting_checks/01_deformation_and_stress/cases/rotation-dt0.0025/raw/rotation-dt0.0025-80.csv",
+    "experiments/supporting_checks/01_deformation_and_stress/cases/rotation-dt0.0025/raw/rotation-dt0.0025.log"
+  ],
+  "fields": null,
+  "recorded_exit_code": null,
+  "original_record": "experiments/supporting_checks/01_deformation_and_stress/cases/rotation-dt0.0025/record.json"
+}

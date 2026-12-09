@@ -1,0 +1,23 @@
+{
+  "time_s": 1.3,
+  "cases": {
+    "unbraced-load300": {
+      "applied_force_N": 269.85,
+      "deck_drop_m": 0.06994579972549606,
+      "deck_connected_support_lateral_m": 0.12928716934645618,
+      "separated_support_mass_kg": 0.49591064453125,
+      "largest_separate_support_fragment_particles": 3,
+      "broken_links": 1632,
+      "deck_components": 1
+    },
+    "braced-load300": {
+      "applied_force_N": 269.85,
+      "deck_drop_m": 0.014470250992858645,
+      "deck_connected_support_lateral_m": 0.009493436378912949,
+      "separated_support_mass_kg": 0.0,
+      "largest_separate_support_fragment_particles": 0,
+      "broken_links": 304,
+      "deck_components": 1
+    }
+  }
+}

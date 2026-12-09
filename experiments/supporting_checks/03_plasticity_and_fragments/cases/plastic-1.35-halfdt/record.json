@@ -1,0 +1,21 @@
+{
+  "id": "plastic-1.35-halfdt",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\plastic-1.35-halfdt.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\plastic-1.35-halfdt"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\plastic-1.35-halfdt.bin": "d12152e8bb8e8c03be3244aa236b10d28e4286dfc95c7129a62d932263757bae",
+    "runs\\plastic-1.35-halfdt.frames.csv": "f12e544cbcb518052d0010a405df954160ea6ea3bd570cceff58b32397640250",
+    "runs\\plastic-1.35-halfdt.labels.bin": "8a77aa12367c7154eaad2fdb9f2c6c915ee8449f7e9ec4febaeaa5f30c1afd30",
+    "runs\\plastic-1.35-halfdt.log": "b204492376b13aa2b0a7aae4cece4cafc9717636c07da00b75e64e68b65a04c4",
+    "runs\\plastic-1.35-halfdt.mixed.jsonl": "851da65c15759ec2df91ec5759bbb368fd940b09cc9928bda7e52abd6280ddd4",
+    "runs\\plastic-1.35-halfdt.projection.jsonl": "47f8760e235f26850d9dd76a6c2fdc123637dd8c567277f10adc4dccc8abd075",
+    "runs\\plastic-1.35-halfdt.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+    "runs\\plastic-1.35-halfdt.spray.jsonl": "21afeb8ea0a46bae8bdae7b9feb56e107136a78ce068ba4dbf2cd02900fc2850",
+    "runs\\plastic-1.35-halfdt.status.txt": "9dd6b3185505f0d4ff3705be734326f5be6fcce4601b174633b2a16e111dade6",
+    "runs\\plastic-1.35-halfdt.steps.csv": "3404efdaf292094dabf931616ac209a091b0b2dc738dd023e57827695b193bbf"
+  }
+}

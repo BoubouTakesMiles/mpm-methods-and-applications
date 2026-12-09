@@ -1,0 +1,95 @@
+{
+  "melt-first": {
+    "completed": true,
+    "finite_every_saved_frame": true,
+    "mass_and_reference_volume_preserved": true,
+    "frames": 121,
+    "particles": 728,
+    "native_solver_checks": {
+      "max_mixed_residual_ratio": 0.9982142390212564,
+      "max_heat_residual_ratio": 0.09043958128599647
+    },
+    "raw_hashes": {
+      "simulation.bin": "833356cf9cf59e6f54d90a1e3e7158d6e007dd9bea30ba6cfcb1f656601745d7",
+      "simulation.connection.jsonl": "872e0c3490f7b49e82dc40a409ef3f149d8b2d0cdeca9d870d57d5664c7e8f15",
+      "simulation.frames.csv": "8b80aeb07668a4ec0d85bd79bba145cc524b30bdde9511816b6e49dc02ec3b31",
+      "simulation.heat.csv": "648e6bd8487f6f4e8da86fbf0f4d4367231702bc49826f3747ca9cf6895760f6",
+      "simulation.mixed.jsonl": "068936433d190deab632b6f8552d7e2246bbf7d263ca6d9018bc1a476cf9649c",
+      "simulation.projection.jsonl": "2502f03bf21df38a37146a19ccbbd3bbb535ed509815d76bdcd34772901d7dfc",
+      "simulation.spray.jsonl": "0cf9a56c74ee203f2e36405dad7515cd5ccc3b806102e71460ed6bcd7d76599d",
+      "simulation.status.txt": "929f02d6ce717a24c0eb0b847690e2ed5ecb194d195c61abef1c93b1bebfa29a",
+      "simulation.steps.csv": "6b2787c2057fcf969354d5e58b7fe228d11081829401bc5bf56d4bc221af6612",
+      "simulation.stress.csv": "83a742ac42e05ccb554c5cc52cb07443346cbabe3b29a5b5a890753fcacf6fcd"
+    }
+  },
+  "initial-liquid": {
+    "completed": true,
+    "finite_every_saved_frame": true,
+    "mass_and_reference_volume_preserved": true,
+    "frames": 121,
+    "particles": 728,
+    "native_solver_checks": {
+      "max_mixed_residual_ratio": 0.9977398423744623,
+      "max_heat_residual_ratio": 0.09043976208095299
+    },
+    "raw_hashes": {
+      "simulation.bin": "3eb6834920b86577794495ed4289a45046d0f274b6a6b87083441f9910f88e48",
+      "simulation.connection.jsonl": "85f6499aeead0da13de678819df13e6eef8a5175a26b5686a5fe5d009ba264de",
+      "simulation.frames.csv": "8b80aeb07668a4ec0d85bd79bba145cc524b30bdde9511816b6e49dc02ec3b31",
+      "simulation.heat.csv": "8975fc6baff98a6d2e9e7dcd33bdd2596093398049b7cb2a8eb3e8516406b618",
+      "simulation.mixed.jsonl": "c950d9354a4a0ba14b5f8d621d39622eb634b331f32e74e925faa70d0c1d3a64",
+      "simulation.projection.jsonl": "3178d8c5a0a2fcdf92a0d659251c7dee5750a2df70574d859a26e74e73124d2a",
+      "simulation.spray.jsonl": "0cf9a56c74ee203f2e36405dad7515cd5ccc3b806102e71460ed6bcd7d76599d",
+      "simulation.status.txt": "929f02d6ce717a24c0eb0b847690e2ed5ecb194d195c61abef1c93b1bebfa29a",
+      "simulation.steps.csv": "ee02f5af0ac78e83ef87873ff2ee41c1eb915f618fb3d3b0c4bea2fa91dd9161",
+      "simulation.stress.csv": "39b02b044fa14573fc04d879d2ec8df96ec5620b95457bdf8e98c288fc8d7695"
+    }
+  },
+  "report_files_unchanged": {
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\report-draft\\main.tex": {
+      "before": "9d998159d0ca7c87521fa5b25640cb3f65fb2545a8c9f3fba5986bb54a162633",
+      "after": "9d998159d0ca7c87521fa5b25640cb3f65fb2545a8c9f3fba5986bb54a162633"
+    },
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\output\\pdf\\capstone-report.pdf": {
+      "before": "3447e7e1aebe0901083f799ff934e1da467f9bad541f75f762aacb3dc3d50a9f",
+      "after": "3447e7e1aebe0901083f799ff934e1da467f9bad541f75f762aacb3dc3d50a9f"
+    },
+    "C:\\Users\\Lenovo\\Desktop\\capstone3\\docs\\report\\main.tex": {
+      "before": "9d998159d0ca7c87521fa5b25640cb3f65fb2545a8c9f3fba5986bb54a162633",
+      "after": "9d998159d0ca7c87521fa5b25640cb3f65fb2545a8c9f3fba5986bb54a162633"
+    },
+    "C:\\Users\\Lenovo\\Desktop\\capstone3\\docs\\report\\full-report-build\\main.pdf": {
+      "before": "3447e7e1aebe0901083f799ff934e1da467f9bad541f75f762aacb3dc3d50a9f",
+      "after": "3447e7e1aebe0901083f799ff934e1da467f9bad541f75f762aacb3dc3d50a9f"
+    }
+  },
+  "current_driver_sha256": "e86e8e3df3bd0353250aba1cb51145f747939e99a4f4fd32a8bb6a37e75937e2",
+  "current_source_hashes": {
+    "averaged_bulk.cuh": "08add8edba4dd75a1023fc0733d851c736dcaba12901e207eac42192c8fa3f67",
+    "brittle_check.cu": "efea8f31ad9057bfa134aebd8d33b765c7ac31f235fce72d85eb8950a29772c4",
+    "checkpoint.cuh": "f2108d10b60218366622463d050ce2ab05a6c2239f07addf953b67cf6c126fad",
+    "connect.cuh": "8eda646003ab587af62f7e6cbb3d871c61089c6ab8f2449c2e660e229abd600f",
+    "contact_fallback.hpp": "e803ed6d4fc64fe840735a2d2d69747fc2d0f5fb804df51801a4081a4db9ff70",
+    "contact_precise.cuh": "94a6177420ae7c816065d5e69ce6689350948e2ce099d84df228c0c8ba6f7ec7",
+    "contact_primal.hpp": "6708f933d05b8406d8ed77a5dafd26f9cd4a154f46f72bcbf6c54a43a5045744",
+    "coupled_variational.cuh": "2c858f2a967522df33f62b45efb40cc53b990a5cc9aeda873a8a3d73976ac16a",
+    "course_check.cu": "5c975a42c8ece92cd057607fb63c4f51a02d978fdfeca271974bd6e39cd9663c",
+    "followup_diagnostics.cuh": "e5e116a6cd0011761f6c6b6e6e13351d9d5efa69fcfc49a262cd692977b92822",
+    "followup_diagnostics.inl": "cb576f3749ea625ec4864f15be9058254d67b3e886ef6acea727f2927e97224a",
+    "hybrid_check.cu": "c8a1d8b816e140d6ca86c4ff1fc09bfba6520de2da4dec566caa7d36817b89bc",
+    "integrated_kernels.cuh": "c4307463e454ae83b73d05e0e05da509ee80090c48c4d693f871f5ffab59cf76",
+    "integrated_mixed.cuh": "4410be24ede4c8a292cb969f8b7e4502e51efa512c85f442d822b9d12919369c",
+    "mpm.cu": "c43168e9a834d90695d2df6ef4e1b7a916d64af3f9a251c769e74203443a556e",
+    "mpm_core.cuh": "d93999149a1a325d019ef0ade78b86fd72bee4d0f125520906ebcd0b23f79eac",
+    "objects.cuh": "42f0e1936c4728e655e10f242eff431d98a5cd8ab86cb626b13fcaf569fb069a",
+    "particle_bulk.cuh": "7b1f8212ae53fc30b690dfeb41d421ba25bb364c9845c95c7e703506aa4f72bc",
+    "phase_contact.cuh": "9ac45516e1eef140f066e6b664b9d60f1fbfa531c817575372cf8ce344354875",
+    "pressure_boundary.cuh": "a9b782934d924bff318d1bfa4c2f640f9a1f6f99ef08509a70dee745af13f0a7",
+    "progress.hpp": "1da3a75c1a9c9247a664e1a031734ddf1fdc70f7df49ea35e60eb93e3a909c43",
+    "reference_svd.cuh": "eb342530ffe0ef3e6c56b2266c908a2f5531f40c3b00fcdd614c72169745c897",
+    "region_transfer.cuh": "513c7b7fb7dac85b6dd2b3758fdb9694bde5280ddd7a05d316297a98d60c90ec",
+    "simultaneous_contact.cuh": "93e927fc243d213f357a92f851b53566a9a88b62e0e67788429cb32e2e2fc57d",
+    "solid_wall.cuh": "3c13eda64c655ca9428b8b57194eab6aa50526db3f14990126a22e708ccd7556",
+    "spray.cuh": "e94b3d3e6022c2960fdfc062cb7ec79e77dcb480ffad7c8582ee16e7ced66cd2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "split-disabled",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\inputs\\split-disabled.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\plastic-fragment-characterization\\runs\\split-disabled"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\split-disabled.bin": "dba1a05bd8fb8fe387d5b830e1b5f14f636d0943ed00cdcc0c3bd11ff8e56319",
+    "runs\\split-disabled.frames.csv": "a33d494b5e6cdb28dd273e421c2fde4de5e44687860cd3f266d1c87692bb497e",
+    "runs\\split-disabled.labels.bin": "f4c7baf51386c26eef006afc1751f795d42e82e6a600792c4352126a3197f26c",
+    "runs\\split-disabled.log": "023ab4fe2a19253682b2c21c56d18b4f8ad54efa752b7dfd316c77bf0bbe8147",
+    "runs\\split-disabled.mixed.jsonl": "18acc0bbf732c746af25d81880082656ceb174ccb122455aa4f2c922e22f3593",
+    "runs\\split-disabled.projection.jsonl": "9d2824bea258c1a3714f3da12e5d19fa3763ffac90d70ee7813b81c3df79dc0c",
+    "runs\\split-disabled.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+    "runs\\split-disabled.spray.jsonl": "25d186b5c2ec1a0ec0d595e0931e9fd8ff58a3dfa6a0c03ffd86a892e3d57d1a",
+    "runs\\split-disabled.status.txt": "6a5ee6c05e42d1c45b38e3c0c6d65d504eaff7a900779915ea834762b822499f",
+    "runs\\split-disabled.steps.csv": "21929eb66c2f8030909d99766b0702ed1c29524fd446fc566a541c4f39a52a6a"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "case": "bowling-firm-2s",
+  "kind": "bowling",
+  "particle_count": 9950,
+  "saved_frames": 18,
+  "simulated_time_s": 0.42500000000000004,
+  "requested_time_s": 2.0,
+  "completed_requested_duration": false,
+  "wall_seconds": 256.17877430000226,
+  "all_saved_values_finite": true,
+  "particle_masses_unchanged": true,
+  "enthalpy_unchanged_every_saved_frame": true,
+  "all_particles_remain_solid": true,
+  "maximum_Fp_identity_error": 0,
+  "minimum_saved_elastic_determinant": 0.9792630219708257,
+  "maximum_saved_speed_m_s": 0.44047369638057465,
+  "solver_status": {
+    "completed_steps": "183",
+    "simulated_seconds": "0.44594116210937512",
+    "requested_seconds": "2",
+    "saved_frames": "18",
+    "particles": "9950",
+    "wall_seconds": "236.98142949999993",
+    "rejected_attempts": "43",
+    "heat_transfer": "disabled",
+    "error": "Object contact sweep or simultaneous contact failed; reduce dt or inspect geometry"
+  },
+  "letter_results": {
+    "B1": {
+      "final_displacement_m": [
+        0.0011362100202223502,
+        -0.0007806134386119379,
+        -0.007730771177392959
+      ],
+      "final_best_fit_z_rotation_deg": -0.13759662795658906,
+      "final_upright_axis_tilt_deg": 3.207825913530051,
+      "maximum_upright_axis_tilt_deg": 3.207825913530051,
+      "final_vertical_extent_m": 0.11299613354574375
+    },
+    "O2": {
+      "final_displacement_m": [
+        0.0001626859401298586,
+        -0.0011094946418220009,
+        -0.0010210200606306508
+      ],
+      "final_best_fit_z_rotation_deg": -0.17401871346532619,
+      "final_upright_axis_tilt_deg": 0.5289644026904483,
+      "maximum_upright_axis_tilt_deg": 1.4697493872558722,
+      "final_vertical_extent_m": 0.11169036847827157
+    },
+    "U3": {
+      "final_displacement_m": [
+        -0.0012537865024219164,
+        -0.0008380387650263332,
+        -0.0010636035381811348
+      ],
+      "final_best_fit_z_rotation_deg": 0.7083648824802129,
+      "final_upright_axis_tilt_deg": 1.0401165629064506,
+      "maximum_upright_axis_tilt_deg": 1.3652334559013877,
+      "final_vertical_extent_m": 0.11283698904073483
+    },
+    "B4": {
+      "final_displacement_m": [
+        0.00030696038262323366,
+        -0.0006427673135717682,
+        8.486119547795878e-05
+      ],
+      "final_best_fit_z_rotation_deg": -0.05241765789079532,
+      "final_upright_axis_tilt_deg": 0.09109287991198987,
+      "maximum_upright_axis_tilt_deg": 0.1974548626174871,
+      "final_vertical_extent_m": 0.11264837616992282
+    },
+    "O5": {
+      "final_displacement_m": [
+        -4.396649526411389e-05,
+        -0.0015995650283172347,
+        4.9315627442203525e-05
+      ],
+      "final_best_fit_z_rotation_deg": 0.009007575033400623,
+      "final_upright_axis_tilt_deg": 0.033087654141642,
+      "maximum_upright_axis_tilt_deg": 0.1823545228425323,
+      "final_vertical_extent_m": 0.1107265028410011
+    },
+    "U6": {
+      "final_displacement_m": [
+        -6.03984921964118e-05,
+        -0.0008195218910219404,
+        7.740495601571418e-05
+      ],
+      "final_best_fit_z_rotation_deg": -0.24295162080339364,
+      "final_upright_axis_tilt_deg": 0.2538617978031878,
+      "maximum_upright_axis_tilt_deg": 1.149626627281256,
+      "final_vertical_extent_m": 0.11265927314949445
+    }
+  },
+  "rotation_method": "Mass-weighted proper orthogonal Procrustes fit to initial saved positions. A deformable letter is approximated by one rotation; this is not a rigid-body assumption in the simulation.",
+  "software": {
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "numpy": "2.3.0",
+    "matplotlib": "3.10.3"
+  },
+  "limitations": [
+    "Qualitative presentation material, not calibrated rubber.",
+    "One shared mechanical field for all letters; contacting letters can exchange momentum through that field.",
+    "Graphical surfaces reconstruct the same saved material points.",
+    "Floor and retaining planes retain the existing contact rule; no restitution change.",
+    "The user-approved rigid ball follows a prescribed path and does not slow down in response to the letters."
+  ],
+  "ball_path_max_error_m": 0.0
+}

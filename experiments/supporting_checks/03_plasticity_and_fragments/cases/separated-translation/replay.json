@@ -1,0 +1,36 @@
+{
+  "id": "03_plasticity_and_fragments/separated-translation",
+  "name": "separated-translation",
+  "unit": "03_plasticity_and_fragments",
+  "path": "experiments/supporting_checks/03_plasticity_and_fragments/cases/separated-translation",
+  "role": "supporting",
+  "report_locator": "Appendix A, Plasticity and fragment comparison images",
+  "inclusion_reason": "Only the eleven cases illustrated in Appendix A. Other trials are excluded.",
+  "build": "plastic_fragment",
+  "command": [
+    "{root}/software/builds/plastic_fragment/original.exe",
+    "{root}/experiments/supporting_checks/03_plasticity_and_fragments/cases/separated-translation/inputs/separated-translation.txt",
+    "{output}/separated-translation"
+  ],
+  "environment": {},
+  "output_prefix": "separated-translation",
+  "inputs": [
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/separated-translation/inputs/separated-translation.txt"
+  ],
+  "raw": [
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/separated-translation/raw/separated-translation.bin",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/separated-translation/raw/separated-translation.frames.csv",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/separated-translation/raw/separated-translation.labels.bin",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/separated-translation/raw/separated-translation.log",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/separated-translation/raw/separated-translation.mixed.jsonl",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/separated-translation/raw/separated-translation.region-0.projection.jsonl",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/separated-translation/raw/separated-translation.region-256.projection.jsonl",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/separated-translation/raw/separated-translation.regions.jsonl",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/separated-translation/raw/separated-translation.spray.jsonl",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/separated-translation/raw/separated-translation.status.txt",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/separated-translation/raw/separated-translation.steps.csv"
+  ],
+  "fields": 37,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/supporting_checks/03_plasticity_and_fragments/cases/separated-translation/record.json"
+}

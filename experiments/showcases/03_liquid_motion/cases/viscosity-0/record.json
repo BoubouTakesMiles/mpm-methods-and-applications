@@ -1,0 +1,12 @@
+{
+  "id": "viscosity-0",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\showcase-revision\\inputs\\viscosity-0.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\showcase-revision\\runs\\viscosity-0"
+  ],
+  "exit_code": 0,
+  "timeout": false,
+  "wall_seconds": 48.392424900026526,
+  "executable_sha256": "6d8310f5862e185507604f178da1ca14ccade4a37afd2f33a25e79d6b6468e1e"
+}

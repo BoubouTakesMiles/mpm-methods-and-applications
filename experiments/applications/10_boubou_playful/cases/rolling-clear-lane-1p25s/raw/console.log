@@ -1,0 +1,9 @@
+time=0 steps=0 com_y=0.245831 vy=2.41474e-19 max_speed=0.280939 wall=0
+time=0.025 steps=10 com_y=0.244689 vy=-0.0340278 max_speed=0.290966 wall=9.76264
+time=0.05 steps=20 com_y=0.24473 vy=0.00792029 max_speed=0.214999 wall=20.9641
+time=0.075 steps=30 com_y=0.244682 vy=0.000542826 max_speed=0.174136 wall=32.1595
+time=0.1 steps=40 com_y=0.244996 vy=0.0148725 max_speed=0.149157 wall=44.2897
+time=0.125 steps=50 com_y=0.245027 vy=-0.00980031 max_speed=0.193494 wall=56.3138
+time=0.15 steps=60 com_y=0.244741 vy=-0.00819337 max_speed=0.254878 wall=68.2154
+time=0.175 steps=70 com_y=0.244702 vy=0.00275274 max_speed=0.245446 wall=80.9442
+time=0.2 steps=80 com_y=0.244805 vy=0.00417004 max_speed=0.236473 wall=94.153

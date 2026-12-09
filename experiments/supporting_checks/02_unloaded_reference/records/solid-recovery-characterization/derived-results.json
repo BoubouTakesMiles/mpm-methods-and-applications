@@ -1,0 +1,75 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\solid-recovery-characterization\\derived\\results.json",
+  "source_sha256": "e9b441172e582c2a96cc3623dc6cbe93a825568550b1a0db41e4e1216cd58a0c",
+  "selection": [
+    "rest-control"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "protocol_sha256": "0d45a95f21522c9bdac734652726f43ad9c2feddd45dc79d4eda8a09e8bc4fb4",
+    "analysis_sha256": "26cd6ab88a8ab9f7f8f772bc96f30b40ed3ab6568353e6cc602321ced648c554",
+    "software": {
+      "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+      "numpy": "2.3.0",
+      "scipy": "1.15.3",
+      "matplotlib": "3.10.3"
+    },
+    "cases": [
+      {
+        "case": {
+          "id": "rest-control",
+          "n": 32,
+          "np": 8,
+          "stretch": 1.0,
+          "dt": 0.0001,
+          "duration": 0.004,
+          "transfer": 0,
+          "pic": 0,
+          "steps": 40,
+          "stride": 2
+        },
+        "status": {
+          "completed_steps": "40",
+          "requested_steps": "40",
+          "saved_frames": "21",
+          "particles": "512",
+          "error": ""
+        },
+        "first_zero_time": null,
+        "first_contraction": null,
+        "first_rebound": null,
+        "positive_peaks": [],
+        "negative_peaks": [],
+        "final_axial_strain": 0.0,
+        "final_rms_speed": 0.0,
+        "max_nonaffine_rms_m": 0.0,
+        "volume_ratio_range": [
+          1.0,
+          1.0
+        ],
+        "max_Fp_change": 0.0,
+        "max_centre_drift_m": 0.0,
+        "initial_elastic_energy": 0.0,
+        "final_energy_proxy": 0.0,
+        "final_energy_with_affine_proxy": 0.0,
+        "max_phase_error": 0.0,
+        "max_enthalpy_error": 0.0,
+        "completed_time": 0.004,
+        "saved_final_time": 0.004,
+        "last_step_diagnostics": [
+          40.0,
+          0.004,
+          0.0,
+          0.0,
+          1e-12,
+          0.0,
+          1.0,
+          424.2514896392822,
+          0.4251470999999999
+        ]
+      }
+    ],
+    "energy_interpretation": "Particle KE and local constitutive energy are diagnostics; the sum is not asserted to equal the exact discrete solver objective. Affine KE is separately shown, not silently counted as particle translation.",
+    "raw_hashes_verified": true
+  }
+}

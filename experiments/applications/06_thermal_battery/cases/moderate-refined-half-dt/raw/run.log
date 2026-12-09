@@ -1,0 +1,10 @@
+step=250 time=0.125 energy=24324.2 wall=2.55145
+step=500 time=0.25 energy=41206.5 wall=5.06182
+step=750 time=0.375 energy=53176.5 wall=7.64391
+step=1000 time=0.5 energy=62730.2 wall=10.2469
+step=1250 time=0.625 energy=70832.3 wall=12.8171
+step=1500 time=0.75 energy=78140.1 wall=15.3847
+step=1750 time=0.875 energy=85033.7 wall=17.9092
+step=2000 time=1 energy=91532.2 wall=20.4999
+step=2250 time=1.125 energy=97557.4 wall=23.0759
+CHARGE_TARGET time=1.1271379405663242 energy=97656.250000047527

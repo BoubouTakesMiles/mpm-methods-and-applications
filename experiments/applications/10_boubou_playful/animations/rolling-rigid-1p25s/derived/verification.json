@@ -1,0 +1,9 @@
+{
+  "name": "rolling-rigid-1p25s",
+  "result_type": "prescribed rigid animation, not MPM simulation",
+  "frames_decoded": 51,
+  "video_decoded_without_errors": true,
+  "render_source_hashes_verified": true,
+  "video_sha256": "bf3cd717e0cfacadafb25ea76517f2411841fba0b13ef27ff15d22d84a090369",
+  "animation_duration_s": 1.25
+}

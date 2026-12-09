@@ -1,0 +1,35 @@
+{
+  "id": "03_plasticity_and_fragments/plastic-1.19",
+  "name": "plastic-1.19",
+  "unit": "03_plasticity_and_fragments",
+  "path": "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-1.19",
+  "role": "supporting",
+  "report_locator": "Appendix A, Plasticity and fragment comparison images",
+  "inclusion_reason": "Only the eleven cases illustrated in Appendix A. Other trials are excluded.",
+  "build": "plastic_fragment",
+  "command": [
+    "{root}/software/builds/plastic_fragment/original.exe",
+    "{root}/experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-1.19/inputs/plastic-1.19.txt",
+    "{output}/plastic-1.19"
+  ],
+  "environment": {},
+  "output_prefix": "plastic-1.19",
+  "inputs": [
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-1.19/inputs/plastic-1.19.txt"
+  ],
+  "raw": [
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-1.19/raw/plastic-1.19.bin",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-1.19/raw/plastic-1.19.frames.csv",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-1.19/raw/plastic-1.19.labels.bin",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-1.19/raw/plastic-1.19.log",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-1.19/raw/plastic-1.19.mixed.jsonl",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-1.19/raw/plastic-1.19.projection.jsonl",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-1.19/raw/plastic-1.19.regions.jsonl",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-1.19/raw/plastic-1.19.spray.jsonl",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-1.19/raw/plastic-1.19.status.txt",
+    "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-1.19/raw/plastic-1.19.steps.csv"
+  ],
+  "fields": 37,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/supporting_checks/03_plasticity_and_fragments/cases/plastic-1.19/record.json"
+}

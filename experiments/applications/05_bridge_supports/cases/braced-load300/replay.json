@@ -1,0 +1,47 @@
+{
+  "id": "05_bridge_supports/braced-load300",
+  "name": "braced-load300",
+  "unit": "05_bridge_supports",
+  "path": "experiments/applications/05_bridge_supports/cases/braced-load300",
+  "role": "main",
+  "report_locator": "Part III, Application: bridge supports and diagonal bracing",
+  "inclusion_reason": "Selected braced/unbraced rigid-foundation pair with intact deck.",
+  "build": "bridge",
+  "command": [
+    "{root}/software/builds/bridge/original.exe",
+    "{root}/experiments/applications/05_bridge_supports/cases/braced-load300/inputs/braced-rigid.particles.txt",
+    "{output}/simulation",
+    ".0005",
+    "4000",
+    "40",
+    "300",
+    "416666.6666666667",
+    "555555.5555555556",
+    ".02"
+  ],
+  "environment": {},
+  "output_prefix": "simulation",
+  "inputs": [
+    "experiments/applications/05_bridge_supports/cases/braced-load300/inputs/braced-rigid.particles.txt"
+  ],
+  "raw": [
+    "experiments/applications/05_bridge_supports/cases/braced-load300/raw/run.json",
+    "experiments/applications/05_bridge_supports/cases/braced-load300/raw/run.log",
+    "experiments/applications/05_bridge_supports/cases/braced-load300/raw/scene.cu",
+    "experiments/applications/05_bridge_supports/cases/braced-load300/raw/simulation.bin",
+    "experiments/applications/05_bridge_supports/cases/braced-load300/raw/simulation.brittle.jsonl",
+    "experiments/applications/05_bridge_supports/cases/braced-load300/raw/simulation.fragment_memory.jsonl",
+    "experiments/applications/05_bridge_supports/cases/braced-load300/raw/simulation.frames.csv",
+    "experiments/applications/05_bridge_supports/cases/braced-load300/raw/simulation.labels.bin",
+    "experiments/applications/05_bridge_supports/cases/braced-load300/raw/simulation.links.csv",
+    "experiments/applications/05_bridge_supports/cases/braced-load300/raw/simulation.mixed.jsonl",
+    "experiments/applications/05_bridge_supports/cases/braced-load300/raw/simulation.projection.jsonl",
+    "experiments/applications/05_bridge_supports/cases/braced-load300/raw/simulation.spray.jsonl",
+    "experiments/applications/05_bridge_supports/cases/braced-load300/raw/simulation.status.txt",
+    "experiments/applications/05_bridge_supports/cases/braced-load300/raw/simulation.steps.csv",
+    "experiments/applications/05_bridge_supports/cases/braced-load300/raw/simulation.stress.csv"
+  ],
+  "fields": 38,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/applications/05_bridge_supports/cases/braced-load300/record.json"
+}

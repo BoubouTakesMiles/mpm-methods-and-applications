@@ -1,0 +1,8 @@
+{
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\check.exe",
+    "stress",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\inputs\\stress.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\deformation-stress-characterization\\runs\\stress"
+  ]
+}

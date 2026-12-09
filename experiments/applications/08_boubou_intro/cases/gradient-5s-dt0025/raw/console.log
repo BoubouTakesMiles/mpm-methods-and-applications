@@ -1,0 +1,13 @@
+step=0 time=0 liquid=0 phase=0 Tmin=290 Tmax=290 wall=0
+step=10 time=0.025 liquid=5.83107e-05 phase=0 Tmin=290 Tmax=300 wall=4.78501
+step=20 time=0.05 liquid=0.00122644 phase=0 Tmin=290 Tmax=300 wall=10.6102
+step=30 time=0.075 liquid=0.00534224 phase=0.00040201 Tmin=290 Tmax=308.574 wall=17.2984
+step=40 time=0.1 liquid=0.013042 phase=0.00100503 Tmin=290.001 Tmax=327.942 wall=24.1594
+step=50 time=0.125 liquid=0.0228285 phase=0.00311558 Tmin=290.002 Tmax=334.91 wall=31.1565
+step=60 time=0.15 liquid=0.034761 phase=0.00482412 Tmin=290.003 Tmax=341.667 wall=38.8619
+step=70 time=0.175 liquid=0.0483614 phase=0.0102513 Tmin=290.005 Tmax=347.035 wall=47.446
+step=80 time=0.2 liquid=0.0625787 phase=0.0165829 Tmin=290.007 Tmax=349.029 wall=56.2782
+step=90 time=0.225 liquid=0.0770094 phase=0.0249246 Tmin=290.011 Tmax=349.594 wall=66.2353
+step=100 time=0.25 liquid=0.0917855 phase=0.0330653 Tmin=290.015 Tmax=349.824 wall=76.604
+step=110 time=0.275 liquid=0.106749 phase=0.0432161 Tmin=290.02 Tmax=349.927 wall=87.8453
+GPU state/stencil validation failed: 5

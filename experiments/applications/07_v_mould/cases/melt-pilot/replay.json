@@ -1,0 +1,46 @@
+{
+  "id": "07_v_mould/melt-pilot",
+  "name": "melt-pilot",
+  "unit": "07_v_mould",
+  "path": "experiments/applications/07_v_mould/cases/melt-pilot",
+  "role": "supporting",
+  "report_locator": "Part III, Application: melting and cooling in a V-shaped mould",
+  "inclusion_reason": "Selected melt-first/already-liquid comparison; two charge-size pilots support the report statement about the smaller charge.",
+  "build": "v_mould",
+  "command": [
+    "{root}/software/builds/v_mould/original.exe",
+    "{root}/experiments/applications/07_v_mould/cases/melt-pilot/inputs/block.particles.txt",
+    "{output}/simulation",
+    ".0005",
+    "4800",
+    "40",
+    "0",
+    ".8",
+    "1.2",
+    "5",
+    "1",
+    "300"
+  ],
+  "environment": {},
+  "output_prefix": "simulation",
+  "inputs": [
+    "experiments/applications/07_v_mould/cases/melt-pilot/inputs/block.particles.txt"
+  ],
+  "raw": [
+    "experiments/applications/07_v_mould/cases/melt-pilot/raw/run.json",
+    "experiments/applications/07_v_mould/cases/melt-pilot/raw/run.log",
+    "experiments/applications/07_v_mould/cases/melt-pilot/raw/simulation.bin",
+    "experiments/applications/07_v_mould/cases/melt-pilot/raw/simulation.connection.jsonl",
+    "experiments/applications/07_v_mould/cases/melt-pilot/raw/simulation.frames.csv",
+    "experiments/applications/07_v_mould/cases/melt-pilot/raw/simulation.heat.csv",
+    "experiments/applications/07_v_mould/cases/melt-pilot/raw/simulation.mixed.jsonl",
+    "experiments/applications/07_v_mould/cases/melt-pilot/raw/simulation.projection.jsonl",
+    "experiments/applications/07_v_mould/cases/melt-pilot/raw/simulation.spray.jsonl",
+    "experiments/applications/07_v_mould/cases/melt-pilot/raw/simulation.status.txt",
+    "experiments/applications/07_v_mould/cases/melt-pilot/raw/simulation.steps.csv",
+    "experiments/applications/07_v_mould/cases/melt-pilot/raw/simulation.stress.csv"
+  ],
+  "fields": 38,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/applications/07_v_mould/cases/melt-pilot/record.json"
+}

@@ -1,0 +1,7 @@
+completed_steps=117
+requested_steps=2000
+simulated_seconds=0.29249999999999998
+saved_frames=12
+particles=9950
+wall_seconds=95.84565019999998
+error=GPU state/stencil validation failed: 5

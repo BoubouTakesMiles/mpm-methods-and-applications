@@ -1,0 +1,11 @@
+{
+  "warm": "fine-water-warm",
+  "control": "fine-water-control",
+  "duration_s": 1.2,
+  "author_answer": "Use 1.2 seconds for the focused demonstration (recommended)",
+  "longer_exploration": "runs/filled-basin-warm",
+  "approval": "Explicit user response in this chat.",
+  "status": "accepted_after_completed_pair",
+  "rejected_previous": "demonstration-warm/control: control separated during startup",
+  "verification": "derived/verification.json"
+}

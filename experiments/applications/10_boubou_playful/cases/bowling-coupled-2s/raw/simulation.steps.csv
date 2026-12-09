@@ -1,0 +1,2 @@
+step,time,com_y,mean_vy,min_y,max_y,max_speed,kinetic_J,wall_seconds,letter0_com_y,letter0_mean_vy,letter1_com_y,letter1_mean_vy,letter2_com_y,letter2_mean_vy,letter3_com_y,letter3_mean_vy,letter4_com_y,letter4_mean_vy,letter5_com_y,letter5_mean_vy
+0,0,0.24583057177774692,0,0.1902027027027027,0.30371621621621625,0,0,0,0.24648870489855843,0,0.24695945945946313,0,0.24397495837069647,0,0.24613957131563177,0,0.24695945945946299,0,0.24392213642213995,0

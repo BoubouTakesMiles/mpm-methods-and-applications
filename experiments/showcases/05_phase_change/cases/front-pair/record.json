@@ -1,0 +1,17 @@
+{
+  "id": "front-pair",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\front-pair.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\front-pair"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\front-pair.bin": "5185a66da658604ab6468506ecf144f76637480980c47a9eac9ebcbaa99ff2c8",
+    "runs\\front-pair.frames.csv": "88401fe70276195a0a8e509fc38983c4c5cc3a48eb160999f18bb022abd3943b",
+    "runs\\front-pair.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs\\front-pair.particle_heat.jsonl": "5c1f65a57d12adb65e3cdccfb67a579bbc74ae30215ae4db8f1caaec7dd54143",
+    "runs\\front-pair.status.txt": "c72e46f1a1247bda50de10986cf2c4594db2e7aadd1f694f3448e43b6eb72aed",
+    "runs\\front-pair.steps.csv": "423fc2f9766a8985e2fd4c3ab96f515c16e31179d00d0c6dd5da752e5aead123"
+  }
+}

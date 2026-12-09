@@ -1,0 +1,42 @@
+{
+  "name": "1B-pair-n8-g32-dt0.01-j1",
+  "variant": "pair",
+  "kind": "slab",
+  "n": 128,
+  "h": 0.03125,
+  "grid": 32,
+  "dt": 0.01,
+  "end": 4.0,
+  "steps": 400,
+  "stride": 4,
+  "mass": 0.030517578125,
+  "cp": 100.0,
+  "rho": 1000.0,
+  "k": 100.0,
+  "tm": 300.0,
+  "flags": {
+    "EXP2_PARTICLE_HEAT": "1"
+  },
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\thermal-characterization\\snapshot\\pair\\solver.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\thermal-characterization\\runs\\1B-pair-n8-g32-dt0.01-j1\\input.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\thermal-characterization\\runs\\1B-pair-n8-g32-dt0.01-j1\\simulation",
+    "400",
+    "0.01",
+    "4",
+    "heat",
+    "free-slip"
+  ],
+  "input_sha256": "969bdc6bc86f7ce437a680ec015fc6309bea60758ebaa9981e570f71e5946f4e",
+  "extra": {
+    "L": 0.25,
+    "origin": [
+      0.375,
+      0.4375,
+      0.4375
+    ],
+    "jitter": true
+  },
+  "exit_code": 0,
+  "wall_seconds": 0.35304069999983767
+}

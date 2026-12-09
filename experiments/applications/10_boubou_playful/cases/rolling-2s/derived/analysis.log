@@ -1,0 +1,108 @@
+{
+  "case": "rolling-2s",
+  "kind": "rolling",
+  "particle_count": 9950,
+  "saved_frames": 18,
+  "simulated_time_s": 0.42500000000000004,
+  "requested_time_s": 2.0,
+  "completed_requested_duration": false,
+  "wall_seconds": 78.10167689999798,
+  "all_saved_values_finite": true,
+  "particle_masses_unchanged": true,
+  "enthalpy_unchanged_every_saved_frame": true,
+  "all_particles_remain_solid": true,
+  "maximum_Fp_identity_error": 0,
+  "minimum_saved_elastic_determinant": 0.9212274681732042,
+  "maximum_saved_speed_m_s": 1.2512040107942266,
+  "solver_status": {
+    "completed_steps": "171",
+    "simulated_seconds": "0.42500000000000004",
+    "requested_seconds": "2",
+    "saved_frames": "18",
+    "particles": "9950",
+    "wall_seconds": "75.841713599999991",
+    "rejected_attempts": "0",
+    "heat_transfer": "disabled",
+    "error": "Stopped by request"
+  },
+  "letter_results": {
+    "B1": {
+      "final_displacement_m": [
+        0.0055861672355028424,
+        -0.0044719583788837836,
+        -0.0001575860681384822
+      ],
+      "final_best_fit_z_rotation_deg": -1.9041212057545884,
+      "final_upright_axis_tilt_deg": 1.9248211319129225,
+      "maximum_upright_axis_tilt_deg": 1.9248211319129225,
+      "final_vertical_extent_m": 0.10857398441044566
+    },
+    "O2": {
+      "final_displacement_m": [
+        0.0282255123562139,
+        -0.016770979528450608,
+        -0.0047572920219906
+      ],
+      "final_best_fit_z_rotation_deg": -23.231278927320965,
+      "final_upright_axis_tilt_deg": 26.886261976025732,
+      "maximum_upright_axis_tilt_deg": 26.886261976025732,
+      "final_vertical_extent_m": 0.0833274798511913
+    },
+    "U3": {
+      "final_displacement_m": [
+        -0.022662619300446996,
+        -0.019607178945523995,
+        0.0013080833597255426
+      ],
+      "final_best_fit_z_rotation_deg": 19.998549232519462,
+      "final_upright_axis_tilt_deg": 20.001644968205376,
+      "maximum_upright_axis_tilt_deg": 23.445935390996496,
+      "final_vertical_extent_m": 0.1042714846622882
+    },
+    "B4": {
+      "final_displacement_m": [
+        0.007188851683652353,
+        -0.004887173846060661,
+        -0.00012657954213524114
+      ],
+      "final_best_fit_z_rotation_deg": -3.686176555207734,
+      "final_upright_axis_tilt_deg": 3.6886771033390566,
+      "maximum_upright_axis_tilt_deg": 3.9692884180343233,
+      "final_vertical_extent_m": 0.10796169488464044
+    },
+    "O5": {
+      "final_displacement_m": [
+        0.014992585617678467,
+        -0.014621032316672694,
+        -0.0035422263990615988
+      ],
+      "final_best_fit_z_rotation_deg": -13.154285565392815,
+      "final_upright_axis_tilt_deg": 16.737496177972,
+      "maximum_upright_axis_tilt_deg": 16.737496177972,
+      "final_vertical_extent_m": 0.08755637117431325
+    },
+    "U6": {
+      "final_displacement_m": [
+        -0.0023438445648514827,
+        -0.03032993318631297,
+        0.0003304641368133687
+      ],
+      "final_best_fit_z_rotation_deg": -2.1234517717270722,
+      "final_upright_axis_tilt_deg": 2.3991560189200385,
+      "maximum_upright_axis_tilt_deg": 13.590088787911343,
+      "final_vertical_extent_m": 0.04334425448297488
+    }
+  },
+  "rotation_method": "Mass-weighted proper orthogonal Procrustes fit to initial saved positions. A deformable letter is approximated by one rotation; this is not a rigid-body assumption in the simulation.",
+  "software": {
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "numpy": "2.3.0",
+    "matplotlib": "3.10.3"
+  },
+  "limitations": [
+    "Qualitative presentation material, not calibrated rubber.",
+    "One shared mechanical field for all letters; contacting letters can exchange momentum through that field.",
+    "Graphical surfaces reconstruct the same saved material points.",
+    "Floor and retaining planes retain the existing contact rule; no restitution change."
+  ]
+}

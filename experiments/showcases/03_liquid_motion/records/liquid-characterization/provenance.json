@@ -1,0 +1,281 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\provenance.json",
+  "source_sha256": "c985a8a0590c37075ca68804515e9b44fd4984aa45ef0479f9db26bee3a8b935",
+  "selection": [
+    "column-baseline",
+    "column-halfdt",
+    "column-refined",
+    "column-apic",
+    "column-viscous",
+    "layer-rest",
+    "wall-oblique",
+    "liquid-solid",
+    "liquid-solid-halfdt",
+    "column-baseline-long",
+    "column-halfdt-long"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "source_hashes": {
+      "averaged_bulk.cuh": "08add8edba4dd75a1023fc0733d851c736dcaba12901e207eac42192c8fa3f67",
+      "brittle_check.cu": "efea8f31ad9057bfa134aebd8d33b765c7ac31f235fce72d85eb8950a29772c4",
+      "checkpoint.cuh": "f2108d10b60218366622463d050ce2ab05a6c2239f07addf953b67cf6c126fad",
+      "connect.cuh": "8eda646003ab587af62f7e6cbb3d871c61089c6ab8f2449c2e660e229abd600f",
+      "contact_fallback.hpp": "e803ed6d4fc64fe840735a2d2d69747fc2d0f5fb804df51801a4081a4db9ff70",
+      "contact_precise.cuh": "94a6177420ae7c816065d5e69ce6689350948e2ce099d84df228c0c8ba6f7ec7",
+      "contact_primal.hpp": "6708f933d05b8406d8ed77a5dafd26f9cd4a154f46f72bcbf6c54a43a5045744",
+      "coupled_variational.cuh": "2c858f2a967522df33f62b45efb40cc53b990a5cc9aeda873a8a3d73976ac16a",
+      "course_check.cu": "5c975a42c8ece92cd057607fb63c4f51a02d978fdfeca271974bd6e39cd9663c",
+      "hybrid_check.cu": "c8a1d8b816e140d6ca86c4ff1fc09bfba6520de2da4dec566caa7d36817b89bc",
+      "integrated_kernels.cuh": "c4307463e454ae83b73d05e0e05da509ee80090c48c4d693f871f5ffab59cf76",
+      "integrated_mixed.cuh": "dd2a36608d8a11640ba9544ae02558d2c6a01a5e2852329068873ebdd3e2d1fd",
+      "mpm.cu": "c43168e9a834d90695d2df6ef4e1b7a916d64af3f9a251c769e74203443a556e",
+      "mpm_core.cuh": "bb95fde7d22a8e5e4d06e9873a3165e73c3cf5d70731b2ca66f4f8486e2cca7f",
+      "objects.cuh": "5f08df85b63fb2334ef20b572f1e498ce21600f2aa6bcf2a00eca7b8bf50c3a5",
+      "particle_bulk.cuh": "7b1f8212ae53fc30b690dfeb41d421ba25bb364c9845c95c7e703506aa4f72bc",
+      "phase_contact.cuh": "9ac45516e1eef140f066e6b664b9d60f1fbfa531c817575372cf8ce344354875",
+      "pressure_boundary.cuh": "b21e12bfb27930fe5248b0839a3b1c740d49cbc5392aad91d04f88da8a59af7f",
+      "progress.hpp": "1da3a75c1a9c9247a664e1a031734ddf1fdc70f7df49ea35e60eb93e3a909c43",
+      "reference_svd.cuh": "eb342530ffe0ef3e6c56b2266c908a2f5531f40c3b00fcdd614c72169745c897",
+      "region_transfer.cuh": "513c7b7fb7dac85b6dd2b3758fdb9694bde5280ddd7a05d316297a98d60c90ec",
+      "simultaneous_contact.cuh": "93e927fc243d213f357a92f851b53566a9a88b62e0e67788429cb32e2e2fc57d",
+      "solid_wall.cuh": "3c13eda64c655ca9428b8b57194eab6aa50526db3f14990126a22e708ccd7556",
+      "spray.cuh": "e94b3d3e6022c2960fdfc062cb7ec79e77dcb480ffad7c8582ee16e7ced66cd2"
+    },
+    "harness_sha256": "ae4693790944952d3bbbb1e69dbe920773687541b33c6ae5d2a3216ddeb39e98",
+    "driver_sha256": "169e87ec576ab80de6762771828c3e1a26b4cb9bf61da2524e716c929255aa3a",
+    "executable_sha256": "6d8310f5862e185507604f178da1ca14ccade4a37afd2f33a25e79d6b6468e1e",
+    "protocol_sha256": "ea1815c86389a8f2b66011e08e6dfa1782f2df06a6d13984865d1c1cf7e03611",
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2024 NVIDIA Corporation\nBuilt on Wed_Oct_30_01:18:48_Pacific_Daylight_Time_2024\nCuda compilation tools, release 12.6, V12.6.85\nBuild cuda_12.6.r12.6/compiler.35059454_0\n",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 566.26\n",
+    "cases": [
+      {
+        "id": "column-baseline",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\column-baseline.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\column-baseline"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\column-baseline.bin": "c9c9c14c7a877304deba85a662411f6b8528ebbc86e92a70498402495f677629",
+          "runs\\column-baseline.connection.jsonl": "df38a75c91beb9848a7aa4e9ab39b334e0fb3bbccb0002f2112a2066a40acb66",
+          "runs\\column-baseline.frames.csv": "e76fdb4205edcf279c7567066dfe95cc98b8179ea595cc25316c07d63280fb8e",
+          "runs\\column-baseline.log": "03034285f182f0abc9c64b2fb66a6086fb3e689af9ce313dcf3a03f1c06f5aa5",
+          "runs\\column-baseline.projection.jsonl": "34cf31a17efa82561d3d0145ba91a545d2e32b4e45144c37b610a1b63c9eecf0",
+          "runs\\column-baseline.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\column-baseline.spray.jsonl": "dc6eb6c17a5aeaa3eb87243377bf09c0186f9f16b8cf30827ecbe30969cb356e",
+          "runs\\column-baseline.status.txt": "c8e4e1c1f6d2ab09d6d427bef1e66864f5d9c6b2a63afca2fd7aa933cd3eff07",
+          "runs\\column-baseline.steps.csv": "52b966ea50e35008a3face263f3d25b2fec616defcf801f72ba899302185a344"
+        }
+      },
+      {
+        "id": "column-halfdt",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\column-halfdt.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\column-halfdt"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\column-halfdt.bin": "ddca5deef223c7f6f314baad9c0890b9e310191ca899ff8c745f4255576e9b50",
+          "runs\\column-halfdt.connection.jsonl": "d748d8f0e98ba6a4ec4fde95762e387a29f5dfcd9a6b43c39509d8ea0af0948e",
+          "runs\\column-halfdt.frames.csv": "9517f0dc4982054ffc084185c643435ab4fb3a7fa17301e0bfab65f3ec930067",
+          "runs\\column-halfdt.log": "a9a7d147c6c7dd92f125b2acff89e0561458b37b615c7a25b1d782803732a921",
+          "runs\\column-halfdt.projection.jsonl": "2c7875356f8f94d0202624a9baab0355a12ff30b49d20db4f4a444360fc82944",
+          "runs\\column-halfdt.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\column-halfdt.spray.jsonl": "bd2c9fc7fe39da7872bcdca97d80d1381ce430466d1373bdbcb4f50560c33c57",
+          "runs\\column-halfdt.status.txt": "f99fe172a870929f5259256568de64c02bd718116c36add2bcba1069d0163ab4",
+          "runs\\column-halfdt.steps.csv": "9d58d09a4394b524d900552a7cd55e9f5f0020c3eb66b8f5a723c8f2581cd090"
+        }
+      },
+      {
+        "id": "column-refined",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\column-refined.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\column-refined"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\column-refined.bin": "dd4b13983758913f9a13d9d97bbb99058a47840aed87272e735e3c27094c8e6c",
+          "runs\\column-refined.connection.jsonl": "ff56d76e2e8ebc203ff27a26f9399b4d938e9a23f510bcf30dc8e63d05edd9d4",
+          "runs\\column-refined.frames.csv": "9517f0dc4982054ffc084185c643435ab4fb3a7fa17301e0bfab65f3ec930067",
+          "runs\\column-refined.log": "a9a7d147c6c7dd92f125b2acff89e0561458b37b615c7a25b1d782803732a921",
+          "runs\\column-refined.projection.jsonl": "cf433c91c505be85dc5427be5d1a87ca97e58a7c1f2b7a245b418c5cf6dc680b",
+          "runs\\column-refined.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\column-refined.spray.jsonl": "bd2c9fc7fe39da7872bcdca97d80d1381ce430466d1373bdbcb4f50560c33c57",
+          "runs\\column-refined.status.txt": "d44b3d4d051f80a4f6deb6c5191997638ba18c01df913dcecf3725fd7adb5eb6",
+          "runs\\column-refined.steps.csv": "1d8980c6d460d13428816c9168b37e780ea76b4891ab6aef05c722b11048951e"
+        }
+      },
+      {
+        "id": "column-apic",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\column-apic.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\column-apic"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\column-apic.bin": "0340df05ddfd3786f6c62c0f75e998d2b07e954444e85400ff9da253bf9d2564",
+          "runs\\column-apic.connection.jsonl": "48f531b539abcb4a82ce3ef38ecd45cccdb4255c29125a8397be8543f0fdc145",
+          "runs\\column-apic.frames.csv": "e76fdb4205edcf279c7567066dfe95cc98b8179ea595cc25316c07d63280fb8e",
+          "runs\\column-apic.log": "03034285f182f0abc9c64b2fb66a6086fb3e689af9ce313dcf3a03f1c06f5aa5",
+          "runs\\column-apic.projection.jsonl": "1643265486d61e6aca9d116f90e94c554392675a026b1efadc721db581b5e7fa",
+          "runs\\column-apic.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\column-apic.spray.jsonl": "dc6eb6c17a5aeaa3eb87243377bf09c0186f9f16b8cf30827ecbe30969cb356e",
+          "runs\\column-apic.status.txt": "c8e4e1c1f6d2ab09d6d427bef1e66864f5d9c6b2a63afca2fd7aa933cd3eff07",
+          "runs\\column-apic.steps.csv": "8cae10c98d4ac41ad22232556dde4759d92d16fe6f3ffb74d4717951dba80689"
+        }
+      },
+      {
+        "id": "column-viscous",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\column-viscous.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\column-viscous"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\column-viscous.bin": "acfc0abf93e6bced251e3906a40b39696cb89c11460fc8db9bc2e89201077b24",
+          "runs\\column-viscous.connection.jsonl": "693037d0c18f493136b7508d40f7c4065f6b69f06842d405887752aa2401bfb5",
+          "runs\\column-viscous.frames.csv": "e76fdb4205edcf279c7567066dfe95cc98b8179ea595cc25316c07d63280fb8e",
+          "runs\\column-viscous.log": "03034285f182f0abc9c64b2fb66a6086fb3e689af9ce313dcf3a03f1c06f5aa5",
+          "runs\\column-viscous.projection.jsonl": "04a2e7734caedbe08ae406c804fafddee612bcf948c67d8d9b164d64563ef99e",
+          "runs\\column-viscous.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\column-viscous.spray.jsonl": "dc6eb6c17a5aeaa3eb87243377bf09c0186f9f16b8cf30827ecbe30969cb356e",
+          "runs\\column-viscous.status.txt": "c8e4e1c1f6d2ab09d6d427bef1e66864f5d9c6b2a63afca2fd7aa933cd3eff07",
+          "runs\\column-viscous.steps.csv": "09616f82a314348794698370d6fff54813d8d1d5735a7cec2db95aa92a70092c"
+        }
+      },
+      {
+        "id": "layer-rest",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\layer-rest.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\layer-rest"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\layer-rest.bin": "9fa0f6f8317459140dbd89e65ea19072f8448a37e2a37ad5cac1b7d58bcfe323",
+          "runs\\layer-rest.connection.jsonl": "76ea50c7c4f163c48bac1f97d649e13c634a78c2c25c9ea52bbb8999ab16f581",
+          "runs\\layer-rest.frames.csv": "e76fdb4205edcf279c7567066dfe95cc98b8179ea595cc25316c07d63280fb8e",
+          "runs\\layer-rest.log": "03034285f182f0abc9c64b2fb66a6086fb3e689af9ce313dcf3a03f1c06f5aa5",
+          "runs\\layer-rest.projection.jsonl": "8c0a874a76fdafda7ffa2ff21d328644b6af536e904985bbb3c8306aa911b9fd",
+          "runs\\layer-rest.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\layer-rest.spray.jsonl": "dc6eb6c17a5aeaa3eb87243377bf09c0186f9f16b8cf30827ecbe30969cb356e",
+          "runs\\layer-rest.status.txt": "37b063d9ecec7c6179f8297eb7a59285700d71916d97c883ba6c355c2132225b",
+          "runs\\layer-rest.steps.csv": "e5f34d5da99993b25a49923409bd9d9b765986d9e2f1d45fce39beec827064e8"
+        }
+      },
+      {
+        "id": "wall-oblique",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\wall-oblique.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\wall-oblique"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\wall-oblique.bin": "d8816ed5be8a268a9bfc8d989822f7b5747bdafaad54df36da66e16d88e2c4f6",
+          "runs\\wall-oblique.connection.jsonl": "24fdcecd7f305d6ff4c9783036a35aa24830ce1aa34cd088e7a87e08b9977f6f",
+          "runs\\wall-oblique.frames.csv": "c833be94f5e9e9eed572851b17f486bc747f9bef911073f6fa6998accbb69877",
+          "runs\\wall-oblique.log": "239d259fd68e27e4b14dba41b75710723bcd3cf842a33d40510c5bd55d9c7cb4",
+          "runs\\wall-oblique.projection.jsonl": "52d6cae1192474839e7796c3e1182cdf8c4ab90243676a66850531f554532516",
+          "runs\\wall-oblique.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\wall-oblique.spray.jsonl": "94167b1b20f63a296491b265e3e720b1e79f2fbda2f5fe69352262d53f32c4c9",
+          "runs\\wall-oblique.status.txt": "a4d9ee75e82b9b9ecb73aa23d8d4a5004365748d3ba97fc76d3d593e5e7cdeea",
+          "runs\\wall-oblique.steps.csv": "22a55416595d0a52f48f0233e28a9a9c2da42eefe7af2f8189115c5651206320"
+        }
+      },
+      {
+        "id": "liquid-solid",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\liquid-solid.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\liquid-solid"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\liquid-solid.bin": "862617b80420a8e1cf55409470b623452f7cb03934649027d22189de241a204d",
+          "runs\\liquid-solid.frames.csv": "c833be94f5e9e9eed572851b17f486bc747f9bef911073f6fa6998accbb69877",
+          "runs\\liquid-solid.log": "239d259fd68e27e4b14dba41b75710723bcd3cf842a33d40510c5bd55d9c7cb4",
+          "runs\\liquid-solid.mixed.jsonl": "881b915cc5b570d3b52a21bc510003d693b1fcb7569b529418a4f6730997bdd8",
+          "runs\\liquid-solid.region-0.projection.jsonl": "ce402d397eb4aed1b41b1feb759aea0376151e0a0598c76f0cb029fc51eee475",
+          "runs\\liquid-solid.region-512.projection.jsonl": "0b586e813356e3cf54795ed95b43f009abb4f052e732568b8ae5f1e162946a57",
+          "runs\\liquid-solid.regions.jsonl": "6acc4ebed7a8dc87cd3b852228cb481dcf9495ab9cf5199d92af27af8491e2c2",
+          "runs\\liquid-solid.spray.jsonl": "94167b1b20f63a296491b265e3e720b1e79f2fbda2f5fe69352262d53f32c4c9",
+          "runs\\liquid-solid.status.txt": "63f522dc77cf3804d365775839e027649214563ca34f5f59663a6714a329a8ce",
+          "runs\\liquid-solid.steps.csv": "c511271663d44ee475a1b17f2c43700b6033d99167b098f47467f8c142911b56"
+        }
+      },
+      {
+        "id": "liquid-solid-halfdt",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\liquid-solid-halfdt.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\liquid-solid-halfdt"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\liquid-solid-halfdt.bin": "8780935ce763a459028041ca5a6e6c484b322961bcb0faee97107c136c2c0af3",
+          "runs\\liquid-solid-halfdt.frames.csv": "890faeccaa44401c76bc622e6153568cd238023b18f507adaa704bbb877be0e1",
+          "runs\\liquid-solid-halfdt.log": "4379bd89f3faf2c1c9e75dfa63c1451731f8b42db170ae48c2a68a70ca3ac11f",
+          "runs\\liquid-solid-halfdt.mixed.jsonl": "2ea33229858fa22b823e1ea77d5580ab09e4c85228fcaba3d59e25c4307f503c",
+          "runs\\liquid-solid-halfdt.region-0.projection.jsonl": "6a8c889e42ad7b2efe9360b103c4a8f3a45258c90e73078302ce7f7e470f7cc4",
+          "runs\\liquid-solid-halfdt.region-512.projection.jsonl": "d30abedba19cd245018accb5f04c1dc0f2e29144533aac7802ededf393441877",
+          "runs\\liquid-solid-halfdt.regions.jsonl": "6acc4ebed7a8dc87cd3b852228cb481dcf9495ab9cf5199d92af27af8491e2c2",
+          "runs\\liquid-solid-halfdt.spray.jsonl": "2ceb825b77f12a3d09e03a62ee4bb01a5cea5567317f44b3a9aa4b98c4e8b68f",
+          "runs\\liquid-solid-halfdt.status.txt": "6c68a21e7852571937d980a496bce2cef0e8841671de1cf7da469e8489588ba7",
+          "runs\\liquid-solid-halfdt.steps.csv": "53d1a779aeb0682dd5647c82f7ff41997cb560087d52e70c6cf925956cc99e71"
+        }
+      },
+      {
+        "id": "column-baseline-long",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\column-baseline-long.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\column-baseline-long"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\column-baseline-long.bin": "88c00b0c5ddb6c91951c66453cf531c6499794e76d6af4445512889f56246649",
+          "runs\\column-baseline-long.connection.jsonl": "55a1a912d9cb9bac9f6c41008e07136cba1f68f7a3f596a3f0ab8d4cc3dc8697",
+          "runs\\column-baseline-long.frames.csv": "d8a2d1dcfa40f247a57cf0e4c5e01f2f8d0c41279e3bed95a61ebbdfac7fe691",
+          "runs\\column-baseline-long.log": "568c9a10c62f700422e0ac5a550dfd6cf5d1c3a0ff683cc7f00777e97e3c47f9",
+          "runs\\column-baseline-long.projection.jsonl": "e3c906bd0194e867e9dc7de8e10fa7585b05b9b3faba7f7939272762ba8a273f",
+          "runs\\column-baseline-long.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\column-baseline-long.spray.jsonl": "b77ec215114e43ad2d34b9991cd3b154390048e0ae12a9c13c07da277c618045",
+          "runs\\column-baseline-long.status.txt": "aa914837665a2376a0979c283b2fcfcff17cbc9bf05b6fc77fb7674c6e89ebc2",
+          "runs\\column-baseline-long.steps.csv": "94d63ca0e76198ba2c86ed2b83d4447c319ee9479e029bc84cab1696ab6cfae0"
+        }
+      },
+      {
+        "id": "column-halfdt-long",
+        "command": [
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\inputs\\column-halfdt-long.txt",
+          "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\runs\\column-halfdt-long"
+        ],
+        "exit_code": 0,
+        "raw_hashes": {
+          "runs\\column-halfdt-long.bin": "adfb76437801bbfa3e332bdbdf4c1bd49d84c55854bbb87b77c61930bfd73fe2",
+          "runs\\column-halfdt-long.connection.jsonl": "b81aafc9914c7ab7b8dbb68ff10716ba4e6c3950edf86c23419e9fa316a0fa3c",
+          "runs\\column-halfdt-long.frames.csv": "d3962ec8a9c7d988481fddda232a4a5f6d5edae39cf70335335ed29240780b56",
+          "runs\\column-halfdt-long.log": "4826ac1f2e3061aa1da53a3c8baea09ff915e88933c7b675edbb254c3b9c92ce",
+          "runs\\column-halfdt-long.projection.jsonl": "7322a35712b5a23eb83aa529b7909389de7be672cc01e4e2c6186ae25b4a5d10",
+          "runs\\column-halfdt-long.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+          "runs\\column-halfdt-long.spray.jsonl": "90578efa4b732c253d9caff14b820e95b454e3c745a9e0e023206fecf6073fc6",
+          "runs\\column-halfdt-long.status.txt": "e3cee497bad02bf5797c4d92fbb71099542804321d1d668f88a2baafb7a547c2",
+          "runs\\column-halfdt-long.steps.csv": "beef191647a259be387be044ab30133008be3d898edef01c5bd121a8a48f338a"
+        }
+      }
+    ],
+    "live_source_unchanged": true,
+    "followup_driver_sha256": "ef9cd7513940c096d6110e068c52b866d26599ea6d842675a3f5b1729ae4f5a0",
+    "followup_protocol_sha256": "6431a21620c4a4353632c34454de7ee0e126b423e9d07287e9df94d5617e2269"
+  }
+}

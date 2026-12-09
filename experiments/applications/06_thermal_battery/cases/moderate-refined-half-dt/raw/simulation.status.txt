@@ -1,0 +1,6 @@
+completed_steps=2256
+final_time=1.1271379405663242
+charge_end_time=1.1271379405663242
+saved_frames=30
+particles=8192
+error=

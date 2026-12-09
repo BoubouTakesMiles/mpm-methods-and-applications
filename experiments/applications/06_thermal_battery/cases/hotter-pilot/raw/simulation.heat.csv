@@ -1,0 +1,2 @@
+time,grid_min_K,grid_max_K,old_particle_min_K,old_particle_max_K,new_particle_min_K,new_particle_max_K,residual,target
+0.002,290.00000160262459,315.1437013700691,290,290,290.00003762585499,291.96972571574241,1.2171409167723518e-09,1.1517140758452172e-08

@@ -1,0 +1,21 @@
+{
+  "result_type": "prescribed rigid animation, not MPM simulation",
+  "particle_count": 9950,
+  "saved_frames": 51,
+  "simulated_time_s": null,
+  "animation_time_s": 1.25,
+  "completed_requested_duration": true,
+  "wall_seconds": 0.12916240000049584,
+  "all_saved_values_finite": true,
+  "maximum_rotation_orthogonality_error": 2.220446049250313e-16,
+  "minimum_sample_floor_gap_m": -2.7755575615628914e-17,
+  "O_translation_m": 0.17500000000000002,
+  "O_clockwise_rotation_deg": 168.63189652145815,
+  "background_letters": "Fixed initial geometry",
+  "motion_source": "Explicit rigid transforms approved by the user",
+  "floor_clearance": "Centre height follows lowest rotated sample plus half spacing; nominal radius sets angular speed. This is not a no-slip dynamics prediction.",
+  "software": {
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "numpy": "2.3.0"
+  }
+}

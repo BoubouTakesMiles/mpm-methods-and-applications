@@ -1,0 +1,39 @@
+{
+  "id": "04_heat_transport/1A-grid-r1.26-dt0.02-k100",
+  "name": "1A-grid-r1.26-dt0.02-k100",
+  "unit": "04_heat_transport",
+  "path": "experiments/showcases/04_heat_transport/cases/1A-grid-r1.26-dt0.02-k100",
+  "role": "supporting",
+  "report_locator": "Part II, Heat transport; Appendices B-D thermal references and complete ledger",
+  "inclusion_reason": "All 38 thermal runs in the complete report ledger, including seeded sampling and refinement checks.",
+  "build": "thermal_grid",
+  "command": [
+    "{root}/software/builds/thermal_grid/original.exe",
+    "{root}/experiments/showcases/04_heat_transport/cases/1A-grid-r1.26-dt0.02-k100/inputs/input.txt",
+    "{output}/simulation",
+    "100",
+    "0.02",
+    "1",
+    "heat",
+    "free-slip"
+  ],
+  "environment": {},
+  "output_prefix": "simulation",
+  "inputs": [
+    "experiments/showcases/04_heat_transport/cases/1A-grid-r1.26-dt0.02-k100/inputs/input.txt"
+  ],
+  "raw": [
+    "experiments/showcases/04_heat_transport/cases/1A-grid-r1.26-dt0.02-k100/raw/input.txt",
+    "experiments/showcases/04_heat_transport/cases/1A-grid-r1.26-dt0.02-k100/raw/run.json",
+    "experiments/showcases/04_heat_transport/cases/1A-grid-r1.26-dt0.02-k100/raw/simulation.affine.bin",
+    "experiments/showcases/04_heat_transport/cases/1A-grid-r1.26-dt0.02-k100/raw/simulation.bin",
+    "experiments/showcases/04_heat_transport/cases/1A-grid-r1.26-dt0.02-k100/raw/simulation.heat_delta.bin",
+    "experiments/showcases/04_heat_transport/cases/1A-grid-r1.26-dt0.02-k100/raw/simulation.json",
+    "experiments/showcases/04_heat_transport/cases/1A-grid-r1.26-dt0.02-k100/raw/simulation.performance.jsonl",
+    "experiments/showcases/04_heat_transport/cases/1A-grid-r1.26-dt0.02-k100/raw/simulation.run.lock",
+    "experiments/showcases/04_heat_transport/cases/1A-grid-r1.26-dt0.02-k100/raw/stdout.txt"
+  ],
+  "fields": 26,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/04_heat_transport/cases/1A-grid-r1.26-dt0.02-k100/record.json"
+}

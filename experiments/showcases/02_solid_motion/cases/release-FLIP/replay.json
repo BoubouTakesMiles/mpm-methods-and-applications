@@ -1,0 +1,34 @@
+{
+  "id": "02_solid_motion/release-FLIP",
+  "name": "release-FLIP",
+  "unit": "02_solid_motion",
+  "path": "experiments/showcases/02_solid_motion/cases/release-FLIP",
+  "role": "main",
+  "report_locator": "Part II, Solid motion and transfer choices",
+  "inclusion_reason": "Four transfer choices for rotation and stretched-block release.",
+  "build": "solid_showcase",
+  "command": [
+    "{root}/software/builds/solid_showcase/original.exe",
+    "{root}/experiments/showcases/02_solid_motion/cases/release-FLIP/inputs/release-FLIP.txt",
+    "{output}/release-FLIP"
+  ],
+  "environment": {},
+  "output_prefix": "release-FLIP",
+  "inputs": [
+    "experiments/showcases/02_solid_motion/cases/release-FLIP/inputs/release-FLIP.txt"
+  ],
+  "raw": [
+    "experiments/showcases/02_solid_motion/cases/release-FLIP/raw/release-FLIP.bin",
+    "experiments/showcases/02_solid_motion/cases/release-FLIP/raw/release-FLIP.frames.csv",
+    "experiments/showcases/02_solid_motion/cases/release-FLIP/raw/release-FLIP.log",
+    "experiments/showcases/02_solid_motion/cases/release-FLIP/raw/release-FLIP.mixed.jsonl",
+    "experiments/showcases/02_solid_motion/cases/release-FLIP/raw/release-FLIP.projection.jsonl",
+    "experiments/showcases/02_solid_motion/cases/release-FLIP/raw/release-FLIP.regions.jsonl",
+    "experiments/showcases/02_solid_motion/cases/release-FLIP/raw/release-FLIP.spray.jsonl",
+    "experiments/showcases/02_solid_motion/cases/release-FLIP/raw/release-FLIP.status.txt",
+    "experiments/showcases/02_solid_motion/cases/release-FLIP/raw/release-FLIP.steps.csv"
+  ],
+  "fields": 37,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/showcases/02_solid_motion/cases/release-FLIP/record.json"
+}

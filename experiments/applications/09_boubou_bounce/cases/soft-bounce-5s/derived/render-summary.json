@@ -1,0 +1,10 @@
+{
+  "particle_count": 9950,
+  "saved_frames": 99,
+  "simulated_time_s": 2.45,
+  "all_saved_values_finite": true,
+  "rendering": "One sphere per saved material point; fixed display radius, no invented motion",
+  "video_fps": 40,
+  "video_frames": 99,
+  "video": "BOUBOU-bouncing-partial.mp4"
+}

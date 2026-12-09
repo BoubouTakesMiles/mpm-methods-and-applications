@@ -1,0 +1,19 @@
+time=0 steps=0 com_y=0.245831 vy=0 max_speed=0 wall=0
+time=0.025 steps=10 com_y=0.244692 vy=-0.0335798 max_speed=0.171029 wall=10.1437
+time=0.05 steps=20 com_y=0.244772 vy=0.0102865 max_speed=0.098664 wall=21.3505
+time=0.075 steps=30 com_y=0.244758 vy=0.000587208 max_speed=0.173806 wall=32.7507
+time=0.1 steps=40 com_y=0.245045 vy=0.01312 max_speed=0.106503 wall=44.3293
+time=0.125 steps=50 com_y=0.245014 vy=-0.0125677 max_speed=0.127806 wall=56.1852
+time=0.15 steps=60 com_y=0.244684 vy=-0.00865298 max_speed=0.118222 wall=68.6872
+time=0.175 steps=70 com_y=0.244663 vy=0.00360154 max_speed=0.0955475 wall=81.7137
+time=0.2 steps=80 com_y=0.244781 vy=0.00493629 max_speed=0.0807546 wall=95.1217
+time=0.225 steps=90 com_y=0.244874 vy=0.00162451 max_speed=0.0860796 wall=108.925
+time=0.25 steps=100 com_y=0.244809 vy=-0.0053649 max_speed=0.0779579 wall=123.356
+time=0.275 steps=110 com_y=0.244712 vy=-0.000832797 max_speed=0.074951 wall=137.915
+time=0.3 steps=120 com_y=0.244784 vy=0.00460247 max_speed=0.0890661 wall=152.314
+time=0.325 steps=130 com_y=0.244882 vy=0.00286294 max_speed=0.0958924 wall=166.8
+time=0.35 steps=140 com_y=0.244911 vy=-0.000353203 max_speed=0.0907169 wall=181.724
+time=0.375 steps=150 com_y=0.24487 vy=-0.00206311 max_speed=0.440025 wall=196.506
+time=0.4 steps=160 com_y=0.244849 vy=0.000396726 max_speed=0.440058 wall=210.34
+time=0.425 steps=170 com_y=0.244869 vy=0.000403953 max_speed=0.440474 wall=224.4
+Object contact sweep or simultaneous contact failed; reduce dt or inspect geometry

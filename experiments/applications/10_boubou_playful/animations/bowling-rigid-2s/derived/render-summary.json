@@ -1,0 +1,30 @@
+{
+  "kind": "bowling",
+  "particle_count": 9950,
+  "saved_frames": 81,
+  "last_saved_time_s": 2.0,
+  "video_fps": 40,
+  "video_frames": 81,
+  "video": "BOUBOU-bowling-white-surface.mp4",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "render_uses_saved_states_only": true,
+  "walls_visible": false,
+  "background": "white",
+  "method": "All saved particles, current-volume weighted trilinear density splat; Gaussian sigma 0.6 particle spacings; isovalue 0.32; 12 windowed-sinc smoothing iterations, passband 0.15. Graphical surface estimate. Floor clips display density only. No temporal interpolation.",
+  "voxel_spacing_m": 0.002702702702702703,
+  "source_case": "boubou-intro\\playful-20261207\\animations\\bowling-rigid-2s",
+  "source_hashes": {
+    "animation.bin": "09d88a617c15c2a45a55589b345a6161e3f14aa2d5bc897062189de58e32e7a0",
+    "animation.frames.csv": "fe64304677fc449aa1549f4fb26f6a0d44ebf24452ca272c70a72e34392d3333",
+    "animation.objects.csv": "79a616ea3b14ed5724ab8a2c435a5d99ba3bd66b5ecb236a6003ac6f9f94f6d5"
+  },
+  "versions": {
+    "vtk": "9.5.2",
+    "numpy": "1.26.4"
+  },
+  "render_wall_seconds": 13.059824466705322,
+  "state_source": "prescribed rigid knockdown animation, not MPM simulation"
+}

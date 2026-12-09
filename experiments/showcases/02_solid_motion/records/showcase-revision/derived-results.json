@@ -1,0 +1,261 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\showcase-revision\\derived\\results.json",
+  "source_sha256": "6eb5cc6a61d96f79c62a1aa8c6119e5a078c6fbbae8812f5067698b792337ace",
+  "selection": [
+    "rotation-PIC",
+    "release-PIC",
+    "rotation-FLIP",
+    "release-FLIP",
+    "rotation-blend05",
+    "release-blend05",
+    "rotation-APIC",
+    "release-APIC"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": [
+    {
+      "id": "rotation-PIC",
+      "family": "rotation",
+      "completed_steps": 3000,
+      "requested_steps": 3000,
+      "error": "",
+      "final_time": 0.3,
+      "final_KE_ratio": 4.9853928260582815e-12,
+      "final_angle_deg": 0.18320421903015013,
+      "final_rms_speed": 9.043870910872108e-07,
+      "final_extents": [
+        0.1253483773118267,
+        0.12534837731182658,
+        0.1250002957509711
+      ],
+      "volume_ratio_range": [
+        1.0,
+        1.0000004382715009
+      ],
+      "max_Fp_change": 0.0,
+      "max_COM_error": 2.2459732211981175e-15,
+      "first_rebound_strain": null,
+      "snapshots": {
+        "0.1": {
+          "time": 0.099,
+          "height": 0.3126740736550718,
+          "width": 0.12534814731014265,
+          "rms_speed": 6.839683101612977e-06
+        },
+        "0.3": {
+          "time": 0.3,
+          "height": 0.31267418865591146,
+          "width": 0.1253483773118267,
+          "rms_speed": 9.043870910872108e-07
+        }
+      }
+    },
+    {
+      "id": "release-PIC",
+      "family": "release",
+      "completed_steps": 400,
+      "requested_steps": 400,
+      "error": "",
+      "final_time": 0.04,
+      "final_KE_ratio": null,
+      "final_angle_deg": -7.85209221077841e-15,
+      "final_rms_speed": 8.023203509789593e-05,
+      "final_extents": [
+        0.12501262404674746,
+        0.1250067167792704,
+        0.1250067167792704
+      ],
+      "volume_ratio_range": [
+        0.9996056634000643,
+        1.000990382382945
+      ],
+      "max_Fp_change": 0.0,
+      "max_COM_error": 2.5004677505336322e-15,
+      "first_rebound_strain": null,
+      "snapshots": {}
+    },
+    {
+      "id": "rotation-FLIP",
+      "family": "rotation",
+      "completed_steps": 3000,
+      "requested_steps": 3000,
+      "error": "",
+      "final_time": 0.3,
+      "final_KE_ratio": 0.5379615821332561,
+      "final_angle_deg": 79.8705828631402,
+      "final_rms_speed": 0.2970847052083586,
+      "final_extents": [
+        0.14249764383627522,
+        0.1424976438362745,
+        0.12501606734032927
+      ],
+      "volume_ratio_range": [
+        0.9999970600026923,
+        1.0000650360996919
+      ],
+      "max_Fp_change": 0.0,
+      "max_COM_error": 1.7422013638940487e-15,
+      "first_rebound_strain": null,
+      "snapshots": {
+        "0.1": {
+          "time": 0.099,
+          "height": 0.3320159513795272,
+          "width": 0.16403190275905544,
+          "rms_speed": 0.3594560817617511
+        },
+        "0.3": {
+          "time": 0.3,
+          "height": 0.32124882191813664,
+          "width": 0.14249764383627522,
+          "rms_speed": 0.2970847052083586
+        }
+      }
+    },
+    {
+      "id": "release-FLIP",
+      "family": "release",
+      "completed_steps": 400,
+      "requested_steps": 400,
+      "error": "",
+      "final_time": 0.04,
+      "final_KE_ratio": null,
+      "final_angle_deg": -1.6838202197638166e-14,
+      "final_rms_speed": 0.20881637600547592,
+      "final_extents": [
+        0.1273318116951937,
+        0.1239879796488651,
+        0.12398797964886499
+      ],
+      "volume_ratio_range": [
+        0.9951532097520213,
+        1.0053902505760692
+      ],
+      "max_Fp_change": 0.0,
+      "max_COM_error": 2.0539125955565396e-15,
+      "first_rebound_strain": 0.06931403300512451,
+      "snapshots": {}
+    },
+    {
+      "id": "rotation-blend05",
+      "family": "rotation",
+      "completed_steps": 3000,
+      "requested_steps": 3000,
+      "error": "",
+      "final_time": 0.3,
+      "final_KE_ratio": 3.693793101784157e-09,
+      "final_angle_deg": 2.528480509786958,
+      "final_rms_speed": 2.4617329886920377e-05,
+      "final_extents": [
+        0.12971402386214037,
+        0.12971402386214076,
+        0.12500136689325575
+      ],
+      "volume_ratio_range": [
+        0.99999942933643,
+        1.0000429740740069
+      ],
+      "max_Fp_change": 0.0,
+      "max_COM_error": 1.5671457702085671e-15,
+      "first_rebound_strain": null,
+      "snapshots": {
+        "0.1": {
+          "time": 0.099,
+          "height": 0.3148616152655065,
+          "width": 0.12972323053101292,
+          "rms_speed": 0.000374666481473796
+        },
+        "0.3": {
+          "time": 0.3,
+          "height": 0.31485701193106974,
+          "width": 0.12971402386214037,
+          "rms_speed": 2.4617329886920377e-05
+        }
+      }
+    },
+    {
+      "id": "release-blend05",
+      "family": "release",
+      "completed_steps": 400,
+      "requested_steps": 400,
+      "error": "",
+      "final_time": 0.04,
+      "final_KE_ratio": null,
+      "final_angle_deg": -1.2249629826867457e-14,
+      "final_rms_speed": 0.019463253485921993,
+      "final_extents": [
+        0.12520063447377344,
+        0.12494489428229666,
+        0.12494489428229666
+      ],
+      "volume_ratio_range": [
+        0.9971231105010686,
+        1.0034510627970206
+      ],
+      "max_Fp_change": 0.0,
+      "max_COM_error": 2.3882701110421405e-15,
+      "first_rebound_strain": 0.038674426853086974,
+      "snapshots": {}
+    },
+    {
+      "id": "rotation-APIC",
+      "family": "rotation",
+      "completed_steps": 3000,
+      "requested_steps": 3000,
+      "error": "",
+      "final_time": 0.3,
+      "final_KE_ratio": 0.9976415704059365,
+      "final_angle_deg": 137.41367482439054,
+      "final_rms_speed": 0.40456837511689414,
+      "final_extents": [
+        0.17017766114038324,
+        0.17017766114038363,
+        0.12499763616729931
+      ],
+      "volume_ratio_range": [
+        1.0,
+        1.0000538030966188
+      ],
+      "max_Fp_change": 0.0,
+      "max_COM_error": 1.9076784904469936e-15,
+      "first_rebound_strain": null,
+      "snapshots": {
+        "0.1": {
+          "time": 0.099,
+          "height": 0.3351560273978085,
+          "width": 0.17031205479561728,
+          "rms_speed": 0.4048090146959675
+        },
+        "0.3": {
+          "time": 0.3,
+          "height": 0.3350888305701901,
+          "width": 0.17017766114038324,
+          "rms_speed": 0.40456837511689414
+        }
+      }
+    },
+    {
+      "id": "release-APIC",
+      "family": "release",
+      "completed_steps": 400,
+      "requested_steps": 400,
+      "error": "",
+      "final_time": 0.04,
+      "final_KE_ratio": null,
+      "final_angle_deg": -1.2504127092135243e-14,
+      "final_rms_speed": 0.9045443882835392,
+      "final_extents": [
+        0.12322060153497127,
+        0.12622818695310023,
+        0.12622818695310012
+      ],
+      "volume_ratio_range": [
+        0.9939311481518383,
+        1.0069175476984664
+      ],
+      "max_Fp_change": 0.0,
+      "max_COM_error": 2.529871615554367e-15,
+      "first_rebound_strain": 0.0806311175042409,
+      "snapshots": {}
+    }
+  ]
+}

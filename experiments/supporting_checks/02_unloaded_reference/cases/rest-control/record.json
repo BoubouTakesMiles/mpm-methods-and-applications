@@ -1,0 +1,20 @@
+{
+  "id": "rest-control",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\solid-recovery-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\solid-recovery-characterization\\inputs\\rest-control.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\solid-recovery-characterization\\runs\\rest-control"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\rest-control.bin": "2825a6f1b5953858a645c74ddee6595819bf70817ff784fb52abe72884a136b4",
+    "runs\\rest-control.frames.csv": "6c65c1cc6b24ca420b48e316a18a147ad8cca338a67ddd48664278dcfb2e6edb",
+    "runs\\rest-control.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs\\rest-control.mixed.jsonl": "581cf050d63115a922fe6f9daf701f8a50f5827d9c61d0bf19a0624ad1977bbf",
+    "runs\\rest-control.projection.jsonl": "47de92cbcfe7bd5c602b17a0f91b21fadf8320ffe3385ee1df0f934674d8e24f",
+    "runs\\rest-control.regions.jsonl": "79a042bb1405755257f3d3e0a0efcd6ba685bb9069f5d3ecd301a38bc76adb15",
+    "runs\\rest-control.spray.jsonl": "6bf505e20a3f0a847682d443b9f5729c63e4045c3d358a2c72e2b4c79d3c3854",
+    "runs\\rest-control.status.txt": "bc14af5898743a297288c1751975d7b862e898fe033d7b913638eb0698fbc7fe",
+    "runs\\rest-control.steps.csv": "4c8868d462862a280c3335e5e7174f41bacb680d23717418667ed10bc5fc94e6"
+  }
+}

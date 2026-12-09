@@ -1,0 +1,17 @@
+{
+  "id": "front-pair-halfdt",
+  "command": [
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\check.exe",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\inputs\\front-pair-halfdt.txt",
+    "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\melting-characterization\\runs\\front-pair-halfdt"
+  ],
+  "exit_code": 0,
+  "raw_hashes": {
+    "runs\\front-pair-halfdt.bin": "27044cc74cd7cf076b34c36183c40b312e98d115b7084e6eeece6f294a285182",
+    "runs\\front-pair-halfdt.frames.csv": "639e1c8c611f6e127c632f0d72d849f20b23782d6581d80167174c986c243649",
+    "runs\\front-pair-halfdt.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs\\front-pair-halfdt.particle_heat.jsonl": "71b7de6d9fdecf4c64e5d88a3b81fd848386de2a777395e87754a29239f12e79",
+    "runs\\front-pair-halfdt.status.txt": "ef123860630ab7db3f237a2129a00b746bbb144e8fdb7d4df22456d2f588bdca",
+    "runs\\front-pair-halfdt.steps.csv": "4a4b2f887f266f4cccdce37f680c7432c019e1b67b39b81c3181033c8e5e2b52"
+  }
+}

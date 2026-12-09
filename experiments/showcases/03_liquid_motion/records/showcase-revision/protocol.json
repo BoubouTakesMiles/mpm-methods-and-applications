@@ -1,0 +1,145 @@
+{
+  "source": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\showcase-revision\\protocol.json",
+  "source_sha256": "94eaa2888f91fa15b15e5fed8a790fb19566059c0ba3dca0f2a45cd27c66e54a",
+  "selection": [
+    "viscosity-0",
+    "viscosity-5",
+    "viscosity-50",
+    "viscosity-200"
+  ],
+  "note": "Selected-case excerpt. Original records remain in the source project. Historical paths are provenance, not current launch paths.",
+  "data": {
+    "cases": [
+      {
+        "id": "viscosity-0",
+        "family": "viscosity",
+        "exe": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+        "n": 32,
+        "particles": 1024,
+        "dt": 0.00025,
+        "duration": 1.0,
+        "transfer": 1,
+        "pic": 0.05,
+        "viscosity": 0,
+        "fields": 38,
+        "input": [
+          0,
+          32,
+          0.00025,
+          4000,
+          40,
+          1,
+          0.05,
+          0
+        ]
+      },
+      {
+        "id": "viscosity-5",
+        "family": "viscosity",
+        "exe": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+        "n": 32,
+        "particles": 1024,
+        "dt": 0.00025,
+        "duration": 1.0,
+        "transfer": 1,
+        "pic": 0.05,
+        "viscosity": 5,
+        "fields": 38,
+        "input": [
+          0,
+          32,
+          0.00025,
+          4000,
+          40,
+          1,
+          0.05,
+          5
+        ]
+      },
+      {
+        "id": "viscosity-50",
+        "family": "viscosity",
+        "exe": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+        "n": 32,
+        "particles": 1024,
+        "dt": 0.00025,
+        "duration": 1.0,
+        "transfer": 1,
+        "pic": 0.05,
+        "viscosity": 50,
+        "fields": 38,
+        "input": [
+          0,
+          32,
+          0.00025,
+          4000,
+          40,
+          1,
+          0.05,
+          50
+        ]
+      },
+      {
+        "id": "viscosity-200",
+        "family": "viscosity",
+        "exe": "C:\\Users\\Lenovo\\Documents\\ChatGPT\\Capstone\\liquid-characterization\\check.exe",
+        "n": 32,
+        "particles": 1024,
+        "dt": 0.00025,
+        "duration": 1.0,
+        "transfer": 1,
+        "pic": 0.05,
+        "viscosity": 200,
+        "fields": 38,
+        "input": [
+          0,
+          32,
+          0.00025,
+          4000,
+          40,
+          1,
+          0.05,
+          200
+        ]
+      }
+    ],
+    "randomness": "None; deterministic regular samples",
+    "solid": "0.125m cube, rho1000, centre(0.5,0.5,0.5); no gravity, heat, contact or added viscosity. Rotation omega8/s; APIC initialized with exact affine gradient. Release diag(1.1,1/sqrt(1.1),1/sqrt(1.1)), initial velocity zero. Default solid model.",
+    "liquid": "Same initial column and basin as liquid-characterization; viscosity only changes; same dt/grid/transfer; not calibrated substances.",
+    "limits": {
+      "case_wall_seconds": 1800,
+      "batch_wall_seconds": 14400,
+      "max_retries_after_diagnosed_fix": 2,
+      "timeout_retry": false
+    },
+    "policy": "No automatic parameter changes. Retain failures. Fix harness or runtime errors only; scientific model changes require author review. Source frozen; main solver untouched.",
+    "source_hashes": {
+      "averaged_bulk.cuh": "08add8edba4dd75a1023fc0733d851c736dcaba12901e207eac42192c8fa3f67",
+      "brittle_check.cu": "efea8f31ad9057bfa134aebd8d33b765c7ac31f235fce72d85eb8950a29772c4",
+      "checkpoint.cuh": "f2108d10b60218366622463d050ce2ab05a6c2239f07addf953b67cf6c126fad",
+      "connect.cuh": "8eda646003ab587af62f7e6cbb3d871c61089c6ab8f2449c2e660e229abd600f",
+      "contact_fallback.hpp": "e803ed6d4fc64fe840735a2d2d69747fc2d0f5fb804df51801a4081a4db9ff70",
+      "contact_precise.cuh": "94a6177420ae7c816065d5e69ce6689350948e2ce099d84df228c0c8ba6f7ec7",
+      "contact_primal.hpp": "6708f933d05b8406d8ed77a5dafd26f9cd4a154f46f72bcbf6c54a43a5045744",
+      "coupled_variational.cuh": "2c858f2a967522df33f62b45efb40cc53b990a5cc9aeda873a8a3d73976ac16a",
+      "course_check.cu": "5c975a42c8ece92cd057607fb63c4f51a02d978fdfeca271974bd6e39cd9663c",
+      "hybrid_check.cu": "c8a1d8b816e140d6ca86c4ff1fc09bfba6520de2da4dec566caa7d36817b89bc",
+      "integrated_kernels.cuh": "c4307463e454ae83b73d05e0e05da509ee80090c48c4d693f871f5ffab59cf76",
+      "integrated_mixed.cuh": "dd2a36608d8a11640ba9544ae02558d2c6a01a5e2852329068873ebdd3e2d1fd",
+      "mpm.cu": "c43168e9a834d90695d2df6ef4e1b7a916d64af3f9a251c769e74203443a556e",
+      "mpm_core.cuh": "bb95fde7d22a8e5e4d06e9873a3165e73c3cf5d70731b2ca66f4f8486e2cca7f",
+      "objects.cuh": "5f08df85b63fb2334ef20b572f1e498ce21600f2aa6bcf2a00eca7b8bf50c3a5",
+      "particle_bulk.cuh": "7b1f8212ae53fc30b690dfeb41d421ba25bb364c9845c95c7e703506aa4f72bc",
+      "phase_contact.cuh": "9ac45516e1eef140f066e6b664b9d60f1fbfa531c817575372cf8ce344354875",
+      "pressure_boundary.cuh": "b21e12bfb27930fe5248b0839a3b1c740d49cbc5392aad91d04f88da8a59af7f",
+      "progress.hpp": "1da3a75c1a9c9247a664e1a031734ddf1fdc70f7df49ea35e60eb93e3a909c43",
+      "reference_svd.cuh": "eb342530ffe0ef3e6c56b2266c908a2f5531f40c3b00fcdd614c72169745c897",
+      "region_transfer.cuh": "513c7b7fb7dac85b6dd2b3758fdb9694bde5280ddd7a05d316297a98d60c90ec",
+      "simultaneous_contact.cuh": "93e927fc243d213f357a92f851b53566a9a88b62e0e67788429cb32e2e2fc57d",
+      "solid_wall.cuh": "3c13eda64c655ca9428b8b57194eab6aa50526db3f14990126a22e708ccd7556",
+      "spray.cuh": "e94b3d3e6022c2960fdfc062cb7ec79e77dcb480ffad7c8582ee16e7ced66cd2"
+    },
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0"
+  }
+}

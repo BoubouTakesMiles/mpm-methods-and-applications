@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02",
+  "new_boubou_files_verified": 218,
+  "new_boubou_hash_check_passed": true,
+  "catalog_replay_dry_run_passed": true,
+  "video_decode_passed": true,
+  "report_source_and_pdf_unchanged_by_this_work": true,
+  "full_package_check": {
+    "passed": false,
+    "hashed_files": 3296,
+    "local_html_links": 3968,
+    "cases": 147,
+    "builds": 18,
+    "errors": [
+      "Changed report/main.tex",
+      "Missing AGENTS.md"
+    ]
+  },
+  "preexisting_issues": "AGENTS.md was absent at the first project inspection. The report/main.tex hash already differed from the delivery manifest; the before/after hash for this task is identical. These unrelated files were not repaired or replaced.",
+  "result_scope": "Partial simulation saved at the user request: 53 frames through 1.3 s, run stopped at 1.3175 s, 5 s target not completed; no restart."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "01_braking_tank/unbaffled-v3",
+  "name": "unbaffled-v3",
+  "unit": "01_braking_tank",
+  "path": "experiments/applications/01_braking_tank/cases/unbaffled-v3",
+  "role": "main",
+  "report_locator": "Part III, Application: cylindrical braking tank",
+  "inclusion_reason": "Selected equal-mass unbaffled/perforated-disk comparison.",
+  "build": "braking_tank",
+  "command": [
+    "{root}/software/builds/braking_tank/original.exe",
+    "{root}/experiments/applications/01_braking_tank/cases/unbaffled-v3/inputs/unbaffled-v3.txt",
+    "{output}/unbaffled-v3"
+  ],
+  "environment": {},
+  "output_prefix": "unbaffled-v3",
+  "inputs": [
+    "experiments/applications/01_braking_tank/cases/unbaffled-v3/inputs/unbaffled-v3.txt"
+  ],
+  "raw": [
+    "experiments/applications/01_braking_tank/cases/unbaffled-v3/raw/unbaffled-v3.bin",
+    "experiments/applications/01_braking_tank/cases/unbaffled-v3/raw/unbaffled-v3.connection.jsonl",
+    "experiments/applications/01_braking_tank/cases/unbaffled-v3/raw/unbaffled-v3.frames.csv",
+    "experiments/applications/01_braking_tank/cases/unbaffled-v3/raw/unbaffled-v3.geometry.jsonl",
+    "experiments/applications/01_braking_tank/cases/unbaffled-v3/raw/unbaffled-v3.log",
+    "experiments/applications/01_braking_tank/cases/unbaffled-v3/raw/unbaffled-v3.projection.jsonl",
+    "experiments/applications/01_braking_tank/cases/unbaffled-v3/raw/unbaffled-v3.regions.jsonl",
+    "experiments/applications/01_braking_tank/cases/unbaffled-v3/raw/unbaffled-v3.spray.jsonl",
+    "experiments/applications/01_braking_tank/cases/unbaffled-v3/raw/unbaffled-v3.status.txt",
+    "experiments/applications/01_braking_tank/cases/unbaffled-v3/raw/unbaffled-v3.steps.csv"
+  ],
+  "fields": 38,
+  "recorded_exit_code": 0,
+  "original_record": "experiments/applications/01_braking_tank/cases/unbaffled-v3/record.json"
+}

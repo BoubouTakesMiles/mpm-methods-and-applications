@@ -1,0 +1,5 @@
+{"time":0,"edges":0,"substeps":1,"energy_residual_J":0,"energy_target_J":4.8828124999999998e-10,"temperature_min_bound_K":295,"temperature_max_bound_K":295}
+{"time":0.01,"edges":0,"substeps":1,"energy_residual_J":0,"energy_target_J":9.7656249999999996e-10,"temperature_min_bound_K":300,"temperature_max_bound_K":300}
+{"time":0.02,"edges":0,"substeps":1,"energy_residual_J":0,"energy_target_J":2.0507812499999998e-09,"temperature_min_bound_K":301,"temperature_max_bound_K":301}
+{"time":0.029999999999999999,"edges":0,"substeps":1,"energy_residual_J":0,"energy_target_J":9.7656249999999996e-10,"temperature_min_bound_K":300,"temperature_max_bound_K":300}
+{"time":0.040000000000000001,"edges":0,"substeps":1,"energy_residual_J":0,"energy_target_J":4.8828124999999998e-10,"temperature_min_bound_K":295,"temperature_max_bound_K":295}

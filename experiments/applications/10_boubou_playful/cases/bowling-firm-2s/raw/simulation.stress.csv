@@ -1,0 +1,5 @@
+time,liquid_volume,mean_pressure_Pa,max_pressure_Pa,viscous_power_W,piston_layer_volume,piston_layer_pressure_Pa,piston_layer_compressive_x_stress_Pa,max_shear_rate
+0.0025000000000000001,0,0,0,0,0,0,0,0
+0.125,0,0,0,0,0,0,0,0
+0.25,0,0,0,0,0,0,0,0
+0.375,0,0,0,0,0,0,0,0

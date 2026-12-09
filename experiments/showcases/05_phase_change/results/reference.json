@@ -1,0 +1,29 @@
+{
+  "equation": "rho de/dt = k d2T(e)/dx2",
+  "boundary": "zero flux at both ends",
+  "initial": "e=4000 left half, -500 right half",
+  "scheme": "Conservative finite-volume fluxes with forward Euler; dt <= .4 dx^2/alpha; uniform cross-section, no mechanics",
+  "records": [
+    {
+      "cells": 512,
+      "dx": 0.00048828125,
+      "substeps_per_output": 210,
+      "dt": 9.523809523809524e-05,
+      "max_energy_drift_per_area": 6.402842700481415e-10,
+      "final_equivalent_melted_depth": 0.021445728420612896
+    },
+    {
+      "cells": 1024,
+      "dx": 0.000244140625,
+      "substeps_per_output": 839,
+      "dt": 2.3837902264600716e-05,
+      "max_energy_drift_per_area": 2.270098775625229e-09,
+      "final_equivalent_melted_depth": 0.021441138428029624
+    }
+  ],
+  "max_depth_difference": 3.241470069768838e-05,
+  "final_depth_difference": 4.589992583271807e-06,
+  "script_sha256": "48a475d281802fbfea0bddf9971cd02101639de6267e5fb4a059a64af2c7d434",
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "numpy": "2.3.0"
+}

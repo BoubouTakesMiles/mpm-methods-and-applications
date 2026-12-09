@@ -1,0 +1,147 @@
+THERMAL CHARACTERIZATION: TESTS 1A AND 1B
+Executed 14 November 2026. Prepared by ALLIED MASTERCOMPUTER.
+
+Scope and provenance
+38 native solver runs completed, using copied existing experiment 1 (grid
+thermal FLIP) and experiment 2 (pairwise heat) binaries. No solver source or
+binary was edited or rebuilt. Source snapshots, executable copies and original
+hashes are in snapshot/ and provenance.json. unchanged.json checks the live
+experiment sources and binaries. Mechanics was disabled through the existing
+heat mode. No melting, latent transition, mechanics or coupled-scene validation
+is claimed. Input format MPM1 deliberately disables phase-density complications.
+Experiment-specific mechanical profile flags are inactive/not supplied: these
+are isolated heat-operator tests, not full application-profile reproductions.
+
+All CAPSTONE_* and EXP2_* environment variables were cleared. Only the pair
+variant receives EXP2_PARTICLE_HEAT=1. Ambient and plate heat, floor and gravity
+are disabled. Mechanical grid is 8 (unused for stepping); thermal grid varies.
+rho=1000 kg/m3, cp=100 J/(kg K), k=100 W/(m K), Tm=300 K, latent=20000 J/kg.
+These are synthetic verification parameters, not calibrated ice properties.
+Thermal diffusivity is 0.001 m2/s. Initial F and Fp are identity, velocity zero.
+
+Native metadata: CUDA FP64, RTX 4060 Laptop GPU, CUDA runtime 12060 and driver
+API 12070. nvidia-smi reports driver 566.26. Python 3.13.2, NumPy 2.3.0,
+Matplotlib 3.10.3. No stochastic simulation; perturbation RNG seed is 20261114.
+
+1A: two-particle equilibration
+Two equal particles, volume h^3, h=.025 m, mass=.015625 kg each. Initial
+temperatures 255/265 K. Pair midpoint (.5,.5,.5), separation along x. Thermal
+grid 32. Duration 2 s. Separation/h: 0, .5, 1, 1.1, 1.24, 1.26, 2; dt=.02 s.
+At separation/h=1, dt=.01 and .005 also tested. Both variants have k=0 controls.
+Coincident particles are an intentional algebraic stress test, not two physical
+nonoverlapping bodies. Sparse pairs do not constitute a resolved continuum slab.
+
+For the pairwise operator, G=k*h^2/max(d,.1h)*taper(d). The continuous two-body
+reference is DeltaT(t)=10 exp[-2G*t/(m cp)]. This verifies the stated conductance
+model, not physical gap conduction. Independent discrete oracle uses the Euler
+recurrence and the specified subcycle bound; no solver output temperatures are
+used to construct it.
+
+Results:
+- Pair recurrence agrees with all saved pair differences within 2.31e-13 K.
+- At d=h, maximum saved-time error against the continuous pair ODE is
+  .1209459, .0596297, .0296169 K for dt=.02, .01, .005 s respectively.
+  This is consistent with first-order time integration in the tested range.
+- At d=h and dt=.02, final difference is .0134148 K; equilibrium is approached
+  but exact equilibration at a finite time is not required.
+- Pair exchange stops beyond the 1.25h support: d=1.26h and 2h retain 10 K.
+  At 1.24h the final difference is 8.13292 K, showing weakening exchange.
+- Coincident grid particles retain the entire 10 K difference. Their identical
+  scatter weights yield a uniform grid average, hiding their opposing thermal
+  deviations; FLIP returns no correction for this state. This demonstrates an
+  unresolved particle mode, not a claim that every grid heat problem fails.
+- Grid particles do exchange heat at nonzero separations, including d=2h,
+  where the pairwise model has no exchange. Different support geometry produces
+  different coupling. The pair ODE is NOT an accuracy oracle for the grid pair.
+- Both k=0 controls retain initial particle temperatures exactly.
+
+1B: insulated slab conduction
+Rectangular specimen dimensions .25 x .125 x .125 m, origin
+(.375,.4375,.4375). Cubic cell-center particles, spacing h=.25/nx;
+ny=nz=nx/2. Equal masses rho*h^3. No prescribed thermal boundaries.
+Initial T=260+5 cos(pi*(x-.375)/.25), uniform in y and z.
+Continuum reference:
+ T(x,t)=260+5 cos(pi*(x-.375)/.25)*exp[-.001*(pi/.25)^2*t].
+This solves the constant-property heat equation with zero normal heat flux on
+all six slab faces. It is derived directly by substitution, not taken from an
+unaccessed publication. Sampling uses the reference at particle centers.
+
+Joint refinement: nx=4,8,12,16 (16,128,432,1024 particles), thermal grids
+16,32,48,64, dt=.01 s, duration 4 s. At nx=8/grid32 also dt=.04,.02.
+Additional grid-only isolation: nx=8 with grids16,48; grid32 with nx=4,12.
+These additional four runs were added after the initial 34-run results showed
+nonmonotonic grid error; run.py now includes the complete reproducible suite.
+Final scripts have separate hashes in final-audit.json; provenance.json retains
+the initial execution-time driver hash.
+
+Final RMS temperature error (K), equal mass/volume weighted:
+ nx     grid operator      pair operator
+  4       .682818            .059886
+  8       .468082            .014321
+ 12       .641625            .005848
+ 16       .264994            .002880
+
+On regular lattices the pair operator is the axial finite-volume diffusion
+operator with conductance k*h. An independent Neumann cosine eigenmode and
+explicit time recurrence reproduce its final particle temperatures to
+5.69e-14 K. The decreasing continuum errors support spatial consistency for
+this regular stationary case. They are not a universal convergence proof.
+
+Grid error is nonmonotonic under joint refinement. At fixed nx=8, grids16,32,48
+give RMS errors 1.568347,.468082,.350705 K. At fixed grid32, nx=4,8,12 give
+.487993,.468082,1.185600 K. More particles alone did not improve this case.
+The test evaluates the complete thermal representation including the boundary
+produced by scattered particle support. That grid boundary is not an exact
+sharp material surface. These runs do not isolate boundary placement, scatter,
+return transfer and occupancy as separate causes, or prove asymptotic failure.
+
+Temporal refinement at nx=8/grid32, dt=.04,.02,.01:
+ grid RMS .462515,.466203,.468082 K;
+ pair RMS .011547,.013398,.014321 K.
+Smaller timesteps do not necessarily lower TOTAL continuum error because time
+and spatial errors can oppose each other. The independent pair oracle and 1A
+time study prevent interpreting this cancellation as improved time accuracy.
+
+Perturbed sampling
+At nx=8/grid32/dt=.01, move each center independently by uniform +/-0.1h in
+each coordinate; retain its equal mass/volume and evaluate the SAME continuous
+initial temperature at its moved position. One deterministic seed only.
+Grid final RMS rises .468082 -> 1.197199 K.
+Pair final RMS rises .014321 -> .255979 K.
+Initial sampled mean shifts by -.000990171 K, far smaller than either increase.
+This is a sampling robustness test, not exact preservation of a quadrature rule
+or material-surface reconstruction. Perturbed boundary particles and connectivity
+also change; the result does not isolate interior disorder from boundary effects.
+No conclusion about all random arrangements or strong deformation is supported.
+
+Integrity checks and interpretation
+All 38 runs completed. Saved positions remained exactly fixed and phase labels
+remained solid. Native metadata confirms unchanged particle masses. All saved
+temperatures were between 255 and 265 K; this is a saved-frame statement, not
+an independent every-substep check. Pair code additionally enforces its own
+substep temperature bounds. Largest saved total-energy drift was 1.492e-10 J,
+or at most 1.194e-13 of each run's initial absolute temperature-deviation energy
+sum(m cp abs(T-Tmean)). Thus conservation alone does not diagnose the observed
+distribution errors.
+
+Grid binary supplies only final thermal residual/target in native JSON, not
+per-step thermal logs. Missing per-step ratios are null in results.json, not
+reported as zero or inferred as measured. Pair heat logs are preserved. Wall
+times are recorded for provenance, not presented as controlled performance
+benchmarks. No claim about melting or mechanical accuracy follows.
+
+Main finding: pairwise heat has strong regular-lattice verification evidence
+but appreciable sampling sensitivity. Grid heat conserves energy yet retains
+an unresolved coincident-particle mode and has substantially larger, irregular
+slab errors in the tested configurations. Further work should diagnose these
+specific thermal limits before interpreting coupled melt rates.
+
+Artifacts
+run.py: complete driver. It refuses existing snapshot/run paths. To repeat,
+copy run.py into a fresh isolated directory; do not overwrite these results.
+analyze.py: analyses saved binary output; copy alongside runs/ to reanalyse.
+protocol.json: initial pre-execution protocol.
+runs/*/input.txt, run.json, stdout.txt, simulation*: original inputs and outputs.
+results.json and results.csv: per-run derived metrics.
+results.png: inspected four-panel summary.
+final-audit.json: final artifact hashes and live-source/binary checks.

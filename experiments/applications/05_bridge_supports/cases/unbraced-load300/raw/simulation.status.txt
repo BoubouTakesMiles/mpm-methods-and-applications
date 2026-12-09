@@ -1,0 +1,5 @@
+completed_steps=2634
+requested_steps=4000
+saved_frames=67
+particles=7560
+error=GPU state/stencil validation failed: 1
